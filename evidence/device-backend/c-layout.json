@@ -1,0 +1,1 @@
+{"pci_size":12,"card_size":72,"card_alignment":8,"version_size":72,"card_offsets":{"valid":0,"pci_info":4,"gpu_id":16,"interrupt_line":20,"reg_address":24,"reg_size":32,"fb_address":40,"fb_size":48,"minor_number":56,"dev_name":60},"pci_offsets":{"domain":0,"bus":4,"slot":5,"function":6,"vendor_id":8,"device_id":10},"version_ioctl":3225962194,"cards_ioctl_32":3372238536}

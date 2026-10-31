@@ -2,7 +2,7 @@
 
 This project contains a runnable reconstruction of selected host-side NVIDIA driver routines from the installed **595.99.02** release. REA supplied static binary evidence; direct calls to the original libraries supplied the behavioral oracle. The Rust library has its own name, `libnvidia_userspace_re.so`.
 
-The current implementation covers ten native exports: error dictionaries, version queries, and selected small helpers. Rendering, GPU compute, video encoding, device management, driver initialization, and the original instrumentation paths are still unimplemented. Installing this library under the NVIDIA library names would not provide a working replacement driver.
+The current implementation covers **31 native exports**, including a working read-only NVML subsystem: initialization, shutdown, physical device enumeration, identity queries, device lookup, and process-name queries. Its independent Rust backend talks to the installed kernel driver without loading NVIDIA's userspace libraries. Rendering, GPU compute, video encoding, telemetry, and full device management remain unimplemented. Installing this library under the NVIDIA library names would not provide a working replacement driver.
 
 ## Build and run
 
@@ -19,6 +19,7 @@ The supplied x86-64 binary and C demo can also run directly:
 
 ```sh
 ./bin/query
+./bin/devices
 ```
 
 To link the C example against a fresh Cargo build:
@@ -30,7 +31,17 @@ cc -std=c11 -Wall -Wextra -Werror examples/query.c -I include \
 ./target/query
 ```
 
-The C header is `include/nvidia_userspace_re.h`. The library works without loading NVIDIA's libraries: it contains the recovered Rust implementation and static dictionaries. Validation loads the original libraries separately to compare results.
+The C header is `include/nvidia_userspace_re.h`. `examples/devices.c` links the same way as `examples/query.c`. The device demo needs access to `/dev/nvidiactl`, `/proc/driver/nvidia`, and PCI sysfs on the pinned **595.99.02** driver. The backend checks the driver version before using its UAPI. On the tested host it prints:
+
+```text
+GPUs: 1
+GPU 0: NVIDIA GeForce GTX 1650 Ti
+  UUID: GPU-b75db427-27a3-be68-c44e-fdb9b343a7db
+  PCI: 00000000:01:00.0
+  VBIOS: 90.17.4C.00.1D
+```
+
+The library contains the recovered Rust implementation and static dictionaries. Only the differential validators load the original NVIDIA libraries to compare results. Device initialization opens the kernel control node read-only, queries and checks its version, and enumerates cards using the public card-information ioctl. Name, UUID, VBIOS and subsystem metadata are correlated with kernel proc/sysfs records. No Resource Manager allocation or GPU workload is involved. The public UAPI declarations retain their [MIT notice](evidence/device-backend/NVIDIA-UAPI-NOTICE.txt).
 
 ## Reconstructed public entry points
 
@@ -38,6 +49,14 @@ The C header is `include/nvidia_userspace_re.h`. The library works without loadi
 |---|---|---|
 | NVML | `nvmlErrorString` | All 31 recognized error codes, permanent strings, shared unknown fallback |
 | NVML | `nvmlSystemGetNVMLVersion` | `13.595.99.02`, null and size errors, exact output extent |
+| NVML | `nvmlInit`, `nvmlInit_v2`, `nvmlInitWithFlags`, `nvmlShutdown` | Driver connection, reference counting, observed initialization flag behavior |
+| NVML | `nvmlDeviceGetCount`, `_v2` | Physical device count and initialization/argument guards |
+| NVML | `nvmlDeviceGetHandleByIndex`, `_v2`, `nvmlDeviceGetHandleByUUID`, `nvmlDeviceGetHandleByPciBusId`, `_v2` | Opaque handles, index/UUID/PCI matching, legacy failure writes, exact libc hexadecimal parser |
+| NVML | `nvmlDeviceGetIndex`, `nvmlDeviceGetMinorNumber` | Current index and kernel device minor |
+| NVML | `nvmlDeviceGetName`, `nvmlDeviceGetUUID`, `nvmlDeviceGetVbiosVersion` | Kernel-backed identity and exact buffer behavior |
+| NVML | `nvmlDeviceGetPciInfo`, `_v2`, `_v3` | Original 32/36/68-byte layout writes, preserved array tails |
+| NVML | `nvmlSystemGetDriverVersion` | Initialized driver version query |
+| NVML | `nvmlSystemGetProcessName` | Raw `/proc/<unsigned pid>/cmdline` reads, truncation and error behavior |
 | CUDA | `cuGetErrorName` | All 102 entries in this build's error dictionary; unknown clears the output pointer |
 | CUDA | `cuGetErrorString` | All 102 descriptions, invalid-code and null-output behavior |
 | CUDA | `cuDriverGetVersion` | Observed driver-interface value `13020`, null validation |
@@ -62,9 +81,20 @@ python3 validation/run_all.py --library bin/libnvidia_userspace_re.so \
   --outdir /tmp/nvrs-validation-new
 ```
 
+Include the hardware-backed device, lifecycle, and process-name checks with:
+
+```sh
+python3 validation/run_all.py --library bin/libnvidia_userspace_re.so \
+  --with-live --outdir /tmp/nvrs-validation-live-new
+```
+
+Run the live checks in a process that can access the actual NVIDIA devices. A sandbox that hides `/dev/nvidiactl` produces `Driver Not Loaded` even when the host driver works. The process-name validator compiles owned child fixtures and compares complete output buffers, including interior NULs, subsequent arguments, non-UTF-8 bytes, truncation, empty zombie cmdlines, and missing PIDs.
+
 Or use `--library target/release/libnvidia_userspace_re.so` after rebuilding. Python 3 and the four original amd64 libraries at their recorded paths are required. The NVENC internal-helper test checks the exact original file SHA-256 and mapped instruction bytes before calling a private address. No test invokes an encoder or CUDA compute session.
 
-The final integrated reports in `validation/final/` record **16,822 NVML cases**, **159,484 CUDA comparisons**, **1,981 NVENC version cases plus 35,328 internal-decoder calls**, **1,001 optical-flow cases**, and **2,555 TLS version cases plus flag-state tests**, all passing. Thirteen Rust unit tests, Clippy, and the linked C/Rust examples also pass. The 13 additional NVENC instance-creation probes characterize original rejection paths; instance creation is not implemented in Rust.
+The current integrated reports in **`validation/kernel-backed-final/`** record **401 NVML pre-initialization cases, 414 live device cases, 168 lifecycle cases, and 144 process-name cases**, all passing. They also rerun the existing **16,822 stateless NVML cases**, **159,484 CUDA comparisons**, **1,981 NVENC version cases plus 35,328 internal-decoder calls**, **1,001 optical-flow cases**, and **2,555 TLS version cases plus flag-state tests** against this build. Twenty-five Rust unit tests, Clippy, and the linked C/Rust examples pass. The 13 additional NVENC instance-creation probes characterize original rejection paths; instance creation is not implemented in Rust.
+
+`validation/final/` is the earlier ten-export build's record. `validation/kernel-backed/` preserves the intermediate lifecycle failure that identified missing NO_ATTACH behavior; the current build corrects it. Each report records its tested library hash, so historical and current results remain distinguishable.
 
 `evidence/` retains REA JSON records with Evidence IDs, GNU disassembly, build IDs, file hashes, recovered tables, observations, and exclusions. `validation/` contains rerunnable validators and result files. Static disassembly corroborates the tested paths; testing finite inputs is not a proof of equivalence for every process state.
 
@@ -78,9 +108,13 @@ python3 tools/inventory_userspace.py --out /tmp/nvidia-userspace-new.json
 
 ## Current boundary and continuation
 
-A separate, read-only `nvmlInit_v2` probe in this session returned **9 (`Driver Not Loaded`)**. The original `nvmlSystemGetProcessName` requires initialized backend state, so its backend behavior remains unresolved and no substitute was invented. See `evidence/nvml/process-name-init-probe.json`.
+The earlier `nvmlInit_v2` result of **9 (`Driver Not Loaded`)** came from sandbox device isolation. Outside that sandbox, both original NVML and the Rust backend initialize successfully against the real GPU. Process-name behavior is now recovered and validated with genuine original initialization.
 
-The next larger step is a single working subsystem: for example, NVML initialization and device enumeration with an available driver backend, then its read-only telemetry queries. Graphics rendering, CUDA context creation and launch, and encoder sessions each need their own state/ABI reconstruction and hardware-backed tests.
+The backend is an independent implementation of the observed API behavior, rather than a translation of NVIDIA's entire Resource Manager stack. Current live coverage is one physical GTX 1650 Ti on Linux x86-64 with driver 595.99.02. Multi-GPU ordering, physically GPU-less hosts, MIG, excluded GPUs, hotplug, fork recovery, and initialization failures beyond the recorded kernel checks remain unverified. The NO_ATTACH flag (`0x2`) exposes an initialized empty inventory on this host; unknown flag bits are accepted on the tested paths. Initialization reference counts preserve that first session until the last shutdown.
+
+Opaque handles belong to this library and must not be passed to NVIDIA's library, or vice versa. The Rust facade rejects unknown handle tokens instead of dereferencing them; the original library can crash on arbitrary non-null invalid handles. That out-of-contract behavior is intentionally not reproduced. Original instrumentation, environment hooks, and full attachment/teardown semantics remain outside coverage. The proc process-name reader uses libc to preserve observed byte behavior; permission-denied and mid-read errors have static evidence but no dynamic fault injection.
+
+Read-only runtime telemetry is the next substantial NVML area to reconstruct. Graphics rendering, CUDA context creation and launch, and encoder sessions each need their own state/ABI reconstruction and hardware-backed tests.
 
 REA 6.8.0 was acquired from the official `rea-agents` npm package and used locally through its CLI. GNU objdump supports these x86-64 inputs. The host had Node 22.23.3; REA ran successfully, but its declared minimum is 22.23.4. No Ghidra/Hopper decompilation was performed, and no automatic recovery of original source is claimed.
 

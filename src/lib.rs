@@ -5,7 +5,10 @@
 //! Evidence and differential validators accompany each reconstructed component.
 
 pub mod cuda;
+pub mod linux_backend;
 pub mod nvenc;
 pub mod nvml;
+pub mod nvml_device;
 pub mod opticalflow;
+pub mod process_name;
 pub mod tls;

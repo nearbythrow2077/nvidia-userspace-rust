@@ -1,0 +1,7 @@
+{
+  "output": "/home/spectre/Documents/Codex/2026-10-31/thi/outputs/nvidia-userspace-rust/validation/kernel-backed-final/nvml-preinit.json",
+  "phase": "preinit",
+  "failure_count": 0,
+  "case_count": 401,
+  "identity": {}
+}

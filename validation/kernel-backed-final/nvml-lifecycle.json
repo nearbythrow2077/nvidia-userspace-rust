@@ -1,0 +1,2361 @@
+{
+  "phase": "lifecycle",
+  "original_library": "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02",
+  "original_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+  "rust_library": "/home/spectre/Documents/Codex/2026-10-31/thi/outputs/nvidia-userspace-rust/bin/libnvidia_userspace_re.so",
+  "rust_sha256": "facd0a7243382ea5906ac7b2ce1bd972a95674342eacbb7fd5e461112159a90a",
+  "case_count": 168,
+  "failure_count": 0,
+  "failures": [],
+  "original": {
+    "phase": "lifecycle",
+    "records": [
+      {
+        "case": "flags=0/step=0",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=0/step=1",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          0
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=0/step=2",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 0,
+        "status": 0,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=0/step=3",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=0/step=4",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 0,
+        "status": 0,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=0/step=5",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=0/step=6",
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=0/step=7",
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=0/step=8",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=0/step=9",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=0/step=10",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=0/step=11",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=0/step=12",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=0/step=13",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=0/step=14",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=0/step=15",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=0/step=16",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=0/step=17",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=0/step=18",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=0/step=19",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=0/step=20",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=1/step=0",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=1/step=1",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          1
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=1/step=2",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 0,
+        "status": 0,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=1/step=3",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=1/step=4",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 0,
+        "status": 0,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=1/step=5",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=1/step=6",
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=1/step=7",
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=1/step=8",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=1/step=9",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=1/step=10",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=1/step=11",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=1/step=12",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=1/step=13",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=1/step=14",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=1/step=15",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=1/step=16",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=1/step=17",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=1/step=18",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=1/step=19",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=1/step=20",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=2/step=0",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=2/step=1",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          2
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=2/step=2",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 0,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=2/step=3",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=2/step=4",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 0,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=2/step=5",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=2/step=6",
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2/step=7",
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2/step=8",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=2/step=9",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2/step=10",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=2/step=11",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2/step=12",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=2/step=13",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2/step=14",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=2/step=15",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2/step=16",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=2/step=17",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=2/step=18",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=2/step=19",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=2/step=20",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=3/step=0",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=3/step=1",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          3
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=3/step=2",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 0,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=3/step=3",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=3/step=4",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 0,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=3/step=5",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=3/step=6",
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=3/step=7",
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=3/step=8",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=3/step=9",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=3/step=10",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=3/step=11",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=3/step=12",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=3/step=13",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=3/step=14",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=3/step=15",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=3/step=16",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=3/step=17",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=3/step=18",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=3/step=19",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=3/step=20",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=4/step=0",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=4/step=1",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=4/step=2",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 0,
+        "status": 0,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=4/step=3",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=4/step=4",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 0,
+        "status": 0,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=4/step=5",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=4/step=6",
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4/step=7",
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4/step=8",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=4/step=9",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4/step=10",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=4/step=11",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4/step=12",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=4/step=13",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4/step=14",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=4/step=15",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4/step=16",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=4/step=17",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=4/step=18",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=4/step=19",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=4/step=20",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=7/step=0",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=7/step=1",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          7
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=7/step=2",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 0,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=7/step=3",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=7/step=4",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 0,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=7/step=5",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=7/step=6",
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=7/step=7",
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=7/step=8",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=7/step=9",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=7/step=10",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=7/step=11",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=7/step=12",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=7/step=13",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=7/step=14",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=7/step=15",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=7/step=16",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=7/step=17",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=7/step=18",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=7/step=19",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=7/step=20",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=2147483648/step=0",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=2147483648/step=1",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          2147483648
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=2147483648/step=2",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 0,
+        "status": 0,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=2147483648/step=3",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=2147483648/step=4",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 0,
+        "status": 0,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=2147483648/step=5",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=2147483648/step=6",
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2147483648/step=7",
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2147483648/step=8",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=2147483648/step=9",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2147483648/step=10",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=2147483648/step=11",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2147483648/step=12",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=2147483648/step=13",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2147483648/step=14",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=2147483648/step=15",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2147483648/step=16",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=2147483648/step=17",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=2147483648/step=18",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=2147483648/step=19",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=2147483648/step=20",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=4294967295/step=0",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=4294967295/step=1",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=4294967295/step=2",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 0,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=4294967295/step=3",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=4294967295/step=4",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 0,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=4294967295/step=5",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=4294967295/step=6",
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4294967295/step=7",
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4294967295/step=8",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=4294967295/step=9",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4294967295/step=10",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=4294967295/step=11",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4294967295/step=12",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=4294967295/step=13",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4294967295/step=14",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=4294967295/step=15",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4294967295/step=16",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=4294967295/step=17",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=4294967295/step=18",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=4294967295/step=19",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=4294967295/step=20",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      }
+    ]
+  },
+  "rust": {
+    "phase": "lifecycle",
+    "records": [
+      {
+        "case": "flags=0/step=0",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=0/step=1",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          0
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=0/step=2",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 0,
+        "status": 0,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=0/step=3",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=0/step=4",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 0,
+        "status": 0,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=0/step=5",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=0/step=6",
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=0/step=7",
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=0/step=8",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=0/step=9",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=0/step=10",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=0/step=11",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=0/step=12",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=0/step=13",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=0/step=14",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=0/step=15",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=0/step=16",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=0/step=17",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=0/step=18",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=0/step=19",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=0/step=20",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=1/step=0",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=1/step=1",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          1
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=1/step=2",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 0,
+        "status": 0,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=1/step=3",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=1/step=4",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 0,
+        "status": 0,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=1/step=5",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=1/step=6",
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=1/step=7",
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=1/step=8",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=1/step=9",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=1/step=10",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=1/step=11",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=1/step=12",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=1/step=13",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=1/step=14",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=1/step=15",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=1/step=16",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=1/step=17",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=1/step=18",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=1/step=19",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=1/step=20",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=2/step=0",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=2/step=1",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          2
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=2/step=2",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 0,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=2/step=3",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=2/step=4",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 0,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=2/step=5",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=2/step=6",
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2/step=7",
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2/step=8",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=2/step=9",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2/step=10",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=2/step=11",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2/step=12",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=2/step=13",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2/step=14",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=2/step=15",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2/step=16",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=2/step=17",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=2/step=18",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=2/step=19",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=2/step=20",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=3/step=0",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=3/step=1",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          3
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=3/step=2",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 0,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=3/step=3",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=3/step=4",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 0,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=3/step=5",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=3/step=6",
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=3/step=7",
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=3/step=8",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=3/step=9",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=3/step=10",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=3/step=11",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=3/step=12",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=3/step=13",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=3/step=14",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=3/step=15",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=3/step=16",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=3/step=17",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=3/step=18",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=3/step=19",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=3/step=20",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=4/step=0",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=4/step=1",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=4/step=2",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 0,
+        "status": 0,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=4/step=3",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=4/step=4",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 0,
+        "status": 0,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=4/step=5",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=4/step=6",
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4/step=7",
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4/step=8",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=4/step=9",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4/step=10",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=4/step=11",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4/step=12",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=4/step=13",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4/step=14",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=4/step=15",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4/step=16",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=4/step=17",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=4/step=18",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=4/step=19",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=4/step=20",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=7/step=0",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=7/step=1",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          7
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=7/step=2",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 0,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=7/step=3",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=7/step=4",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 0,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=7/step=5",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=7/step=6",
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=7/step=7",
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=7/step=8",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=7/step=9",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=7/step=10",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=7/step=11",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=7/step=12",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=7/step=13",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=7/step=14",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=7/step=15",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=7/step=16",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=7/step=17",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=7/step=18",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=7/step=19",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=7/step=20",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=2147483648/step=0",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=2147483648/step=1",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          2147483648
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=2147483648/step=2",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 0,
+        "status": 0,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=2147483648/step=3",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=2147483648/step=4",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 0,
+        "status": 0,
+        "output": {
+          "written": true,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=2147483648/step=5",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=2147483648/step=6",
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2147483648/step=7",
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2147483648/step=8",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=2147483648/step=9",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2147483648/step=10",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=2147483648/step=11",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2147483648/step=12",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=2147483648/step=13",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2147483648/step=14",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 1
+      },
+      {
+        "case": "flags=2147483648/step=15",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=2147483648/step=16",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=2147483648/step=17",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=2147483648/step=18",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=2147483648/step=19",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=2147483648/step=20",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=4294967295/step=0",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=4294967295/step=1",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=4294967295/step=2",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 0,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=4294967295/step=3",
+        "function": "nvmlDeviceGetHandleByIndex",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=4294967295/step=4",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 0,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=4294967295/step=5",
+        "function": "nvmlDeviceGetHandleByIndex_v2",
+        "index": 1,
+        "status": 2,
+        "output": {
+          "written": false,
+          "nonnull": true
+        }
+      },
+      {
+        "case": "flags=4294967295/step=6",
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4294967295/step=7",
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4294967295/step=8",
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "case": "flags=4294967295/step=9",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4294967295/step=10",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=4294967295/step=11",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4294967295/step=12",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=4294967295/step=13",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4294967295/step=14",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 0,
+        "output": 0
+      },
+      {
+        "case": "flags=4294967295/step=15",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "case": "flags=4294967295/step=16",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=4294967295/step=17",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=4294967295/step=18",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      },
+      {
+        "case": "flags=4294967295/step=19",
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "case": "flags=4294967295/step=20",
+        "function": "nvmlDeviceGetCount_v2",
+        "status": 1,
+        "output": 2779096485
+      }
+    ]
+  },
+  "limitations": [
+    "Opaque device handle addresses are normalized to written/nonnull states.",
+    "Only initialization, shutdown and read-only identity queries are exercised.",
+    "Results describe this installed driver and GPU; other hardware and MIG configurations remain unverified."
+  ]
+}

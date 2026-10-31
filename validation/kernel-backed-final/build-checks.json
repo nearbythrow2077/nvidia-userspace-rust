@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "native_export_count": 31,
+  "extra_exports": [
+    "nvrsNvencDecodeApiVersion"
+  ],
+  "library_sha256": "facd0a7243382ea5906ac7b2ce1bd972a95674342eacbb7fd5e461112159a90a",
+  "rust_unit_tests": 25,
+  "clippy": "cargo clippy --all-targets --locked --offline -- -D warnings",
+  "format": "cargo fmt",
+  "build": "cargo build --release --locked --offline",
+  "c_examples": "Compiled examples/query.c and examples/devices.c with -std=c11 -O2 -Wall -Wextra -Werror; query and actual-host devices runs passed",
+  "rust_example": "cargo run --example query --release --locked --offline passed",
+  "hashes": {
+    "bin/libnvidia_userspace_re.so": "facd0a7243382ea5906ac7b2ce1bd972a95674342eacbb7fd5e461112159a90a",
+    "bin/query": "ecd4bb988ef3fe943dfd2c4c07fb8a2cbfa8c54440fd793f083d517895ff7671",
+    "bin/devices": "1a6143efcf84bc7f2902f70871defc680b2fc8a5f9d6b721bfd833a780fab341",
+    "src/cuda.rs": "2a875d7db79f9d52a8594e5b0839845531a34aefa9919cf4892f2064175e2de8",
+    "src/lib.rs": "97a7407a1dc4c8cbe26d1939f0471dbc2ab17431e18f813c6086eeaf260a11d4",
+    "src/linux_backend.rs": "461433fa8d53e6433791083499a9233bc0b37e6efae0f9c7e67f8b28ef919eaa",
+    "src/nvenc.rs": "b60a2e8fbe4b822af154e49bb61bf983cd075d08fc4dc50a774e8548f7bdc7ba",
+    "src/nvml.rs": "47661955b0ec32edceaaa4ea2baec60da91f659a310d39acd2839100020e90be",
+    "src/nvml_device.rs": "b0e7ed5d876a18bc2e607d5ec293ea925cb4619ccdb59e2ed178234768d1283f",
+    "src/opticalflow.rs": "925c8d1b7372f15ada465062ee2925822ce5789fcae42fa9468f08a231145852",
+    "src/process_name.rs": "8f2306dc664ca891d46964b45a5eb2e98346e6fc02db56862d47669971f88138",
+    "src/tls.rs": "499e74b40fa4b39159b1c306f4579c3617210862bb3575517020350b69b0500d"
+  },
+  "dynamic_dependencies": "\nDynamic section at offset 0x5abc8 contains 28 entries:\n  Tag        Type                         Name/Value\n 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]\n 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]\n 0x000000000000001e (FLAGS)              BIND_NOW\n 0x000000006ffffffb (FLAGS_1)            Flags: NOW\n 0x0000000000000007 (RELA)               0x1400\n 0x0000000000000008 (RELASZ)             19104 (bytes)\n 0x0000000000000009 (RELAENT)            24 (bytes)\n 0x000000006ffffff9 (RELACOUNT)          735\n 0x0000000000000017 (JMPREL)             0x5ea0\n 0x0000000000000002 (PLTRELSZ)           72 (bytes)\n 0x0000000000000003 (PLTGOT)             0x5d628\n 0x0000000000000014 (PLTREL)             RELA\n 0x0000000000000006 (SYMTAB)             0x2d0\n 0x000000000000000b (SYMENT)             24 (bytes)\n 0x0000000000000005 (STRTAB)             0xdf8\n 0x000000000000000a (STRSZ)              1544 (bytes)\n 0x000000006ffffef5 (GNU_HASH)           0xd08\n 0x0000000000000019 (INIT_ARRAY)         0x5a368\n 0x000000000000001b (INIT_ARRAYSZ)       16 (bytes)\n 0x000000000000001a (FINI_ARRAY)         0x5a360\n 0x000000000000001c (FINI_ARRAYSZ)       8 (bytes)\n 0x000000000000000c (INIT)               0x17d40\n 0x000000000000000d (FINI)               0x17d5c\n 0x000000006ffffff0 (VERSYM)             0xb40\n 0x000000006ffffffe (VERNEED)            0xbf4\n 0x000000006fffffff (VERNEEDNUM)         3\n 0x0000000000000000 (NULL)               0x0\n"
+}

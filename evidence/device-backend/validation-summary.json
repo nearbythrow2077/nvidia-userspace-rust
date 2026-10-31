@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "source": "Comparison of independently executed direct-kernel Python probe and compiled Rust backend",
+  "checks": {
+    "rust_pci_matches_card_ioctl": true,
+    "nvml_pci_id_encoding": true,
+    "nvml_subsystem_id_encoding": true,
+    "uuid_matches_proc": true,
+    "name_matches_proc": true,
+    "vbios_matches_uppercase_proc": true,
+    "public_c_ctypes_rust_card_size": true,
+    "public_c_ctypes_rust_version_size": true,
+    "kernel_query_and_strict_version_accepted": true,
+    "kernel_proc_and_sysfs_correlated": true
+  },
+  "rust_source_sha256": "ec74a08a8cd76a8f8ea557b897e2980096ee2c80e4c5875b42e04fdd2e839675",
+  "scope": "Actual driver connection and static physical GPU identity; no proprietary NVIDIA userspace code loaded by either probe",
+  "limitations": [
+    "Single GTX1650Ti tested; multi-GPU enumeration ordering is device minor order and not proven identical to NVML.",
+    "Pinned UAPI/API version595.99.02; other versions return18 instead of assuming compatibility.",
+    "GPU metadata depends on matching /proc/driver/nvidia and /sys/bus/pci entries; mismatches fail closed.",
+    "Only read-only version and card-information ioctls are issued; no Resource Manager client allocation, GPU engine access or settings modification.",
+    "Runtime metrics and NVML process-name implementation are outside this backend.",
+    "Sandbox device isolation returns9; live proof requires the host device namespace."
+  ],
+  "historical": true,
+  "superseded_by": "validation/kernel-backed-final/summary.json",
+  "historical_note": "Early standalone backend smoke, before NO_ATTACH flag handling. Its source and flag semantics differ from the final library; see NOTES.md."
+}
