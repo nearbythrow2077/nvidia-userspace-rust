@@ -1,0 +1,7 @@
+{
+  "original_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+  "scope": "NVML initialization/shutdown within isolated Python process; no driver settings changed",
+  "init_result": 9,
+  "init_description": "Driver Not Loaded",
+  "blocker": "Initialization failed; no post-init process-name backend was invoked."
+}
