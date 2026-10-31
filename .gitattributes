@@ -1,0 +1,4 @@
+# Preserve producer output verbatim, including objdump's byte-column spacing.
+evidence/**/*.asm -whitespace
+evidence/**/*.s -whitespace
+validation/final/*.stdout.txt -whitespace

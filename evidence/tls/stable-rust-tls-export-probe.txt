@@ -1,0 +1,11 @@
+error[E0658]: `#[thread_local]` is an experimental feature, and does not currently handle destructors
+ --> work/tls-export-probe.rs:1:1
+  |
+1 | #[thread_local]
+  | ^^^^^^^^^^^^^^^
+  |
+  = note: see issue #29594 <https://github.com/rust-lang/rust/issues/29594> for more information
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0658`.

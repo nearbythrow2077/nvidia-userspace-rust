@@ -1,0 +1,16 @@
+[package]
+name = "nvidia-userspace-re"
+version = "0.1.0"
+edition = "2024"
+description = "Evidence-backed reconstruction of selected NVIDIA userspace driver APIs in Rust"
+license = "MIT"
+
+[lib]
+name = "nvidia_userspace_re"
+crate-type = ["rlib", "cdylib"]
+
+[profile.release]
+panic = "abort"
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"

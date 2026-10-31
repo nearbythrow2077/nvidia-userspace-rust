@@ -1,0 +1,232 @@
+{
+  "table_elf_va": "0x47120",
+  "count": 45,
+  "meaning": "Static instrumentation name array, not proof each API is public export or implemented",
+  "entries": [
+    {
+      "instrumentation_index": 0,
+      "name": "Unknown",
+      "name_string_elf_va": "0x3b75f"
+    },
+    {
+      "instrumentation_index": 1,
+      "name": "NvEncOpenEncodeSession",
+      "name_string_elf_va": "0x3b767"
+    },
+    {
+      "instrumentation_index": 2,
+      "name": "NvEncGetEncodeGUIDCount",
+      "name_string_elf_va": "0x3b77e"
+    },
+    {
+      "instrumentation_index": 3,
+      "name": "NvEncGetEncodeGUIDs",
+      "name_string_elf_va": "0x3b796"
+    },
+    {
+      "instrumentation_index": 4,
+      "name": "NvEncGetEncodeProfileGUIDCount",
+      "name_string_elf_va": "0x3bb58"
+    },
+    {
+      "instrumentation_index": 5,
+      "name": "NvEncGetEncodeProfileGUIDs",
+      "name_string_elf_va": "0x3b7aa"
+    },
+    {
+      "instrumentation_index": 6,
+      "name": "NvEncGetInputFormatCount",
+      "name_string_elf_va": "0x3b7c5"
+    },
+    {
+      "instrumentation_index": 7,
+      "name": "NvEncGetInputFormats",
+      "name_string_elf_va": "0x3b7de"
+    },
+    {
+      "instrumentation_index": 8,
+      "name": "NvEncGetEncodeCaps",
+      "name_string_elf_va": "0x3b7f3"
+    },
+    {
+      "instrumentation_index": 9,
+      "name": "NvEncGetEncodePresetCount",
+      "name_string_elf_va": "0x3b806"
+    },
+    {
+      "instrumentation_index": 10,
+      "name": "NvEncGetEncodePresetGUIDs",
+      "name_string_elf_va": "0x3b820"
+    },
+    {
+      "instrumentation_index": 11,
+      "name": "NvEncGetEncodePresetConfig",
+      "name_string_elf_va": "0x3b83a"
+    },
+    {
+      "instrumentation_index": 12,
+      "name": "NvEncGetEncodePresetConfigEx",
+      "name_string_elf_va": "0x3b855"
+    },
+    {
+      "instrumentation_index": 13,
+      "name": "NvEncGetEncodeMaxPerf",
+      "name_string_elf_va": "0x3b872"
+    },
+    {
+      "instrumentation_index": 14,
+      "name": "NvEncInitializeEncoder",
+      "name_string_elf_va": "0x3b888"
+    },
+    {
+      "instrumentation_index": 15,
+      "name": "NvEncCreateInputBuffer",
+      "name_string_elf_va": "0x3b89f"
+    },
+    {
+      "instrumentation_index": 16,
+      "name": "NvEncDestroyInputBuffer",
+      "name_string_elf_va": "0x3b8b6"
+    },
+    {
+      "instrumentation_index": 17,
+      "name": "NvEncSetIOCudaStreams",
+      "name_string_elf_va": "0x3b8ce"
+    },
+    {
+      "instrumentation_index": 18,
+      "name": "NvEncCreateBitstreamBuffer",
+      "name_string_elf_va": "0x3b8e4"
+    },
+    {
+      "instrumentation_index": 19,
+      "name": "NvEncDestroyBitstreamBuffer",
+      "name_string_elf_va": "0x3b8ff"
+    },
+    {
+      "instrumentation_index": 20,
+      "name": "NvEncEncodePicture",
+      "name_string_elf_va": "0x3b91b"
+    },
+    {
+      "instrumentation_index": 21,
+      "name": "NvEncLockBitstream",
+      "name_string_elf_va": "0x3b92e"
+    },
+    {
+      "instrumentation_index": 22,
+      "name": "NvEncUnlockBitstream",
+      "name_string_elf_va": "0x3b941"
+    },
+    {
+      "instrumentation_index": 23,
+      "name": "NvEncRestoreEncoderState",
+      "name_string_elf_va": "0x3b956"
+    },
+    {
+      "instrumentation_index": 24,
+      "name": "NvEncLockInputBuffer",
+      "name_string_elf_va": "0x3b96f"
+    },
+    {
+      "instrumentation_index": 25,
+      "name": "NvEncUnlockInputBuffer",
+      "name_string_elf_va": "0x3b984"
+    },
+    {
+      "instrumentation_index": 26,
+      "name": "NvEncGetEncodeStats",
+      "name_string_elf_va": "0x3b99b"
+    },
+    {
+      "instrumentation_index": 27,
+      "name": "NvEncGetSequenceParams",
+      "name_string_elf_va": "0x3b9af"
+    },
+    {
+      "instrumentation_index": 28,
+      "name": "NvEncGetSequenceParamEx",
+      "name_string_elf_va": "0x3b9c6"
+    },
+    {
+      "instrumentation_index": 29,
+      "name": "NvEncRegisterAsyncEvent",
+      "name_string_elf_va": "0x3b9de"
+    },
+    {
+      "instrumentation_index": 30,
+      "name": "NvEncUnregisterAsyncEvent",
+      "name_string_elf_va": "0x3b9f6"
+    },
+    {
+      "instrumentation_index": 31,
+      "name": "NvEncMapInputResource",
+      "name_string_elf_va": "0x3ba10"
+    },
+    {
+      "instrumentation_index": 32,
+      "name": "NvEncUnmapInputResource",
+      "name_string_elf_va": "0x3ba26"
+    },
+    {
+      "instrumentation_index": 33,
+      "name": "NvEncDestroyEncoder",
+      "name_string_elf_va": "0x3ba3e"
+    },
+    {
+      "instrumentation_index": 34,
+      "name": "NvEncInvalidateRefFrames",
+      "name_string_elf_va": "0x3ba52"
+    },
+    {
+      "instrumentation_index": 35,
+      "name": "NvEncOpenEncodeSessionEx",
+      "name_string_elf_va": "0x3ba6b"
+    },
+    {
+      "instrumentation_index": 36,
+      "name": "NvEncRegisterResource",
+      "name_string_elf_va": "0x3ba84"
+    },
+    {
+      "instrumentation_index": 37,
+      "name": "NvEncUnregisterResource",
+      "name_string_elf_va": "0x3ba9a"
+    },
+    {
+      "instrumentation_index": 38,
+      "name": "NvEncReconfigureEncoder",
+      "name_string_elf_va": "0x3bab2"
+    },
+    {
+      "instrumentation_index": 39,
+      "name": "NvEncCreateMVBuffer",
+      "name_string_elf_va": "0x3baca"
+    },
+    {
+      "instrumentation_index": 40,
+      "name": "NvEncDestroyMVBuffer",
+      "name_string_elf_va": "0x3bade"
+    },
+    {
+      "instrumentation_index": 41,
+      "name": "NvEncRunMotionEstimationOnly",
+      "name_string_elf_va": "0x3baf3"
+    },
+    {
+      "instrumentation_index": 42,
+      "name": "NvEncodeAPIGetMaxSupportedVersion",
+      "name_string_elf_va": "0x3bb78"
+    },
+    {
+      "instrumentation_index": 43,
+      "name": "NvEncGetLastErrorString",
+      "name_string_elf_va": "0x3bb10"
+    },
+    {
+      "instrumentation_index": 44,
+      "name": "NvEncLookaheadPicture",
+      "name_string_elf_va": "0x3bb28"
+    }
+  ]
+}

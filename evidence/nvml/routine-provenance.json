@@ -1,0 +1,288 @@
+{
+  "binary_path": "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02",
+  "binary_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+  "gnu_build_id": "905d309fa6cea50f6607203c9843f5cea72efa77",
+  "rea_evidence": {
+    "error-string-disassembly": "ev_02e4b7f931f093e97baf7daea8cd23d8a6eca1f0c0b0347a969060369dca3eeb",
+    "version-disassembly": "ev_0b54a070e66255ce7a53f003319b3526978fd962ccc5b321c6b1dbba243d91a1",
+    "elf-notes": "ev_4ce9cf05744bfe16cd88a546f0f56e97a1b934856539d41023829f189d5dda02",
+    "exports": "ev_2b319290ea228ed773f7332602c54de14e91e9067b29f3c97cad76415e6d78d4"
+  },
+  "functions": [
+    {
+      "symbol": "nvmlErrorString",
+      "virtual_address": "0x1ff90",
+      "file_offset": 130960,
+      "symbol_size": 520,
+      "code_sha256": "dad209ad339d6b11c3e4be14ac96314ce8ab6a99f584385389db64bd1e40c1c2",
+      "observed_behavior": "31-case immutable string lookup with a common unknown fallback"
+    },
+    {
+      "symbol": "nvmlSystemGetNVMLVersion",
+      "virtual_address": "0x1ff50",
+      "file_offset": 130896,
+      "symbol_size": 54,
+      "code_sha256": "fec21d6d894336536b636f873125bec240d00438873faef728858d87576bc2f3",
+      "observed_behavior": "null ->2; nonnull length<=12 ->7, no writes; otherwise writes exactly 13 version bytes and returns0"
+    }
+  ],
+  "error_jump_table": {
+    "virtual_address": "0x1982e4",
+    "entries": [
+      {
+        "code": 0,
+        "jump_table_entry_va": "0x1982e4",
+        "jump_target_va": "0x1ffb0",
+        "string_va": "0x1981eb",
+        "string_file_offset": 1671659,
+        "string": "Success"
+      },
+      {
+        "code": 1,
+        "jump_table_entry_va": "0x1982e8",
+        "jump_target_va": "0x20190",
+        "string_va": "0x198000",
+        "string_file_offset": 1671168,
+        "string": "Uninitialized"
+      },
+      {
+        "code": 2,
+        "jump_table_entry_va": "0x1982ec",
+        "jump_target_va": "0x20180",
+        "string_va": "0x1981da",
+        "string_file_offset": 1671642,
+        "string": "Invalid Argument"
+      },
+      {
+        "code": 3,
+        "jump_table_entry_va": "0x1982f0",
+        "jump_target_va": "0x20170",
+        "string_va": "0x1981cc",
+        "string_file_offset": 1671628,
+        "string": "Not Supported"
+      },
+      {
+        "code": 4,
+        "jump_table_entry_va": "0x1982f4",
+        "jump_target_va": "0x20160",
+        "string_va": "0x1981b3",
+        "string_file_offset": 1671603,
+        "string": "Insufficient Permissions"
+      },
+      {
+        "code": 5,
+        "jump_table_entry_va": "0x1982f8",
+        "jump_target_va": "0x20150",
+        "string_va": "0x19819f",
+        "string_file_offset": 1671583,
+        "string": "Already Initialized"
+      },
+      {
+        "code": 6,
+        "jump_table_entry_va": "0x1982fc",
+        "jump_target_va": "0x20140",
+        "string_va": "0x19811f",
+        "string_file_offset": 1671455,
+        "string": "Not Found"
+      },
+      {
+        "code": 7,
+        "jump_table_entry_va": "0x198300",
+        "jump_target_va": "0x20130",
+        "string_va": "0x19818d",
+        "string_file_offset": 1671565,
+        "string": "Insufficient Size"
+      },
+      {
+        "code": 8,
+        "jump_table_entry_va": "0x198304",
+        "jump_target_va": "0x20120",
+        "string_va": "0x198171",
+        "string_file_offset": 1671537,
+        "string": "Insufficient External Power"
+      },
+      {
+        "code": 9,
+        "jump_table_entry_va": "0x198308",
+        "jump_target_va": "0x20110",
+        "string_va": "0x19815f",
+        "string_file_offset": 1671519,
+        "string": "Driver Not Loaded"
+      },
+      {
+        "code": 10,
+        "jump_table_entry_va": "0x19830c",
+        "jump_target_va": "0x20100",
+        "string_va": "0x1e4c7c",
+        "string_file_offset": 1985660,
+        "string": "Timeout"
+      },
+      {
+        "code": 11,
+        "jump_table_entry_va": "0x198310",
+        "jump_target_va": "0x200f0",
+        "string_va": "0x198147",
+        "string_file_offset": 1671495,
+        "string": "Interrupt Request Issue"
+      },
+      {
+        "code": 12,
+        "jump_table_entry_va": "0x198314",
+        "jump_target_va": "0x200e0",
+        "string_va": "0x198129",
+        "string_file_offset": 1671465,
+        "string": "NVML Shared Library Not Found"
+      },
+      {
+        "code": 13,
+        "jump_table_entry_va": "0x198318",
+        "jump_target_va": "0x200d0",
+        "string_va": "0x198116",
+        "string_file_offset": 1671446,
+        "string": "Function Not Found"
+      },
+      {
+        "code": 14,
+        "jump_table_entry_va": "0x19831c",
+        "jump_target_va": "0x200c0",
+        "string_va": "0x198104",
+        "string_file_offset": 1671428,
+        "string": "Corrupted infoROM"
+      },
+      {
+        "code": 15,
+        "jump_table_entry_va": "0x198320",
+        "jump_target_va": "0x200b0",
+        "string_va": "0x1980f8",
+        "string_file_offset": 1671416,
+        "string": "GPU is lost"
+      },
+      {
+        "code": 16,
+        "jump_table_entry_va": "0x198324",
+        "jump_target_va": "0x200a0",
+        "string_va": "0x1980e5",
+        "string_file_offset": 1671397,
+        "string": "GPU requires reset"
+      },
+      {
+        "code": 17,
+        "jump_table_entry_va": "0x198328",
+        "jump_target_va": "0x20090",
+        "string_va": "0x1982b8",
+        "string_file_offset": 1671864,
+        "string": "GPU access blocked by the operating system"
+      },
+      {
+        "code": 18,
+        "jump_table_entry_va": "0x19832c",
+        "jump_target_va": "0x20080",
+        "string_va": "0x198298",
+        "string_file_offset": 1671832,
+        "string": "Driver/library version mismatch"
+      },
+      {
+        "code": 19,
+        "jump_table_entry_va": "0x198330",
+        "jump_target_va": "0x20070",
+        "string_va": "0x1980cc",
+        "string_file_offset": 1671372,
+        "string": "In use by another client"
+      },
+      {
+        "code": 20,
+        "jump_table_entry_va": "0x198334",
+        "jump_target_va": "0x20060",
+        "string_va": "0x1980b8",
+        "string_file_offset": 1671352,
+        "string": "Insufficient Memory"
+      },
+      {
+        "code": 21,
+        "jump_table_entry_va": "0x198338",
+        "jump_target_va": "0x20050",
+        "string_va": "0x1980b0",
+        "string_file_offset": 1671344,
+        "string": "No data"
+      },
+      {
+        "code": 22,
+        "jump_table_entry_va": "0x19833c",
+        "jump_target_va": "0x20040",
+        "string_va": "0x198099",
+        "string_file_offset": 1671321,
+        "string": "vGPU ECC not supported"
+      },
+      {
+        "code": 23,
+        "jump_table_entry_va": "0x198340",
+        "jump_target_va": "0x20030",
+        "string_va": "0x198082",
+        "string_file_offset": 1671298,
+        "string": "Insufficient Resources"
+      },
+      {
+        "code": 24,
+        "jump_table_entry_va": "0x198344",
+        "jump_target_va": "0x20020",
+        "string_va": "0x198070",
+        "string_file_offset": 1671280,
+        "string": "Invalid Frequency"
+      },
+      {
+        "code": 25,
+        "jump_table_entry_va": "0x198348",
+        "jump_target_va": "0x20010",
+        "string_va": "0x198056",
+        "string_file_offset": 1671254,
+        "string": "Argument version mismatch"
+      },
+      {
+        "code": 26,
+        "jump_table_entry_va": "0x19834c",
+        "jump_target_va": "0x20000",
+        "string_va": "0x198268",
+        "string_file_offset": 1671784,
+        "string": "Requested functionality has been deprecated"
+      },
+      {
+        "code": 27,
+        "jump_table_entry_va": "0x198350",
+        "jump_target_va": "0x1fff0",
+        "string_va": "0x198039",
+        "string_file_offset": 1671225,
+        "string": "System is not in ready state"
+      },
+      {
+        "code": 28,
+        "jump_table_entry_va": "0x198354",
+        "jump_target_va": "0x1ffe0",
+        "string_va": "0x19801c",
+        "string_file_offset": 1671196,
+        "string": "No supported GPUs were found"
+      },
+      {
+        "code": 29,
+        "jump_table_entry_va": "0x198358",
+        "jump_target_va": "0x1ffd0",
+        "string_va": "0x198228",
+        "string_file_offset": 1671720,
+        "string": "Resource not in correct state to perform requested operation"
+      },
+      {
+        "code": 30,
+        "jump_table_entry_va": "0x19835c",
+        "jump_target_va": "0x1ffc0",
+        "string_va": "0x1981f8",
+        "string_file_offset": 1671672,
+        "string": "Reset type is not supported for given device"
+      }
+    ],
+    "default_return_block_va": "0x1fcd0",
+    "default_string_va": "0x19800e",
+    "default_string": "Unknown Error",
+    "default_block_sha256": "3585b4d53d21f2508926a252430c8e7a373c3e7c98406f3c3b5e65b60063bdab"
+  },
+  "static_decoder": "Python struct + ELF PT_LOAD virtual-address mapping, corroborated by direct original-library calls",
+  "partial_coverage": "Only nvmlErrorString and nvmlSystemGetNVMLVersion are reimplemented. Other exports are neither supplied nor claimed compatible."
+}

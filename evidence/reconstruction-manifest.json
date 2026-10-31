@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "target_release": "595.99.02",
+  "target_abi": "Linux amd64 System V C ABI",
+  "scope": "selected userspace routines",
+  "native_export_count": 10,
+  "extra_project_specific_exports": [
+    "nvrsNvencDecodeApiVersion"
+  ],
+  "reconstructed": [
+    {
+      "name": "nvmlErrorString",
+      "source": "src/nvml.rs",
+      "original_path": "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02",
+      "original_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+      "original_build_id": "905d309fa6cea50f6607203c9843f5cea72efa77",
+      "original_elf_virtual_address": "0x1ff90",
+      "original_symbol_size": 520,
+      "coverage": "explicitly scoped behavior; see component notes",
+      "evidence": "evidence/nvml/"
+    },
+    {
+      "name": "nvmlSystemGetNVMLVersion",
+      "source": "src/nvml.rs",
+      "original_path": "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02",
+      "original_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+      "original_build_id": "905d309fa6cea50f6607203c9843f5cea72efa77",
+      "original_elf_virtual_address": "0x1ff50",
+      "original_symbol_size": 54,
+      "coverage": "explicitly scoped behavior; see component notes",
+      "evidence": "evidence/nvml/"
+    },
+    {
+      "name": "cuGetErrorName",
+      "source": "src/cuda.rs",
+      "original_path": "/usr/lib/x86_64-linux-gnu/libcuda.so.595.99.02",
+      "original_sha256": "192d4eedb1b39f0568f2b5423d35227d13b32b9025599e1968a9081982da207d",
+      "original_build_id": "d1f87d481dafdcf05cb82430fdee0d8ed8f6b239",
+      "original_elf_virtual_address": "0x3128f0",
+      "original_symbol_size": 70,
+      "coverage": "explicitly scoped behavior; see component notes",
+      "evidence": "evidence/cuda/"
+    },
+    {
+      "name": "cuGetErrorString",
+      "source": "src/cuda.rs",
+      "original_path": "/usr/lib/x86_64-linux-gnu/libcuda.so.595.99.02",
+      "original_sha256": "192d4eedb1b39f0568f2b5423d35227d13b32b9025599e1968a9081982da207d",
+      "original_build_id": "d1f87d481dafdcf05cb82430fdee0d8ed8f6b239",
+      "original_elf_virtual_address": "0x2f98e0",
+      "original_symbol_size": 70,
+      "coverage": "explicitly scoped behavior; see component notes",
+      "evidence": "evidence/cuda/"
+    },
+    {
+      "name": "cuDriverGetVersion",
+      "source": "src/cuda.rs",
+      "original_path": "/usr/lib/x86_64-linux-gnu/libcuda.so.595.99.02",
+      "original_sha256": "192d4eedb1b39f0568f2b5423d35227d13b32b9025599e1968a9081982da207d",
+      "original_build_id": "d1f87d481dafdcf05cb82430fdee0d8ed8f6b239",
+      "original_elf_virtual_address": "0x312990",
+      "original_symbol_size": 70,
+      "coverage": "explicitly scoped behavior; see component notes",
+      "evidence": "evidence/cuda/"
+    },
+    {
+      "name": "NvEncodeAPIGetMaxSupportedVersion",
+      "source": "src/nvenc.rs",
+      "original_path": "/usr/lib/x86_64-linux-gnu/libnvidia-encode.so.595.99.02",
+      "original_sha256": "2dcf63dce0a05ca17eadfc7feb1800036bbcdbd3f34dec2ed73680d38089bbb9",
+      "original_build_id": "abb466dbd64805a87fd1f8a4c440773f53b20c91",
+      "original_elf_virtual_address": "0x38eb0",
+      "original_symbol_size": 165,
+      "coverage": "explicitly scoped behavior; see component notes",
+      "evidence": "evidence/nvenc/"
+    },
+    {
+      "name": "NvOFGetMaxSupportedApiVersion",
+      "source": "src/opticalflow.rs",
+      "original_path": "/usr/lib/x86_64-linux-gnu/libnvidia-opticalflow.so.595.99.02",
+      "original_sha256": "f79d816b006338948fd777e82bdabf1524ec590590e3dcbc7ed513fe6cd941c4",
+      "original_build_id": "7a4ca615be765017e4137b4ea304724e3c91062e",
+      "original_elf_virtual_address": "0x5280",
+      "original_symbol_size": 22,
+      "coverage": "explicitly scoped behavior; see component notes",
+      "evidence": "evidence/opticalflow/"
+    },
+    {
+      "name": "_nv023tls",
+      "source": "src/tls.rs",
+      "original_path": "/usr/lib/x86_64-linux-gnu/libnvidia-tls.so.595.99.02",
+      "original_sha256": "d078f608c3c77471f1bb2dca4aedc567e2dd319e45e07aba40d85ac30aa1d67d",
+      "original_build_id": "36c409d51ac4f818081d38d4273d79cc283a0a78",
+      "original_elf_virtual_address": "0x2b60",
+      "original_symbol_size": 43,
+      "coverage": "explicitly scoped behavior; see component notes",
+      "evidence": "evidence/tls/"
+    },
+    {
+      "name": "_nv021tls",
+      "source": "src/tls.rs",
+      "original_path": "/usr/lib/x86_64-linux-gnu/libnvidia-tls.so.595.99.02",
+      "original_sha256": "d078f608c3c77471f1bb2dca4aedc567e2dd319e45e07aba40d85ac30aa1d67d",
+      "original_build_id": "36c409d51ac4f818081d38d4273d79cc283a0a78",
+      "original_elf_virtual_address": "0x2b00",
+      "original_symbol_size": 11,
+      "coverage": "explicitly scoped behavior; see component notes",
+      "evidence": "evidence/tls/"
+    },
+    {
+      "name": "_nv028tls",
+      "source": "src/tls.rs",
+      "original_path": "/usr/lib/x86_64-linux-gnu/libnvidia-tls.so.595.99.02",
+      "original_sha256": "d078f608c3c77471f1bb2dca4aedc567e2dd319e45e07aba40d85ac30aa1d67d",
+      "original_build_id": "36c409d51ac4f818081d38d4273d79cc283a0a78",
+      "original_elf_virtual_address": "0x2af0",
+      "original_symbol_size": 7,
+      "coverage": "explicitly scoped behavior; see component notes",
+      "evidence": "evidence/tls/"
+    }
+  ],
+  "library_sha256": "59df2f92e142feb0587298474963b8f1b25b380b183f0b3f4b576d24e271a5cb",
+  "validation": "validation/final/summary.json",
+  "remaining": [
+    "graphics rendering",
+    "CUDA execution and lifecycle",
+    "device management and telemetry",
+    "video encoding and decoding",
+    "full ELF TLS dispatch ABI",
+    "i386 implementation",
+    "original instrumentation/teardown paths"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "original_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+  "symbol": "nvmlSystemGetProcessName",
+  "virtual_address": "0x4b150",
+  "size": 463,
+  "rea_evidence_id": "ev_2cd705ed57a17e1d70352342546145aead4bf8d3bb67db64c525b33980654a76",
+  "observed_control_flow": [
+    "Wrapper calls helper0x1fea0 before validating name or length.",
+    "Helper0x1fea0 returns1 if the state field at0x2807c8 is zero; further state checks also return1 unless initialized for the current process.",
+    "Wrapper returns the helper error directly when nonzero.",
+    "Only after a zero helper return does wrapper call0x4b0f0.",
+    "Helper0x4b0f0 returns2 for a null destination or zero length; otherwise resolves a backend context from0x11164a0, then a function pointer through context+0xc0 and table+0x10.",
+    "Absent backend/function pointers return3; a nonnull pointer is tail-called with context,pid,name,length."
+  ],
+  "dynamic_observation": "96 original-only calls without initialization all returned1; all nonnull output buffers remained unchanged.",
+  "unresolved": [
+    "Actual initialized backend identity and behavior",
+    "Whether executable path, argv[0], comm, basename or cmdline is returned",
+    "Underlying process filesystem read operations",
+    "Initialized truncation, NUL termination and length rules",
+    "Initialized PID and permission status mapping"
+  ],
+  "implementation_decision": "Skipped. Supplying an unconditional uninitialized result would be a stub, not a recovered implementation.",
+  "evidence_boundary": "REA supplies wrapper disassembly. Exact helper ranges were independently read with GNU objdump and saved as .s files; their semantics are static observations plus inferred state-role names."
+}

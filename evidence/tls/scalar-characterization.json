@@ -1,0 +1,40 @@
+{
+  "target": "/usr/lib/x86_64-linux-gnu/libnvidia-tls.so.595.99.02",
+  "sha256": "d078f608c3c77471f1bb2dca4aedc567e2dd319e45e07aba40d85ac30aa1d67d",
+  "version_handshake": [
+    {
+      "input": null,
+      "return_is_null": false,
+      "return_text": "595.99.02"
+    },
+    {
+      "input": "595.99.02",
+      "return_is_null": true,
+      "return_text": null
+    },
+    {
+      "input": "595.99.03",
+      "return_is_null": false,
+      "return_text": "595.99.02"
+    },
+    {
+      "input": "",
+      "return_is_null": false,
+      "return_text": "595.99.02"
+    },
+    {
+      "input": "595.99.02\u0000ignored",
+      "return_is_null": true,
+      "return_text": null
+    }
+  ],
+  "process_flag": {
+    "initial": 0,
+    "after_set": 1,
+    "after_repeated_set": 1
+  },
+  "limitations": [
+    "Characterization only; no thread callback or dispatch API invoked",
+    "Runs in a short-lived Python process and does not change system driver files"
+  ]
+}
