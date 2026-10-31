@@ -17,7 +17,7 @@ PACKAGE = 'nvidia-userspace-re'
 MAINTAINER = 'nearbythrow2077 <158324986+nearbythrow2077@users.noreply.github.com>'
 DESCRIPTION = '''Experimental NVIDIA userspace reconstruction in Rust
  Selected NVIDIA 595.99.02 userspace API routines, including read-only
- NVML initialization, enumeration, identity and process-name queries.
+ NVML initialization, enumeration, identity, memory and process-name queries.
  Includes an independent direct-kernel backend, C header and demos.
  This partial implementation does not provide graphics rendering,
  CUDA execution, video encoding or runtime telemetry.
@@ -51,7 +51,7 @@ def install(source, destination, mode=0o644):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--outdir', type=Path, default=ROOT / 'dist')
+    parser.add_argument('--outdir', type=Path, help='Default: dist/<upstream-version>')
     parser.add_argument('--target-dir', type=Path, default=ROOT / 'target/debian')
     parser.add_argument('--allow-dirty', action='store_true', help='For local packaging development only')
     args = parser.parse_args()
@@ -65,8 +65,10 @@ def main():
     dirty = bool(output(['git', 'status', '--porcelain', '--untracked-files=normal'], cwd=ROOT))
     if dirty and not args.allow_dirty:
         parser.error('commit source changes first, or use --allow-dirty for a local test build')
-    version = tomllib.loads((ROOT / 'Cargo.toml').read_text())['package']['version'] + '-1'
-    outdir = args.outdir.resolve()
+    upstream = tomllib.loads((ROOT / 'Cargo.toml').read_text())['package']['version']
+    version = upstream + '-1'
+    count = json.loads((ROOT / 'evidence/reconstruction-manifest.json').read_text())['native_export_count']
+    outdir = (args.outdir or ROOT / 'dist' / upstream).resolve()
     outdir.mkdir(parents=True, exist_ok=True)
     package = outdir / f'{PACKAGE}_{version}_amd64.deb'
     if package.exists():
@@ -99,12 +101,13 @@ def main():
         docs = stage / f'usr/share/doc/{PACKAGE}'
         compress(docs / 'README.md.gz', (ROOT / 'README.md').read_bytes())
         copyright_text = (ROOT / 'LICENSE').read_text() + '\n\nPublic UAPI compatibility declarations:\n\n' + (ROOT / 'evidence/device-backend/NVIDIA-UAPI-NOTICE.txt').read_text()
+        copyright_text += '\n\nPublic RM UAPI declarations:\n\n' + (ROOT / 'evidence/rm-backend/NVIDIA-RM-UAPI-NOTICE.txt').read_text()
         docs.mkdir(parents=True, exist_ok=True)
         (docs / 'copyright').write_text(copyright_text)
         date = datetime.fromtimestamp(epoch, timezone.utc).strftime('%a, %d %b %Y %H:%M:%S +0000')
         changelog = f'''{PACKAGE} ({version}) unstable; urgency=medium
 
-  * Package the 31-export Rust reconstruction and read-only NVML backend.
+  * Package the {count}-export Rust reconstruction and scoped NVML backend.
   * Include isolated library, header, demos, licenses and build metadata.
 
  -- {MAINTAINER}  {date}
@@ -112,7 +115,8 @@ def main():
         compress(docs / 'changelog.Debian.gz', changelog.encode())
         for name in ['query', 'devices']:
             install(ROOT / f'examples/{name}.c', docs / f'examples/{name}.c')
-            compress(stage / f'usr/share/man/man1/nvrs-{name}.1.gz', (ROOT / f'packaging/nvrs-{name}.1').read_bytes())
+            manual = (ROOT / f'packaging/nvrs-{name}.1').read_text().replace('nvidia-userspace-re 0.1.0', 'nvidia-userspace-re ' + upstream)
+            compress(stage / f'usr/share/man/man1/nvrs-{name}.1.gz', manual.encode())
         # The demos depend only on this private library and libc. Their startup
         # code also requires glibc 2.34; dpkg-shlibdeps inspects the Rust library
         # for its exact libc/libgcc symbol dependencies. No NVIDIA library is a

@@ -1,0 +1,10 @@
+{
+  "alloc": 48,
+  "control": 32,
+  "free": 16,
+  "device_params": 56,
+  "subdevice_params": 4,
+  "fb_info": 1028,
+  "alloc_status_offset": 40,
+  "control_status_offset": 28
+}

@@ -1,0 +1,7 @@
+{
+  "output": "/home/spectre/Documents/Codex/2026-10-31/thi/outputs/nvidia-userspace-rust/validation/rm-backed-final/nvml-lifecycle.json",
+  "phase": "lifecycle",
+  "failure_count": 0,
+  "case_count": 168,
+  "identity": null
+}

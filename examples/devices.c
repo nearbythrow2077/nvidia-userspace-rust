@@ -25,6 +25,16 @@ int main(void) {
             check(nvmlDeviceGetPciInfo_v3(device, &pci), "PCI")) goto finish;
         printf("GPU %u: %s\n  UUID: %s\n  PCI: %s\n  VBIOS: %s\n",
                i, name, uuid, pci.busId, vbios);
+        nvmlMemory_v2_t memory = {.version = NVML_MEMORY_V2_VERSION};
+        nvmlBAR1Memory_t bar1 = {0};
+        if (check(nvmlDeviceGetMemoryInfo_v2(device, &memory), "framebuffer memory") ||
+            check(nvmlDeviceGetBAR1MemoryInfo(device, &bar1), "BAR1 memory")) goto finish;
+        printf("  Framebuffer bytes: total=%llu reserved=%llu free=%llu used=%llu\n"
+               "  BAR1 bytes: total=%llu free=%llu used=%llu\n",
+               (unsigned long long)memory.total, (unsigned long long)memory.reserved,
+               (unsigned long long)memory.free, (unsigned long long)memory.used,
+               (unsigned long long)bar1.bar1Total, (unsigned long long)bar1.bar1Free,
+               (unsigned long long)bar1.bar1Used);
     }
     result = 0;
 finish:

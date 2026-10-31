@@ -41,6 +41,18 @@ int32_t nvmlSystemGetDriverVersion(char *output, uint32_t length);
 /* Returns raw /proc cmdline bytes: interior NULs and later argv may be present. */
 int32_t nvmlSystemGetProcessName(uint32_t pid, char *output, uint32_t length);
 
+typedef struct { uint64_t total, free, used; } nvmlMemory_t;
+typedef struct {
+    uint32_t version;
+    uint64_t total, reserved, free, used;
+} nvmlMemory_v2_t;
+typedef struct { uint64_t bar1Total, bar1Free, bar1Used; } nvmlBAR1Memory_t;
+#define NVML_MEMORY_V2_VERSION UINT32_C(0x02000028)
+/* Legacy used includes reserved; v2 reports reserved and used separately. */
+int32_t nvmlDeviceGetMemoryInfo(nvmlDevice_t device, nvmlMemory_t *output);
+int32_t nvmlDeviceGetMemoryInfo_v2(nvmlDevice_t device, nvmlMemory_v2_t *output);
+int32_t nvmlDeviceGetBAR1MemoryInfo(nvmlDevice_t device, nvmlBAR1Memory_t *output);
+
 int32_t cuGetErrorName(int32_t code, const char **output);
 int32_t cuGetErrorString(int32_t code, const char **output);
 int32_t cuDriverGetVersion(int32_t *output);

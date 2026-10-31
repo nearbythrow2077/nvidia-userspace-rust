@@ -1,0 +1,8 @@
+{
+  "original": "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02",
+  "original_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+  "shim_source_sha256": "332d532724b0101845bcebfd4bafc95a3a11c0d1ee580481b9023c1d21c04d4a",
+  "exit_code": 0,
+  "scope": "Single newly launched owned process; original initialization/count/handle/memory/BAR1/temperature/shutdown; unchanged forwarded ioctls; payload capture capped at4096bytes; no settings or workloads",
+  "record_count": 51
+}

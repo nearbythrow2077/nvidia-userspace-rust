@@ -1,0 +1,56 @@
+[
+  {
+    "path": "src/common/sdk/nvidia/inc/nvos.h",
+    "git_blob_sha": "d0dfa4e8f0fa395071b2643a456f92370af467ff",
+    "sha256": "5786e4c046f08dd627f13760474599624d578325938fe269cb4321c2e3502c02",
+    "source_url": "https://github.com/NVIDIA/open-gpu-kernel-modules/blob/595.99.02/src/common/sdk/nvidia/inc/nvos.h"
+  },
+  {
+    "path": "src/common/sdk/nvidia/inc/class/cl0000.h",
+    "git_blob_sha": "b56b157d79ff7c7ffb5246925633657a38e42a18",
+    "sha256": "2f8c158b1e0d55fb425497054539e9dcb24002ec5e4949dd56b9b2b8e17d0208",
+    "source_url": "https://github.com/NVIDIA/open-gpu-kernel-modules/blob/595.99.02/src/common/sdk/nvidia/inc/class/cl0000.h"
+  },
+  {
+    "path": "src/common/sdk/nvidia/inc/class/cl0080.h",
+    "git_blob_sha": "9e9aad27cc18d70768580908493f73df139050f7",
+    "sha256": "8829ae3793aaad80dc8e9b560882d4e900565de7ce7832c0ea0ceffe7fe12b08",
+    "source_url": "https://github.com/NVIDIA/open-gpu-kernel-modules/blob/595.99.02/src/common/sdk/nvidia/inc/class/cl0080.h"
+  },
+  {
+    "path": "src/common/sdk/nvidia/inc/class/cl2080.h",
+    "git_blob_sha": "a85a662328004e35e1ab1d5eb0c11de7d7010845",
+    "sha256": "6f0c32970e6ba7e56dec28c44594b41570237bf74b1ea33ab5e8bcd139805351",
+    "source_url": "https://github.com/NVIDIA/open-gpu-kernel-modules/blob/595.99.02/src/common/sdk/nvidia/inc/class/cl2080.h"
+  },
+  {
+    "path": "src/common/sdk/nvidia/inc/ctrl/ctrl0000/ctrl0000gpu.h",
+    "git_blob_sha": "095abe3f80ae660b3cee846176311676bc001bba",
+    "sha256": "68f4a7e9cc28e1ac97709315c89fc5e76954d7abcb96c14c51e740c9cedb897d",
+    "source_url": "https://github.com/NVIDIA/open-gpu-kernel-modules/blob/595.99.02/src/common/sdk/nvidia/inc/ctrl/ctrl0000/ctrl0000gpu.h"
+  },
+  {
+    "path": "src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080fb.h",
+    "git_blob_sha": "634205569c086b7800203c10c7f21f9164fc5bb7",
+    "sha256": "16d23044bec586dc6ea157cc6b047f86aa8f8d297c41fe3d3c32a46d7c41d689",
+    "source_url": "https://github.com/NVIDIA/open-gpu-kernel-modules/blob/595.99.02/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080fb.h"
+  },
+  {
+    "path": "src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080thermal.h",
+    "git_blob_sha": "25d6c426fdd3e42b5495736348cd46db4ffc7563",
+    "sha256": "da97660e5dbbe7aca5195ccf7e7ff8c5aae67f2c7565410a2103de70dbb34f36",
+    "source_url": "https://github.com/NVIDIA/open-gpu-kernel-modules/blob/595.99.02/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080thermal.h"
+  },
+  {
+    "path": "src/common/sdk/nvidia/inc/ctrl/ctrlxxxx.h",
+    "git_blob_sha": "c51ea2b4c02731c0b44e6481cec88b00d81b12fc",
+    "sha256": "3c34cab9ddee358b3480a96795ec5068eae1c3f2328921a8d0a83d0d3f751db7",
+    "source_url": "https://github.com/NVIDIA/open-gpu-kernel-modules/blob/595.99.02/src/common/sdk/nvidia/inc/ctrl/ctrlxxxx.h"
+  },
+  {
+    "path": "src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080base.h",
+    "git_blob_sha": "960586c98726de4218773e43c489c2e55b86f7aa",
+    "sha256": "e941e7e92572578711a9de3f9c5cc10228bd94a3a2e1c49ce83ee06df6462023",
+    "source_url": "https://github.com/NVIDIA/open-gpu-kernel-modules/blob/595.99.02/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080base.h"
+  }
+]

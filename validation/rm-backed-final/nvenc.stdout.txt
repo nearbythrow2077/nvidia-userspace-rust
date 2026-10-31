@@ -1,0 +1,97 @@
+{
+  "status": "passed",
+  "original_path": "/usr/lib/x86_64-linux-gnu/libnvidia-encode.so.595.99.02",
+  "original_sha256": "2dcf63dce0a05ca17eadfc7feb1800036bbcdbd3f34dec2ed73680d38089bbb9",
+  "rebuilt_path": "/home/spectre/Documents/Codex/2026-10-31/thi/outputs/nvidia-userspace-rust/bin/libnvidia_userspace_re.so",
+  "rebuilt_sha256": "ef30d48380b4b4b7ac3d12f23856f3029d168b06e263823b80883d69daa6407f",
+  "max_supported_version": {
+    "value": 208,
+    "major": 13,
+    "minor": 0,
+    "nonnull_cases": 1980,
+    "null_cases": 1,
+    "sentinels_unchanged": true
+  },
+  "version_decoder": {
+    "elf_virtual_address": "0x1c7b0",
+    "analyzed_bytes_sha256": "70c672523deefa709efdffbfb19893922d6f9a5bedd1a4fc3ebc8ab89cac2267",
+    "packed_inputs": 17664,
+    "null_output_cases": 17664,
+    "unaligned_output_cases": 17664,
+    "matched_original": true
+  },
+  "create_instance_characterization_only": {
+    "null_status": 6,
+    "rejected_versions": [
+      {
+        "packed_version": "0x0",
+        "status": 15,
+        "buffer_unchanged": true
+      },
+      {
+        "packed_version": "0xffffff",
+        "status": 15,
+        "buffer_unchanged": true
+      },
+      {
+        "packed_version": "0x1000000",
+        "status": 15,
+        "buffer_unchanged": true
+      },
+      {
+        "packed_version": "0x1ffffff",
+        "status": 15,
+        "buffer_unchanged": true
+      },
+      {
+        "packed_version": "0xf000000",
+        "status": 15,
+        "buffer_unchanged": true
+      },
+      {
+        "packed_version": "0xfffffff",
+        "status": 15,
+        "buffer_unchanged": true
+      },
+      {
+        "packed_version": "0x60000000",
+        "status": 15,
+        "buffer_unchanged": true
+      },
+      {
+        "packed_version": "0x60ffffff",
+        "status": 15,
+        "buffer_unchanged": true
+      },
+      {
+        "packed_version": "0x61000000",
+        "status": 15,
+        "buffer_unchanged": true
+      },
+      {
+        "packed_version": "0x61ffffff",
+        "status": 15,
+        "buffer_unchanged": true
+      },
+      {
+        "packed_version": "0x6f000000",
+        "status": 15,
+        "buffer_unchanged": true
+      },
+      {
+        "packed_version": "0x6fffffff",
+        "status": 15,
+        "buffer_unchanged": true
+      }
+    ],
+    "implemented_in_rust": false
+  },
+  "limits": [
+    "Stateless version logic only",
+    "No encoder or device session opened",
+    "Original NvTool instrumentation is not replicated",
+    "Internal helper address is valid only for the exact verified original SHA-256",
+    "No ABI compatibility or functional equivalence claim for encoding"
+  ]
+}
+

@@ -1,0 +1,74 @@
+{
+  "status": "passed",
+  "scope": "Owned RM objects and live read-only kernel memory queries; no NVIDIA userspace library loaded",
+  "gpu_id": 256,
+  "device_instance": 0,
+  "subdevice_instance": 0,
+  "memory_bytes": {
+    "total": 4294967296,
+    "reserved": 398786560,
+    "free": 3847356416,
+    "used_v2": 48824320
+  },
+  "bar1_bytes": {
+    "total": 268435456,
+    "free": 263913472,
+    "used": 4521984
+  },
+  "calls": [
+    {
+      "nr": 210,
+      "size": 72,
+      "return": 0,
+      "status": null
+    },
+    {
+      "nr": 43,
+      "size": 48,
+      "return": 0,
+      "status": 0
+    },
+    {
+      "nr": 42,
+      "size": 32,
+      "return": 0,
+      "status": 0
+    },
+    {
+      "nr": 42,
+      "size": 32,
+      "return": 0,
+      "status": 0
+    },
+    {
+      "nr": 43,
+      "size": 48,
+      "return": 0,
+      "status": 0
+    },
+    {
+      "nr": 43,
+      "size": 48,
+      "return": 0,
+      "status": 0
+    },
+    {
+      "nr": 42,
+      "size": 32,
+      "return": 0,
+      "status": 0
+    },
+    {
+      "nr": 42,
+      "size": 32,
+      "return": 0,
+      "status": 0
+    },
+    {
+      "nr": 41,
+      "size": 16,
+      "return": 0,
+      "status": 0
+    }
+  ]
+}

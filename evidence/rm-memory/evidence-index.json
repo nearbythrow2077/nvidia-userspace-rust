@@ -1,0 +1,53 @@
+{
+  "target_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+  "status": "Physical-memory Rust implementation validated on recorded GPU; thermal analysis partial; full parity unresolved",
+  "rea_records": [
+    {
+      "path": "evidence/rm-memory/rea-nvmlDeviceGetBAR1MemoryInfo.json",
+      "evidence_id": "ev_792e546066bc9410618481d069f36b7543e5a0bf6260922628bcedb5cd6c8b81"
+    },
+    {
+      "path": "evidence/rm-memory/rea-nvmlDeviceGetMemoryInfo.json",
+      "evidence_id": "ev_47d6251f7e0a9ac54b3481656b8ef088907291ea7f44d7380c8a6f426413f9b5"
+    },
+    {
+      "path": "evidence/rm-memory/rea-nvmlDeviceGetMemoryInfo_v2.json",
+      "evidence_id": "ev_f5fe1745acc4d14b0e3ff25f6ce0efcc7f505c069a001a999299fb9b403500a4"
+    },
+    {
+      "path": "evidence/rm-memory/rea-nvmlDeviceGetTemperature.json",
+      "evidence_id": "ev_5733290fd6f70b60c37b6f1028849e3af15454cdd0d0951b936875fc704ee797"
+    }
+  ],
+  "files_sha256": {
+    "evidence/rm-memory/NOTES.md": "21f2b8f4e42c6077ecff1f32b15316c9f5a662e08678df7f2d9cb48fc9235b33",
+    "evidence/rm-memory/bar1-device-method.asm": "bc27bea99afbdc5f1332ec7bb54abff41b4e60c8481685b3cc776bf98f477557",
+    "evidence/rm-memory/bar1-final-method.asm": "f1bc5f40ab64667e906a2c35b22feed8c2c1c76fccc285d94c7d9fa435f3af5d",
+    "evidence/rm-memory/bar1-validation.asm": "ecc35867381b9bb4127f4be2a4c5a6bd2705cb5a4aaf63ee097353049c87a7aa",
+    "evidence/rm-memory/differential.json": "42d131602c7d14c7666e103ae25234d47fc4c412dbd65de94bad2f740f9be533",
+    "evidence/rm-memory/live-dispatch.json": "909df01b30504cffd29619e0555dc4dfd5d962b0282cb7e88c73c3a71b8569de",
+    "evidence/rm-memory/memory-device-method.asm": "146142157c158354b310b89fd71a43eeae3f851daba2909beeba627b05d8f475",
+    "evidence/rm-memory/memory-dispatch.asm": "81d4dee6d112e191c6ab036c9b862aede2ec822f43d5eec06541618378162a36",
+    "evidence/rm-memory/memory-final-method.asm": "fa0ad572a3df02cf97a4ebfc5d6bbe75d646b27960f229aa15a888676d41eb6c",
+    "evidence/rm-memory/memory-status-map.json": "384d94a540729fb1333d35d8805558ec590602a3fa677261d7198b492d5915a9",
+    "evidence/rm-memory/memory-status-map.tsv": "40fa5cb53bd2d6d4513258e4cc4d62585c74a5d6dc4894dcc6238570608acfb0",
+    "evidence/rm-memory/memory-v1-adapter.asm": "9b54d815dc624f45f0b109dbdde32f2b355a36e007643ef3d6bc85d0e4598782",
+    "evidence/rm-memory/nvmlDeviceGetBAR1MemoryInfo.asm": "28e68a570350b7205d5762eef80ebda3e69d43b2a0541f6b9f103672fc4db71d",
+    "evidence/rm-memory/nvmlDeviceGetMemoryInfo.asm": "bd55e81225ccb44ef9a558abd06b447be7c5b4fa50932505f3240b6fe365a292",
+    "evidence/rm-memory/nvmlDeviceGetMemoryInfo_v2.asm": "866a4c619df485b403d484268bd23e98831994230bd909706d409cbdcd8ec891",
+    "evidence/rm-memory/nvmlDeviceGetTemperature.asm": "b8a65d9d50debc3c94bd18bd670ac324a377aeae4e55344b96438a2710cd6bfe",
+    "evidence/rm-memory/original-abi.json": "6d98c4ee90e634d731be5e3072e814ec1970c4a8c277641843fd3c38fa8aaf74",
+    "evidence/rm-memory/rea-nvmlDeviceGetBAR1MemoryInfo.json": "3482ce1c6c675a797133434b745e02659dabe40e0523538373314a9d3e1c15e1",
+    "evidence/rm-memory/rea-nvmlDeviceGetMemoryInfo.json": "0f06b34f1168022427f5257af4f336211b39eeea9875dba2f627307490bccffd",
+    "evidence/rm-memory/rea-nvmlDeviceGetMemoryInfo_v2.json": "e4e48dbec770273506c08a0d853da969bd6a5bf1f2ab61bc2a33c4d4339b4e23",
+    "evidence/rm-memory/rea-nvmlDeviceGetTemperature.json": "cef71e3b9e59ce6fbc0e25a74512e8492a14f00dc85885c0c4ff9c57014384c6",
+    "evidence/rm-memory/temperature-core-rm.asm": "aa8ced48c7c76425cd7ae1fd52456a36019c60da75bfb37160051309fe887572",
+    "evidence/rm-memory/temperature-device-method.asm": "c65a7afd5075e70644de04c33085b0c0ebdd3a6132aaa28ae608b030b71ed4c4",
+    "evidence/rm-memory/temperature-discovery.asm": "638ecb378e64d59c62f59bba96a5ab5ff76f554432eb9655f2752044631f6266",
+    "evidence/rm-memory/temperature-validation.asm": "93aa416e63dc9ec441b612f72964fe7282ccf99c10557fe16c27dc37da702dc1",
+    "evidence/rm-memory/thermal-capture-summary.json": "ed2b71c5196c3ff8d03c4c0a4e24d9a175a613e0c99edde753bd02fab2796527"
+  },
+  "probe_sha256": "615cea7c252b72ec8a12e3e476ee21d5087a36fa94db3ef44a09fdb8b4e0388c",
+  "module_sha256": "ad7973a14e0673a8cf4645eb8ff4a5f8b83d58f9b19d1c334bcfc0e4912f6d1e",
+  "validator_sha256": "6f0f834b5176aac86a32735ba61eb54599a6ea92e753f5eccbbd0c96ac856d84"
+}

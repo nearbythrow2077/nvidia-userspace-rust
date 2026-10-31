@@ -2,8 +2,8 @@
   "schema_version": 1,
   "target_release": "595.99.02",
   "target_abi": "Linux amd64 System V C ABI",
-  "scope": "selected userspace routines and read-only physical NVML subsystem",
-  "native_export_count": 31,
+  "scope": "Selected userspace routines and scoped RM-backed NVML identity/memory subsystem",
+  "native_export_count": 34,
   "extra_project_specific_exports": [
     "nvrsNvencDecodeApiVersion"
   ],
@@ -127,8 +127,9 @@
       "original_build_id": "905d309fa6cea50f6607203c9843f5cea72efa77",
       "original_elf_virtual_address": "0x20be0",
       "original_symbol_size": 7,
-      "coverage": "Observed read-only physical GPU API behavior on the recorded host; independent direct-kernel backend; see component notes",
-      "evidence": "evidence/device-api/"
+      "coverage": "Observed scoped lifecycle with real RM root allocation/free; full original initialization/control/recovery sequence unproved",
+      "evidence": "evidence/device-api/",
+      "backend_source": "src/rm_backend.rs"
     },
     {
       "name": "nvmlInit",
@@ -139,8 +140,9 @@
       "original_build_id": "905d309fa6cea50f6607203c9843f5cea72efa77",
       "original_elf_virtual_address": "0x21120",
       "original_symbol_size": 299,
-      "coverage": "Observed read-only physical GPU API behavior on the recorded host; independent direct-kernel backend; see component notes",
-      "evidence": "evidence/device-api/"
+      "coverage": "Observed scoped lifecycle with real RM root allocation/free; full original initialization/control/recovery sequence unproved",
+      "evidence": "evidence/device-api/",
+      "backend_source": "src/rm_backend.rs"
     },
     {
       "name": "nvmlInitWithFlags",
@@ -151,8 +153,9 @@
       "original_build_id": "905d309fa6cea50f6607203c9843f5cea72efa77",
       "original_elf_virtual_address": "0x20910",
       "original_symbol_size": 710,
-      "coverage": "Observed read-only physical GPU API behavior on the recorded host; independent direct-kernel backend; see component notes",
-      "evidence": "evidence/device-api/"
+      "coverage": "Observed scoped lifecycle with real RM root allocation/free; full original initialization/control/recovery sequence unproved",
+      "evidence": "evidence/device-api/",
+      "backend_source": "src/rm_backend.rs"
     },
     {
       "name": "nvmlShutdown",
@@ -163,8 +166,9 @@
       "original_build_id": "905d309fa6cea50f6607203c9843f5cea72efa77",
       "original_elf_virtual_address": "0x20ef0",
       "original_symbol_size": 546,
-      "coverage": "Observed read-only physical GPU API behavior on the recorded host; independent direct-kernel backend; see component notes",
-      "evidence": "evidence/device-api/"
+      "coverage": "Observed scoped lifecycle with real RM root allocation/free; full original initialization/control/recovery sequence unproved",
+      "evidence": "evidence/device-api/",
+      "backend_source": "src/rm_backend.rs"
     },
     {
       "name": "nvmlDeviceGetCount_v2",
@@ -369,12 +373,48 @@
       "original_symbol_size": 463,
       "coverage": "Observed read-only physical GPU API behavior on the recorded host; independent direct-kernel backend; see component notes",
       "evidence": "evidence/process-name-live/"
+    },
+    {
+      "name": "nvmlDeviceGetMemoryInfo",
+      "source": "src/nvml_memory.rs",
+      "body_source": "src/rm_backend.rs",
+      "original_path": "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02",
+      "original_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+      "original_build_id": "905d309fa6cea50f6607203c9843f5cea72efa77",
+      "original_elf_virtual_address": "0x3e860",
+      "original_symbol_size": 474,
+      "coverage": "Recovered physical framebuffer/BAR1 ABI; real RM query, thirty exact ABI/guard cases and fifteen bracketed live samples on one GPU; full parity unproved",
+      "evidence": "evidence/rm-memory/"
+    },
+    {
+      "name": "nvmlDeviceGetMemoryInfo_v2",
+      "source": "src/nvml_memory.rs",
+      "body_source": "src/rm_backend.rs",
+      "original_path": "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02",
+      "original_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+      "original_build_id": "905d309fa6cea50f6607203c9843f5cea72efa77",
+      "original_elf_virtual_address": "0x3e620",
+      "original_symbol_size": 474,
+      "coverage": "Recovered physical framebuffer/BAR1 ABI; real RM query, thirty exact ABI/guard cases and fifteen bracketed live samples on one GPU; full parity unproved",
+      "evidence": "evidence/rm-memory/"
+    },
+    {
+      "name": "nvmlDeviceGetBAR1MemoryInfo",
+      "source": "src/nvml_memory.rs",
+      "body_source": "src/rm_backend.rs",
+      "original_path": "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02",
+      "original_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+      "original_build_id": "905d309fa6cea50f6607203c9843f5cea72efa77",
+      "original_elf_virtual_address": "0x880e0",
+      "original_symbol_size": 474,
+      "coverage": "Recovered physical framebuffer/BAR1 ABI; real RM query, thirty exact ABI/guard cases and fifteen bracketed live samples on one GPU; full parity unproved",
+      "evidence": "evidence/rm-memory/"
     }
   ],
-  "library_sha256": "facd0a7243382ea5906ac7b2ce1bd972a95674342eacbb7fd5e461112159a90a",
-  "validation": "validation/kernel-backed-final/summary.json",
+  "library_sha256": "ef30d48380b4b4b7ac3d12f23856f3029d168b06e263823b80883d69daa6407f",
+  "validation": "validation/rm-backed-final/summary.json",
   "remaining": [
-    "read-only runtime telemetry",
+    "Remaining NVML telemetry and controls; full initialization/attachment/failure behavior",
     "full Resource Manager attachment/teardown and recovery",
     "multi-GPU/MIG/excluded-device/hotplug/fork behavior",
     "graphics rendering",
@@ -383,5 +423,6 @@
     "full ELF TLS dispatch ABI",
     "i386 implementation",
     "original instrumentation/teardown paths"
-  ]
+  ],
+  "full_behavioral_parity": false
 }
