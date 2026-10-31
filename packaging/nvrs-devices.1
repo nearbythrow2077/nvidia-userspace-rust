@@ -1,0 +1,21 @@
+.TH NVRS-DEVICES 1 "November 2026" "nvidia-userspace-re 0.1.0"
+.SH NAME
+nvrs-devices \- query GPU identity through the reconstructed Rust NVML backend
+.SH SYNOPSIS
+.B nvrs-devices
+.SH DESCRIPTION
+Initializes the independent read-only backend and prints physical GPU count,
+name, UUID, PCI address and VBIOS version. Releases the session before exit.
+.PP
+Requires the existing NVIDIA 595.99.02 kernel driver and access to
+/dev/nvidiactl, /proc/driver/nvidia and PCI sysfs. A sandbox that hides the
+device node may report Driver Not Loaded while the host driver works.
+.PP
+This experimental partial implementation has been tested with one GTX 1650 Ti.
+It does not implement rendering, CUDA execution, encoding or runtime telemetry.
+.SH EXIT STATUS
+Returns zero on success and one when initialization or a query fails.
+.SH SEE ALSO
+.BR nvrs-query (1)
+.PP
+/usr/share/doc/nvidia-userspace-re/README.md.gz

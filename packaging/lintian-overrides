@@ -1,0 +1,3 @@
+# Distributed through a private GitHub release, not uploaded to the Debian
+# archive, so an initial Debian Intent To Package bug does not apply.
+nvidia-userspace-re: initial-upload-closes-no-bugs
