@@ -1,0 +1,18 @@
+.TH NVRS-QUERY 1 "November 2026" "nvidia-userspace-re 0.1.0"
+.SH NAME
+nvrs-query \- demonstrate reconstructed NVIDIA userspace scalar APIs
+.SH SYNOPSIS
+.B nvrs-query
+.SH DESCRIPTION
+Prints the recovered NVML, CUDA, NVENC and optical flow interface version
+values and selected error strings. Runs assertions against the reconstructed
+scalar APIs. Does not require NVIDIA device access.
+.PP
+The values describe the analyzed NVIDIA 595.99.02 build. This experimental
+partial library does not implement GPU workloads or rendering.
+.SH EXIT STATUS
+Returns zero on success. An assertion failure terminates the process.
+.SH SEE ALSO
+.BR nvrs-devices (1)
+.PP
+/usr/share/doc/nvidia-userspace-re/README.md.gz

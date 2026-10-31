@@ -43,6 +43,49 @@ GPU 0: NVIDIA GeForce GTX 1650 Ti
 
 The library contains the recovered Rust implementation and static dictionaries. Only the differential validators load the original NVIDIA libraries to compare results. Device initialization opens the kernel control node read-only, queries and checks its version, and enumerates cards using the public card-information ioctl. Name, UUID, VBIOS and subsystem metadata are correlated with kernel proc/sysfs records. No Resource Manager allocation or GPU workload is involved. The public UAPI declarations retain their [MIT notice](evidence/device-backend/NVIDIA-UAPI-NOTICE.txt).
 
+## Debian package and GitHub release
+
+The experimental amd64 package installs the library under
+`/usr/lib/x86_64-linux-gnu/nvidia-userspace-re/`, the C header under
+`/usr/include/nvidia-userspace-re/`, and two commands: `nvrs-query` and
+`nvrs-devices`. Its runtime dependencies are generated from the actual ELF
+symbols; this release needs `libc6 (>= 2.34)` and `libgcc-s1 (>= 4.2)`.
+GPU queries additionally need the existing 595.99.02 kernel driver.
+
+The [v0.1.0 release](https://github.com/nearbythrow2077/nvidia-userspace-rust/releases/tag/v0.1.0)
+is in the same private repository. Download and install with an authenticated
+GitHub CLI:
+
+```sh
+gh release download v0.1.0 --repo nearbythrow2077/nvidia-userspace-rust \
+  --pattern 'nvidia-userspace-re_0.1.0-1_amd64.deb' --pattern SHA256SUMS
+sha256sum --check --ignore-missing SHA256SUMS
+sudo apt install ./nvidia-userspace-re_0.1.0-1_amd64.deb
+nvrs-query
+nvrs-devices
+```
+
+Build from a clean source checkout without root or network access:
+
+```sh
+python3 packaging/build_deb.py
+python3 packaging/verify_deb.py \
+  --package dist/nvidia-userspace-re_0.1.0-1_amd64.deb \
+  --outdir /tmp/nvrs-deb-check-new --with-live --with-regressions
+```
+
+Build tools: Rust/Cargo, Python 3.11+, a C compiler, GNU binutils, `dpkg-dev`
+and `dpkg`. Verification also uses `lintian`; hardware-backed API comparisons
+need the recorded original NVIDIA libraries and actual device access.
+The builder uses the Git commit timestamp as `SOURCE_DATE_EPOCH`, normalizes
+archive ownership, permissions, timestamps and gzip headers, strips binaries,
+and writes `SHA256SUMS` and `build-info.json`. Verification extracts into a new
+directory, checks all file hashes, paths, dependencies, ownership and C exports,
+compiles against the extracted header, and runs the relocated demos. It does
+not install the package or change the host package database. Release assets
+include the validation report. `--allow-dirty` is available for local packaging
+development; published builds use clean committed source.
+
 ## Reconstructed public entry points
 
 | Component | Entry point | Recovered behavior |
