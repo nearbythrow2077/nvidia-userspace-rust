@@ -1,0 +1,45 @@
+{
+  "original_path": "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02",
+  "original_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+  "commands": [
+    {
+      "command": [
+        "objdump",
+        "-d",
+        "-M",
+        "intel",
+        "--start-address=0x3a210",
+        "--stop-address=0x3a340",
+        "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02"
+      ],
+      "output": "evidence/device-api/pci-parser.asm",
+      "sha256": "51ce3dcce9b744767833ed86df35cf6930b85f15ca5597665d098dc580ec39af"
+    },
+    {
+      "command": [
+        "objdump",
+        "-d",
+        "-M",
+        "intel",
+        "--start-address=0x3a4a0",
+        "--stop-address=0x3a620",
+        "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02"
+      ],
+      "output": "evidence/device-api/pci-lookup.asm",
+      "sha256": "251219a3bb9f3248dea8bb520043d7b2da3f60ebfd3d062f74af4053849a2fa9"
+    },
+    {
+      "command": [
+        "objdump",
+        "-s",
+        "-j",
+        ".rodata",
+        "--start-address=0x19bc20",
+        "--stop-address=0x19bc60",
+        "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02"
+      ],
+      "output": "evidence/device-api/pci-formats.asm",
+      "sha256": "c09408cb0476e1be43c30bf5e7d51c84d0dbcb4a32f25c5b722ca57ba55c9b77"
+    }
+  ]
+}

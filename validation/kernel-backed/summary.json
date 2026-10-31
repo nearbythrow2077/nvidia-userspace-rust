@@ -1,0 +1,53 @@
+{
+  "status": "failed",
+  "library": "/home/spectre/Documents/Codex/2026-10-31/thi/outputs/nvidia-userspace-rust/bin/libnvidia_userspace_re.so",
+  "library_sha256": "4e7590ec3c41d14f1619294e58da912c0f0e6d4fb5afbd3ad7d07b99a020c527",
+  "components": [
+    {
+      "component": "nvml",
+      "exit_code": 0,
+      "report": "nvml.json"
+    },
+    {
+      "component": "cuda",
+      "exit_code": 0,
+      "report": "cuda.json"
+    },
+    {
+      "component": "nvenc",
+      "exit_code": 0,
+      "report": "nvenc.json"
+    },
+    {
+      "component": "opticalflow",
+      "exit_code": 0,
+      "report": "opticalflow.json"
+    },
+    {
+      "component": "tls",
+      "exit_code": 0,
+      "report": "tls.json"
+    },
+    {
+      "component": "nvml_devices",
+      "exit_code": 0,
+      "report": "nvml-preinit.json"
+    },
+    {
+      "component": "nvml_devices",
+      "exit_code": 0,
+      "report": "nvml-live.json"
+    },
+    {
+      "component": "nvml_devices",
+      "exit_code": 1,
+      "report": "nvml-lifecycle.json"
+    },
+    {
+      "component": "process_name_live",
+      "exit_code": 0,
+      "report": "process-name.json"
+    }
+  ],
+  "scope": "Only the reconstructed, explicitly scoped userspace paths; this does not validate a complete driver"
+}

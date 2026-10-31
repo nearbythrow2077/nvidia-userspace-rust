@@ -1,0 +1,895 @@
+44530 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+44530 close(3)                          = 0
+44530 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0h\201\16\0\0\0\0\0\0\0\0\0@\08\0\v\0@\0\37\0\36\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\350\366\0\0\0\0\0\0\350\366\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\0\1\0\0\0\0\0\0\0\1\0\0\0\0\0\0\0\1\0\0\0\0\0\265\343\7\0\0\0\0\0\265\343\7\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\360\10\0\0\0\0\0\0\360\10\0\0\0\0\0\0\360\10\0\0\0\0\0P\177\5\0\0\0\0\0P\177\5\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\6\0\0\0\0|\16\0\0\0\0\0\0|\16\0\0\0\0\0"..., 832) = 832
+44530 close(3)                          = 0
+44530 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libz.so.1", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\350\261\1\0\0\0\0\0\0\0\0\0@\08\0\v\0@\0\36\0\35\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0 \0\0\0\0\0\0\0 \0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0 \0\0\0\0\0\0\0 \0\0\0\0\0\0\0 \0\0\0\0\0\0\215\34\1\0\0\0\0\0\215\34\1\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0@\1\0\0\0\0\0\0@\1\0\0\0\0\0\0@\1\0\0\0\0\0t^\0\0\0\0\0\0t^\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\6\0\0\0p\254\1\0\0\0\0\0p\254\1\0\0\0\0\0"..., 832) = 832
+44530 close(3)                          = 0
+44530 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libexpat.so.1", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\300\321\2\0\0\0\0\0\0\0\0\0@\08\0\v\0@\0\35\0\34\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0203\0\0\0\0\0\0\0203\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\201\344\1\0\0\0\0\0\201\344\1\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0tx\0\0\0\0\0\0tx\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\6\0\0\0000\265\2\0\0\0\0\0000\265\2\0\0\0\0\0"..., 832) = 832
+44530 close(3)                          = 0
+44530 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0@\0\0\0\0\0\0\0\20n \0\0\0\0\0\0\0\0\0@\08\0\16\0@\0@\0?\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\3\0\0\0\0\0\0\20\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\220s\2\0\0\0\0\0\220s\2\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0"..., 832) = 832
+44530 close(3)                          = 0
+44530 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3
+44530 close(3)                          = 0
+44530 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "# Locale name alias data base.\n# Copyright (C) 1996-2024 Free Software Foundation, Inc.\n#\n# This program is free software; you can redistribute it and/or modify\n# it under the terms of the GNU General Public License as published by\n# the Free Software Foun"..., 4096) = 2996
+44530 read(3, "", 4096)                 = 0
+44530 close(3)                          = 0
+44530 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3
+44530 close(3)                          = 0
+44530 openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/.local/bin/python3", 0x7ffc84547300, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/home/spectre/.codex/tmp/arg0-linux/codex-arg0EVn4SC/python3", 0x7ffc84547300, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/home/spectre/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/python3", 0x7ffc84547300, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/home/spectre/.local/bin/python3", 0x7ffc84547300, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/home/spectre/.local/bin/python3", 0x7ffc84547300, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/home/spectre/.local/opt/ast-grep/python3", 0x7ffc84547300, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/home/spectre/.nvm/versions/node/v22.23.3/bin/python3", 0x7ffc84547300, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/home/spectre/Android/Sdk/cmdline-tools/latest/bin/python3", 0x7ffc84547300, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/home/spectre/Android/Sdk/emulator/python3", 0x7ffc84547300, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/home/spectre/Android/Sdk/platform-tools/python3", 0x7ffc84547300, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/home/spectre/.cargo/bin/python3", 0x7ffc84547300, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/home/spectre/.local/bin/python3", 0x7ffc84547300, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/home/spectre/.nix-profile/bin/python3", 0x7ffc84547300, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/nix/var/nix/profiles/default/bin/python3", 0x7ffc84547300, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/local/sbin/python3", 0x7ffc84547300, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/local/bin/python3", 0x7ffc84547300, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/sbin/python3", 0x7ffc84547300, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/bin/python3", {st_mode=S_IFREG|0755, st_size=8020928, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/pyvenv.cfg", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/usr/bin/pyvenv.cfg", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 readlink("/usr/bin/python3", "python3.12", 4096) = 10
+44530 readlink("/usr/bin/python3.12", 0x7ffc84542320, 4096) = -1 EINVAL (Invalid argument)
+44530 openat(AT_FDCWD, "/usr/bin/python3._pth", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/usr/bin/python3.12._pth", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/usr/bin/pybuilddir.txt", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/bin/Modules/Setup.local", 0x7ffc84547300, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/bin/lib/python312.zip", 0x7ffc845470c0, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python312.zip", 0x7ffc84547120, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/bin/lib/python3.12/os.py", 0x7ffc84547120, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/bin/lib/python3.12/os.pyc", 0x7ffc84547120, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/os.py", {st_mode=S_IFREG|0644, st_size=39786, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/bin/lib/python3.12/lib-dynload", 0x7ffc84547120, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload", {st_mode=S_IFDIR|0755, st_size=16384, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload", {st_mode=S_IFDIR|0755, st_size=16384, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/etc/localtime", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "TZif2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\6\0\0\0\4\0\0\0\22\200\0\0\0\207\235\274\272\312\333\214(\314\5q\30\314\2252\250\322t\22\230\1\2\3\2\3\2\0\0R\330\0\0\0\0KF\0\4\0\0MX\0\10\0\0[h\1\fLMT\0MMT\0IST\0+0630\0TZif2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\7\0\0\0\5\0\0\0\26\377\377\377\377&\272\30(\377\377\377\377C\347\3530\377\377\377\377\207\235\274\272\377\377\377\377\312\333\214(\377\377\377\377\314\5q\30\377\377\377\377\314\2252\250\377\377\377\377\322t\22\230\1\2\3\4\3\4\3\0\0R\330\0\0\0\0R\320\0\4\0\0KF\0\10\0\0MX\0\f\0\0[h\1\20LMT"..., 4096) = 285
+44530 read(3, "TZif2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\7\0\0\0\5\0\0\0\26\377\377\377\377&\272\30(\377\377\377\377C\347\3530\377\377\377\377\207\235\274\272\377\377\377\377\312\333\214(\377\377\377\377\314\5q\30\377\377\377\377\314\2252\250\377\377\377\377\322t\22\230\1\2\3\4\3\4\3\0\0R\330\0\0\0\0R\320\0\4\0\0KF\0\10\0\0MX\0\f\0\0[h\1\20LMT\0HMT\0MMT\0IST\0+0630\0\nIST-5:30\n", 4096) = 169
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python312.zip", 0x7ffc84546b50, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python312.zip", 0x7ffc84546ed0, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/encodings/__init__.cpython-312-x86_64-linux-gnu.so", 0x7ffc84546ed0, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/encodings/__init__.abi3.so", 0x7ffc84546ed0, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/encodings/__init__.so", 0x7ffc84546ed0, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/encodings/__init__.py", {st_mode=S_IFREG|0644, st_size=5884, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/encodings/__init__.py", {st_mode=S_IFREG|0644, st_size=5884, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/encodings/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\374\26\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\6\0\0\0\0\0\0\0\363\334\0\0\0\227\0d\0Z\0d\1d\2l\1Z\1d\1d\2l\2Z\2d\3d\4l\3m\4Z\4\1\0i\0Z\5d\5Z\6d\6g\1Z\7e\4j\10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Z\10\2\0G\0d\7\204\0d\10e\te\n\253\4\0\0\0\0\0\0Z\vd\t\204\0Z\fd\n\204\0Z\r\2\0e\1j\34\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0e\r\253\1\0\0\0\0\0\0\1\0e\2j\36\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0d\vk(\0\0r\26d\f\204\0Z\20\2\0e\1j\34\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0e\20\253\1\0\0\0\0\0\0"..., 5791) = 5790
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/encodings", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/encodings", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/encodings", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/encodings", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/encodings/aliases.py", {st_mode=S_IFREG|0644, st_size=15677, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/encodings/aliases.py", {st_mode=S_IFREG|0644, st_size=15677, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/encodings/__pycache__/aliases.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j==\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\5\0\0\0\0\0\0\0\363\372\t\0\0\227\0d\0Z\0i\0d\1d\2\223\1d\3d\2\223\1d\4d\2\223\1d\5d\2\223\1d\6d\2\223\1d\7d\2\223\1d\10d\2\223\1d\td\2\223\1d\nd\2\223\1d\vd\2\223\1d\fd\2\223\1d\rd\2\223\1d\16d\17\223\1d\20d\17\223\1d\21d\22\223\1d\23d\22\223\1d\24d\25\223\1i\0d\26d\25\223\1d\27d\30\223\1d\31d\32\223\1d\33d\32\223\1d\34d\32\223\1d\35d\32\223\1d\36d\32\223\1d\37d\32\223\1d d\32\223\1d!d\32\223\1d\"d#\223\1d$d#\223\1d%d#\223\1d&d'\223\1d(d'\223\1d)d'\223\1d*d'\223\1"..., 12409) = 12408
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/encodings", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/encodings/utf_8.py", {st_mode=S_IFREG|0644, st_size=1005, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/encodings/utf_8.py", {st_mode=S_IFREG|0644, st_size=1005, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/encodings/__pycache__/utf_8.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\355\3\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\5\0\0\0\0\0\0\0\363\336\0\0\0\227\0d\0Z\0d\1d\2l\1Z\1e\1j\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Z\3d\rd\3\204\1Z\4\2\0G\0d\4\204\0d\5e\1j\n\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\253\3\0\0\0\0\0\0Z\5\2\0G\0d\6\204\0d\7e\1j\f\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\253\3\0\0\0\0\0\0Z\7\2\0G\0d\10\204\0d\te\1j\20\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\253\3\0\0\0\0\0\0Z\10\2\0G\0d\n\204\0d\ve\1j\22\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\253\3\0\0\0\0\0\0Z\t"..., 2148) = 2147
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/bin/pyvenv.cfg", 0x7ffc84546b10, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/pyvenv.cfg", 0x7ffc84546b70, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/home/spectre/.local/lib/python3.12/site-packages", 0x7ffc84546d40, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/local/lib/python3.12/dist-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/local/lib/python3.12/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages", {st_mode=S_IFDIR|0755, st_size=12288, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages/distutils-precedence.pth", {st_mode=S_IFREG|0644, st_size=151, ...}, AT_SYMLINK_NOFOLLOW) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/distutils-precedence.pth", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "import os; var = 'SETUPTOOLS_USE_DISTUTILS'; enabled = os.environ.get(var, 'local') == 'local'; enabled and __import__('_distutils_hack').add_shim(); \n", 8192) = 151
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload", {st_mode=S_IFDIR|0755, st_size=16384, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload", {st_mode=S_IFDIR|0755, st_size=16384, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload", {st_mode=S_IFDIR|0755, st_size=16384, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+44530 close(4)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/local/lib/python3.12/dist-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/local/lib/python3.12/dist-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/local/lib/python3.12/dist-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/local/lib/python3.12/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+44530 close(4)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages", {st_mode=S_IFDIR|0755, st_size=12288, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages", {st_mode=S_IFDIR|0755, st_size=12288, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages", {st_mode=S_IFDIR|0755, st_size=12288, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3/dist-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+44530 close(4)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages/_distutils_hack/__init__.cpython-312-x86_64-linux-gnu.so", 0x7ffc845465f0, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages/_distutils_hack/__init__.abi3.so", 0x7ffc845465f0, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages/_distutils_hack/__init__.so", 0x7ffc845465f0, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages/_distutils_hack/__init__.py", {st_mode=S_IFREG|0644, st_size=6299, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages/_distutils_hack/__init__.py", {st_mode=S_IFREG|0644, st_size=6299, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/_distutils_hack/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 4
+44530 read(4, "\313\r\r\n\0\0\0\0\n_\337d\233\30\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\6\0\0\0\0\0\0\0\363\36\1\0\0\227\0d\0d\1l\0Z\0d\0d\1l\1Z\1d\2e\0j\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0v\0Z\3d\3\204\0Z\4d\4\204\0Z\5d\5\204\0Z\6d\6\204\0Z\7d\7\204\0Z\10\2\0G\0d\10\204\0d\t\253\2\0\0\0\0\0\0Z\t\2\0G\0d\n\204\0d\v\253\2\0\0\0\0\0\0Z\ne\nj\26\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0D\0]\31\0\0Z\f\2\0e\re\nd\fe\f\233\0\235\2e\nj\34\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\253\3\0\0\0\0\0\0\1\0\214\33\4\0\2\0e\n\253\0\0\0\0\0\0\0Z\17d\r\204\0"..., 9999) = 9998
+44530 read(4, "", 1)                    = 0
+44530 close(4)                          = 0
+44530 read(3, "", 8192)                 = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/dist-packages", 0x7ffc84546da0, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/sitecustomize.py", {st_mode=S_IFREG|0644, st_size=155, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/sitecustomize.py", {st_mode=S_IFREG|0644, st_size=155, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/sitecustomize.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\273$\26f\233\0\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\4\0\0\0\0\0\0\0\363F\0\0\0\227\0\t\0d\0d\1l\0Z\0\2\0e\0j\2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\253\0\0\0\0\0\0\0\1\0y\1#\0e\2$\0r\3\1\0Y\0y\1w\0x\3Y\0w\1)\2\351\0\0\0\0N)\3\332\22apport_python_hook\332\7install\332\vImportError\251\0\363\0\0\0\0\372$/usr/lib/python3.12/sitecustomize.py\372\10<module>r\t\0\0\0\1\0\0\0s2\0\0\0\360\3\1\1\1\360\4\5\1!\333\4\35\360\10\0\5\37\320\4\26\327\4"..., 301) = 300
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload", {st_mode=S_IFDIR|0755, st_size=16384, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/local/lib/python3.12/dist-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages", {st_mode=S_IFDIR|0755, st_size=12288, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages/apport_python_hook.py", {st_mode=S_IFREG|0644, st_size=8695, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages/apport_python_hook.py", {st_mode=S_IFREG|0644, st_size=8695, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3/dist-packages/__pycache__/apport_python_hook.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0T\305ij\367!\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\2\0\0\0\0\0\0\0\363,\0\0\0\227\0d\0Z\0d\1d\2l\1Z\1d\3Z\2d\4\204\0Z\3d\5\204\0Z\4d\6\204\0Z\5d\7\204\0Z\6y\2)\10z:Python sys.excepthook hook to generate apport crash dumps.\351\0\0\0\0Nz\23/etc/default/apportc\0\0\0\0\0\0\0\0\0\0\0\0\6\0\0\0\3\0\0\0\363\324\0\0\0\227\0\t\0d\1d\2l\0}\0t\3\0\0\0\0\0\0\0\0t\4\0\0\0\0\0\0\0\0d\3\254\4\253\2\0\0\0\0\0\0005\0}\1|\1j\7\0\0\0"..., 8877) = 8876
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload", {st_mode=S_IFDIR|0755, st_size=16384, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/local/lib/python3.12/dist-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages", {st_mode=S_IFDIR|0755, st_size=12288, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work/probe_process_name_live.py", {st_mode=S_IFREG|0664, st_size=1159, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work/probe_process_name_live.py", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "hutdown(),flush=True)\n", 4096) = 22
+44530 read(3, "import ctypes,os,json,subprocess\nfrom pathlib import Path\nl=ctypes.CDLL('/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02')\nl.nvmlInit_v2.restype=ctypes.c_int;l.nvmlShutdown.restype=ctypes.c_int\nf=l.nvmlSystemGetProcessName;f.argtypes=[ctypes.c_uint32,c"..., 1160) = 1159
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work/probe_process_name_live.py", {st_mode=S_IFREG|0664, st_size=1159, ...}, 0) = 0
+44530 readlink("/home/spectre/Documents/Codex/2026-10-31/thi/work/probe_process_name_live.py", 0x7ffc84536980, 4096) = -1 EINVAL (Invalid argument)
+44530 readlink("/home", 0x7ffc84536520, 1023) = -1 EINVAL (Invalid argument)
+44530 readlink("/home/spectre", 0x7ffc84536520, 1023) = -1 EINVAL (Invalid argument)
+44530 readlink("/home/spectre/Documents", 0x7ffc84536520, 1023) = -1 EINVAL (Invalid argument)
+44530 readlink("/home/spectre/Documents/Codex", 0x7ffc84536520, 1023) = -1 EINVAL (Invalid argument)
+44530 readlink("/home/spectre/Documents/Codex/2026-10-31", 0x7ffc84536520, 1023) = -1 EINVAL (Invalid argument)
+44530 readlink("/home/spectre/Documents/Codex/2026-10-31/thi", 0x7ffc84536520, 1023) = -1 EINVAL (Invalid argument)
+44530 readlink("/home/spectre/Documents/Codex/2026-10-31/thi/work", 0x7ffc84536520, 1023) = -1 EINVAL (Invalid argument)
+44530 readlink("/home/spectre/Documents/Codex/2026-10-31/thi/work/probe_process_name_live.py", 0x7ffc84536520, 1023) = -1 EINVAL (Invalid argument)
+44530 openat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work/probe_process_name_live.py", O_RDONLY) = 3
+44530 read(3, "import ctypes,os,json,subprocess\nfrom pathlib import Path\nl=ctypes.CDLL('/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02')\nl.nvmlInit_v2.restype=ctypes.c_int;l.nvmlShutdown.restype=ctypes.c_int\nf=l.nvmlSystemGetProcessName;f.argtypes=[ctypes.c_uint32,c"..., 4096) = 1159
+44530 read(3, "import ctypes,os,json,subprocess\nfrom pathlib import Path\nl=ctypes.CDLL('/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02')\nl.nvmlInit_v2.restype=ctypes.c_int;l.nvmlShutdown.restype=ctypes.c_int\nf=l.nvmlSystemGetProcessName;f.argtypes=[ctypes.c_uint32,c"..., 4096) = 1159
+44530 read(3, "", 4096)                 = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/ctypes/__init__.cpython-312-x86_64-linux-gnu.so", 0x7ffc84547240, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/ctypes/__init__.abi3.so", 0x7ffc84547240, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/ctypes/__init__.so", 0x7ffc84547240, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/ctypes/__init__.py", {st_mode=S_IFREG|0644, st_size=18182, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/ctypes/__init__.py", {st_mode=S_IFREG|0644, st_size=18182, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/ctypes/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\6G\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\7\0\0\0\0\0\0\0\363d\v\0\0\227\0d\0Z\0d\1d\2l\1Z\2d\1d\2l\3Z\4d\1d\2l\5Z\6d\3Z\7d\1d\4l\10m\tZ\tm\nZ\nm\vZ\v\1\0d\1d\5l\10m\fZ\f\1\0d\1d\6l\10m\rZ\16\1\0d\1d\7l\10m\7Z\17\1\0d\1d\10l\10m\20Z\20m\21Z\21\1\0d\1d\tl\10m\22Z\22\1\0d\1d\nl\10m\23Z\23\1\0d\1d\vl\24m\25Z\26\1\0e\7e\17k7\0\0r\n\2\0e\27d\fe\7e\17\253\3\0\0\0\0\0\0\202\1e\2j0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0d\rk(\0\0r\6d\1d\16l\10m\31Z\31\1\0"..., 23450) = 23449
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/types.py", {st_mode=S_IFREG|0644, st_size=10993, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/types.py", {st_mode=S_IFREG|0644, st_size=10993, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/types.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\361*\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\6\0\0\0\0\0\0\0\363@\4\0\0\227\0d\0Z\0d\1d\2l\1Z\1d\3\204\0Z\2\2\0e\3e\2\253\1\0\0\0\0\0\0Z\4\2\0e\3d\4\204\0\253\1\0\0\0\0\0\0Z\5\2\0e\3e\2j\f\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\253\1\0\0\0\0\0\0Z\7\2\0e\3e\3j\20\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\253\1\0\0\0\0\0\0Z\t\2\0e\3e\1j\24\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\253\1\0\0\0\0\0\0Z\vd\5\204\0Z\f\2\0e\3\2\0e\f\253\0\0\0\0\0\0\0\253\1\0\0\0\0\0\0Z\rd\6\204\0Z\16\2\0e\3\2\0e\16\253\0\0\0\0\0"..., 14940) = 14939
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload", {st_mode=S_IFDIR|0755, st_size=16384, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload/_ctypes.cpython-312-x86_64-linux-gnu.so", {st_mode=S_IFREG|0644, st_size=137968, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload/_ctypes.cpython-312-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\360\23\2\0\0\0\0\0\0\0\0\0@\08\0\v\0@\0\34\0\33\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\310]\0\0\0\0\0\0\310]\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0`\0\0\0\0\0\0\0`\0\0\0\0\0\0\0`\0\0\0\0\0\0\205\25\1\0\0\0\0\0\205\25\1\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\200\1\0\0\0\0\0\0\200\1\0\0\0\0\0\0\200\1\0\0\0\0\0\fX\0\0\0\0\0\0\fX\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\6\0\0\0\340\334\1\0\0\0\0\0\340\354\1\0\0\0\0\0"..., 832) = 832
+44530 close(3)                          = 0
+44530 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+44530 close(3)                          = 0
+44530 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libffi.so.8", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\270\262\0\0\0\0\0\0\0\0\0\0@\08\0\v\0@\0\36\0\35\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\200\30\0\0\0\0\0\0\200\30\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0 \0\0\0\0\0\0\0 \0\0\0\0\0\0\0 \0\0\0\0\0\0\211`\0\0\0\0\0\0\211`\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\220\0\0\0\0\0\0\0\220\0\0\0\0\0\0\0\220\0\0\0\0\0\0x\16\0\0\0\0\0\0x\16\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\6\0\0\0p\254\0\0\0\0\0\0p\254\0\0\0\0\0\0"..., 832) = 832
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/struct.py", {st_mode=S_IFREG|0644, st_size=257, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/struct.py", {st_mode=S_IFREG|0644, st_size=257, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/struct.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\1\1\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\2\0\0\0\0\0\0\0\363.\0\0\0\227\0g\0d\0\242\1Z\0d\1d\2l\1\255\2\1\0d\1d\3l\1m\2Z\2\1\0d\1d\4l\1m\3Z\3\1\0y\5)\6)\10\332\10calcsize\332\4pack\332\tpack_into\332\6unpack\332\vunpack_from\332\viter_unpack\332\6Struct\332\5error\351\0\0\0\0)\1\332\1*)\1\332\v_clearcache)\1\332\7__doc__N)\4\332\7__all__\332\7_structr\f\0\0\0r\r\0\0\0\251\0\363\0\0\0\0\372\35/usr/lib/pyt"..., 326) = 325
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/ctypes", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/ctypes", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/ctypes", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/ctypes", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/ctypes/_endian.py", {st_mode=S_IFREG|0644, st_size=2535, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/ctypes/_endian.py", {st_mode=S_IFREG|0644, st_size=2535, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/ctypes/__pycache__/_endian.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\347\t\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\10\0\0\0\0\0\0\0\363V\1\0\0\227\0d\0d\1l\0Z\0d\0d\2l\1\255\2\1\0\2\0e\2e\3\253\1\0\0\0\0\0\0Z\4d\3\204\0Z\5\2\0G\0d\4\204\0d\5\253\2\0\0\0\0\0\0Z\6\2\0G\0d\6\204\0d\7e\6\2\0e\2e\7\253\1\0\0\0\0\0\0\253\4\0\0\0\0\0\0Z\10\2\0G\0d\10\204\0d\te\6\2\0e\2e\t\253\1\0\0\0\0\0\0\253\4\0\0\0\0\0\0Z\ne\0j\26\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0d\nk(\0\0r!d\vZ\fe\7Z\r\2\0G\0d\f\204\0d\re\7e\10\254\16\253\4\0\0\0\0\0\0Z\16e\tZ\17\2\0G\0d\17\204\0d\20e\t"..., 3381) = 3380
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/json/__init__.cpython-312-x86_64-linux-gnu.so", 0x7ffc84547240, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/json/__init__.abi3.so", 0x7ffc84547240, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/json/__init__.so", 0x7ffc84547240, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/json/__init__.py", {st_mode=S_IFREG|0644, st_size=14020, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/json/__init__.py", {st_mode=S_IFREG|0644, st_size=14020, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/json/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\3046\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\n\0\0\0\0\0\0\0\363\330\0\0\0\227\0d\0Z\0d\1Z\1g\0d\2\242\1Z\2d\3Z\3d\4d\5l\4m\5Z\5m\6Z\6\1\0d\4d\6l\7m\10Z\10\1\0d\7d\10l\tZ\t\2\0e\10d\td\nd\nd\nd\10d\10d\10\254\v\253\7\0\0\0\0\0\0Z\nd\td\nd\nd\nd\10d\10d\10d\10d\td\f\234\td\r\204\2Z\vd\td\nd\nd\nd\10d\10d\10d\10d\td\f\234\td\16\204\2Z\f\2\0e\5d\10d\10\254\17\253\2\0\0\0\0\0\0Z\rd\20\204\0Z\16d\10d\10d\10d\10d\10d\10d\21\234\6d\22\204\2Z\17d\10d\10d\10d\10d\10d\10d\21\234\6d\23\204\2Z\20"..., 13621) = 13620
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/json", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/json", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/json", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/json", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/json/decoder.py", {st_mode=S_IFREG|0644, st_size=12473, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/json/decoder.py", {st_mode=S_IFREG|0644, st_size=12473, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/json/__pycache__/decoder.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\2710\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\t\0\0\0\0\0\0\0\363\334\1\0\0\227\0d\0Z\0d\1d\2l\1Z\1d\1d\3l\2m\3Z\3\1\0\t\0d\1d\4l\4m\5Z\6\1\0d\5d\6g\2Z\10e\1j\22\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0e\1j\24\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0z\7\0\0e\1j\26\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0z\7\0\0Z\f\2\0e\rd\7\253\1\0\0\0\0\0\0Z\16\2\0e\rd\10\253\1\0\0\0\0\0\0Z\17\2\0e\rd\t\253\1\0\0\0\0\0\0Z\20\2\0G\0d\n\204\0d\6e\21\253\3\0\0\0\0\0\0Z\22e\20e\17e\16d\v\234\3Z\23\2\0e\1j(\0\0"..., 13826) = 13825
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re/__init__.cpython-312-x86_64-linux-gnu.so", 0x7ffc84546560, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re/__init__.abi3.so", 0x7ffc84546560, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re/__init__.so", 0x7ffc84546560, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re/__init__.py", {st_mode=S_IFREG|0644, st_size=16315, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re/__init__.py", {st_mode=S_IFREG|0644, st_size=16315, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/re/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\273?\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\10\0\0\0\0\0\0\0\363\226\2\0\0\227\0d\0Z\0d\1d\2l\1Z\1d\3d\4l\2m\3Z\3m\4Z\4\1\0d\1d\2l\5Z\5d\1d\2l\6Z\6g\0d\5\242\1Z\7d\6Z\10e\1j\22\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\2\0e\1j\24\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0e\1j\26\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0e\1j\30\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\254\7\253\2\0\0\0\0\0\0\2\0G\0d\10\204\0d\t\253\2\0\0\0\0\0\0\253\0\0\0\0\0\0\0\253\0\0\0\0\0\0\0Z\re\3j\34\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 17939) = 17938
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/enum.py", {st_mode=S_IFREG|0644, st_size=81636, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/enum.py", {st_mode=S_IFREG|0644, st_size=81636, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/enum.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\344>\1\0\343\0\0\0\0\0\0\0\0\0\0\0\0\10\0\0\0\0\0\0\0\363\352\2\0\0\227\0d\0d\1l\0Z\0d\0d\1l\1Z\2d\0d\2l\3m\4Z\4m\5Z\5\1\0d\0d\3l\6m\7Z\10\1\0d\0d\4l\tm\nZ\n\1\0g\0d\5\242\1Z\vd\1x\1Z\fx\1Z\rx\1Z\16x\1Z\17Z\20\2\0G\0d\6\204\0d\7e\21\253\3\0\0\0\0\0\0Z\22\2\0G\0d\10\204\0d\te\21\253\3\0\0\0\0\0\0Z\23d\n\204\0Z\24d\v\204\0Z\25d\f\204\0Z\26d\r\204\0Z\27d\16\204\0Z\30d\17\204\0Z\31d\20\204\0Z\32d\21\204\0Z\33d\22\204\0Z\34dDd\23\204\1Z\35d\24\204\0Z\36\2\0G\0d\25\204\0d\26\253\2\0\0\0\0"..., 80709) = 80708
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/operator.py", {st_mode=S_IFREG|0644, st_size=10965, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/operator.py", {st_mode=S_IFREG|0644, st_size=10965, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/operator.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\325*\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\4\0\0\0\0\0\0\0\363v\2\0\0\227\0d\0Z\0g\0d\1\242\1Z\1d\2d\3l\2m\3Z\4\1\0d\4\204\0Z\5d\5\204\0Z\6d\6\204\0Z\7d\7\204\0Z\10d\10\204\0Z\td\t\204\0Z\nd\n\204\0Z\vd\v\204\0Z\fd\f\204\0Z\rd\r\204\0Z\16d\16\204\0Z\3d\17\204\0Z\17d\20\204\0Z\20d\21\204\0Z\21d\22\204\0Z\22d\23\204\0Z\23e\23Z\24d\24\204\0Z\25d\25\204\0Z\26d\26\204\0Z\27d\27\204\0Z\30d\30\204\0Z\31d\31\204\0Z\32d\32\204\0Z\33d\33\204\0Z\34d\34\204\0Z\35d\35\204\0Z\36d\36\204\0Z\37d\37\204\0Z d \204\0Z!d!\204\0Z\"d\"\204\0"..., 17365) = 17364
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/functools.py", {st_mode=S_IFREG|0644, st_size=38126, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/functools.py", {st_mode=S_IFREG|0644, st_size=38126, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/functools.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\356\224\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\7\0\0\0\0\0\0\0\363\246\2\0\0\227\0d\0Z\0g\0d\1\242\1Z\1d\2d\3l\2m\3Z\3\1\0d\2d\4l\4m\5Z\5\1\0d\2d\5l\6m\7Z\7\1\0d\2d\6l\10m\tZ\t\1\0d\2d\7l\nm\vZ\v\1\0d\10Z\fd\tZ\re\fe\rf\2d\n\204\1Z\16e\fe\rf\2d\v\204\1Z\17d\f\204\0Z\20d\r\204\0Z\21d\16\204\0Z\22d\17\204\0Z\23d\20\204\0Z\24d\21\204\0Z\25d\22\204\0Z\26d\23\204\0Z\27d\24\204\0Z\30d\25\204\0Z\31d\26\204\0Z\32d\27\204\0Z\33d\30e\20f\2d\31e\21f\2d\32e\22f\2g\3d\32e\23f\2d\33e\24f\2d\30e\25"..., 40507) = 40506
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/collections/__init__.cpython-312-x86_64-linux-gnu.so", 0x7ffc84545210, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/collections/__init__.abi3.so", 0x7ffc84545210, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/collections/__init__.so", 0x7ffc84545210, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/collections/__init__.py", {st_mode=S_IFREG|0644, st_size=52378, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/collections/__init__.py", {st_mode=S_IFREG|0644, st_size=52378, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/collections/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\232\314\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\5\0\0\0\0\0\0\0\363\22\3\0\0\227\0d\0Z\0g\0d\1\242\1Z\1d\2d\3l\2Z\2d\2d\3l\3Z\4d\2d\4l\5m\6Z\7\1\0d\2d\5l\5m\10Z\t\1\0d\2d\6l\5m\nZ\v\1\0d\2d\7l\fm\rZ\16\1\0d\2d\10l\17m\20Z\21\1\0d\2d\tl\17m\22Z\23\1\0d\2d\nl\24m\25Z\26\1\0d\2d\vl\27m\30Z\31\1\0\t\0d\2d\fl\32m\33Z\33\1\0e\2j8\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0j;\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0e\33\253\1\0\0\0\0\0\0\1\0\t\0d\2d\rl\32m\37Z\37\1\0\t\0d\2d\16"..., 73090) = 73089
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/keyword.py", {st_mode=S_IFREG|0644, st_size=1073, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/keyword.py", {st_mode=S_IFREG|0644, st_size=1073, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/keyword.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j1\4\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\3\0\0\0\0\0\0\0\363h\0\0\0\227\0d\0Z\0g\0d\1\242\1Z\1g\0d\2\242\1Z\2g\0d\3\242\1Z\3\2\0e\4e\2\253\1\0\0\0\0\0\0j\n\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Z\6\2\0e\4e\3\253\1\0\0\0\0\0\0j\n\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Z\7y\4)\5a\204\1\0\0Keywords (from \"Grammar/python.gram\")\n\nThis file is automatically generated; please don't muck it up!\n\n"..., 1042) = 1041
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/reprlib.py", {st_mode=S_IFREG|0644, st_size=6569, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/reprlib.py", {st_mode=S_IFREG|0644, st_size=6569, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/reprlib.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\251\31\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\4\0\0\0\0\0\0\0\363x\0\0\0\227\0d\0Z\0g\0d\1\242\1Z\1d\2d\3l\2Z\2d\2d\4l\3m\4Z\4\1\0d\2d\5l\5m\6Z\6\1\0d\nd\6\204\1Z\7\2\0G\0d\7\204\0d\10\253\2\0\0\0\0\0\0Z\10d\t\204\0Z\t\2\0e\10\253\0\0\0\0\0\0\0Z\ne\nj\26\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Z\vy\3)\vzGRedo the builtin repr() (representation) but with limits on most sizes.)\3\332\4Repr\332\4repr\332\16rec"..., 9910) = 9909
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/re", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re/_compiler.py", {st_mode=S_IFREG|0644, st_size=26089, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re/_compiler.py", {st_mode=S_IFREG|0644, st_size=26089, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/re/__pycache__/_compiler.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\351e\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\10\0\0\0\0\0\0\0\363`\1\0\0\227\0d\0Z\0d\1d\2l\1Z\1d\3d\4l\2m\3Z\3\1\0d\3d\5l\4\255\2\1\0d\3d\6l\5m\6Z\6\1\0e\1j\16\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0e\7k(\0\0s\7J\0d\7\253\0\0\0\0\0\0\0\202\1e\10e\th\2Z\ne\ve\fh\2Z\re\16e\17h\2Z\20e\ne\21e\22h\2z\7\0\0Z\23e\24e\25e\26e\27f\3e\30e\25e\31e\32f\3e\33e\33e\ve\34f\3i\3Z\35e\3j<\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0f\1d\10\204\1Z\37d\t\204\0Z d\n\204\0Z!d\33d\v\204\1Z\""..., 26517) = 26516
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re/_parser.py", {st_mode=S_IFREG|0644, st_size=41201, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re/_parser.py", {st_mode=S_IFREG|0644, st_size=41201, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/re/__pycache__/_parser.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\361\240\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\v\0\0\0\0\0\0\0\363B\2\0\0\227\0d\0Z\0d\1d\2l\1\255\2\1\0d\3Z\2d\4Z\3\2\0e\4d\5\253\1\0\0\0\0\0\0Z\5\2\0e\4d\6\253\1\0\0\0\0\0\0Z\6\2\0e\4d\7\253\1\0\0\0\0\0\0Z\7\2\0e\4d\10\253\1\0\0\0\0\0\0Z\10\2\0e\4d\t\253\1\0\0\0\0\0\0Z\t\2\0e\4e\ne\ve\fh\3\253\1\0\0\0\0\0\0Z\r\2\0e\4e\16e\17e\20e\21e\22e\23h\6\253\1\0\0\0\0\0\0Z\24e\21\2\0e\25d\n\253\1\0\0\0\0\0\0f\2e\21\2\0e\25d\v\253\1\0\0\0\0\0\0f\2e\21\2\0e\25d\f\253\1\0\0\0\0\0\0f\2e\21\2\0e\25"..., 42008) = 42007
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re/_constants.py", {st_mode=S_IFREG|0644, st_size=5930, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re/_constants.py", {st_mode=S_IFREG|0644, st_size=5930, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/re/__pycache__/_constants.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j*\27\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\24\0\0\0\0\0\0\0\363\214\1\0\0\227\0d\0Z\0d\1Z\1d\2d\3l\2m\3Z\3m\4Z\4\1\0\2\0G\0d\4\204\0d\5e\5\253\3\0\0\0\0\0\0Z\6\2\0G\0d\6\204\0d\7e\7\253\3\0\0\0\0\0\0Z\10\2\0e\10e\3d\10\253\2\0\0\0\0\0\0Z\3d\t\204\0Z\t\2\0e\td\n\216\0Z\ne\nd\vd\f\205\2=\0\2\0e\td\rd\16d\17d\20d\21d\22d\23d\24d\25d\26d\27d\30\253\f\0\0\0\0\0\0Z\v\2\0e\td\31d\32d\33d\34d\35d\36d\37d d!d\"d#d$d%d&d'd(d)d*\253\22\0\0\0\0\0\0Z\fe\re\16e\17e\20i\2Z\21"..., 5297) = 5296
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re/_casefix.py", {st_mode=S_IFREG|0644, st_size=5446, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/re/_casefix.py", {st_mode=S_IFREG|0644, st_size=5446, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/re/__pycache__/_casefix.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225jF\25\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\4\0\0\0\0\0\0\0\363<\1\0\0\227\0i\0d\0d\1\223\1d\2d\3\223\1d\4d\5\223\1d\6d\7\223\1d\10d\t\223\1d\nd\v\223\1d\fd\r\223\1d\16d\17\223\1d\20d\21\223\1d\22d\23\223\1d\24d\25\223\1d\26d\27\223\1d\30d\31\223\1d\32d\33\223\1d\34d\35\223\1d\36d\37\223\1d d!\223\1i\0d\"d#\223\1d$d%\223\1d&d'\223\1d(d)\223\1d*d+\223\1d,d-\223\1d.d/\223\1d0d1\223\1d2d3\223\1d4d5\223\1d6d7\223\1d8d9\223\1d:d;\223\1d<d=\223\1d>d?\223\1d@dA\223\1dBdC\223\1\245\1i\0"..., 1817) = 1816
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/copyreg.py", {st_mode=S_IFREG|0644, st_size=7614, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/copyreg.py", {st_mode=S_IFREG|0644, st_size=7614, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/copyreg.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\276\35\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\6\0\0\0\0\0\0\0\363\312\0\0\0\227\0d\0Z\0g\0d\1\242\1Z\1i\0Z\2d\20d\3\204\1Z\3d\4\204\0Z\4d\5\204\0Z\5\2\0e\3e\6e\5e\6\253\3\0\0\0\0\0\0\1\0d\6\204\0Z\7\2\0e\3\2\0e\10e\te\nz\7\0\0\253\1\0\0\0\0\0\0e\7\253\2\0\0\0\0\0\0\1\0d\7\204\0Z\vd\10Z\f\2\0e\10e\tj\32\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\253\1\0\0\0\0\0\0Z\16d\t\204\0Z\17d\n\204\0Z\20d\v\204\0Z\21d\f\204\0Z\22i\0Z\23i\0Z\24i\0Z\25d\r\204\0Z\26d\16\204\0Z\27d\17\204\0Z\30y\2)\21z\244Helper t"..., 7415) = 7414
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/json", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/json/scanner.py", {st_mode=S_IFREG|0644, st_size=2425, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/json/scanner.py", {st_mode=S_IFREG|0644, st_size=2425, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/json/__pycache__/scanner.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225jy\t\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\5\0\0\0\0\0\0\0\363\276\0\0\0\227\0d\0Z\0d\1d\2l\1Z\1\t\0d\1d\3l\2m\3Z\4\1\0d\4g\1Z\6\2\0e\1j\16\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0d\5e\1j\20\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0e\1j\22\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0z\7\0\0e\1j\24\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0z\7\0\0\253\2\0\0\0\0\0\0Z\vd\6\204\0Z\fe\4x\1s\2\1\0e\fZ\3y\2#\0e\5$\0r\5\1\0d\2Z\4Y\0\214Mw\0x\3Y\0w\1)\7z\23JSON token scanner\n\351"..., 3322) = 3321
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload", {st_mode=S_IFDIR|0755, st_size=16384, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload/_json.cpython-312-x86_64-linux-gnu.so", {st_mode=S_IFREG|0644, st_size=48952, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload/_json.cpython-312-x86_64-linux-gnu.so", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\270\270\0\0\0\0\0\0\0\0\0\0@\08\0\v\0@\0\32\0\31\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0(\34\0\0\0\0\0\0(\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0 \0\0\0\0\0\0\0 \0\0\0\0\0\0\0 \0\0\0\0\0\0\35f\0\0\0\0\0\0\35f\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\220\0\0\0\0\0\0\0\220\0\0\0\0\0\0\0\220\0\0\0\0\0\0\224\21\0\0\0\0\0\0\224\21\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\6\0\0\0\320\255\0\0\0\0\0\0\320\275\0\0\0\0\0\0"..., 832) = 832
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/json", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/json/encoder.py", {st_mode=S_IFREG|0644, st_size=16070, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/json/encoder.py", {st_mode=S_IFREG|0644, st_size=16070, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/json/__pycache__/encoder.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\306>\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\n\0\0\0\0\0\0\0\363\354\1\0\0\227\0d\0Z\0d\1d\2l\1Z\1\t\0d\1d\3l\2m\3Z\4\1\0\t\0d\1d\4l\2m\6Z\7\1\0\t\0d\1d\5l\2m\10Z\t\1\0\2\0e\1j\24\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0d\6\253\1\0\0\0\0\0\0Z\v\2\0e\1j\24\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0d\7\253\1\0\0\0\0\0\0Z\f\2\0e\1j\24\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0d\10\253\1\0\0\0\0\0\0Z\rd\td\nd\vd\fd\rd\16d\17d\20\234\7Z\16\2\0e\17d\21\253\1\0\0\0\0\0\0D\0])\0\0Z\20e\16j#\0\0\0\0"..., 15099) = 15098
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/subprocess.py", {st_mode=S_IFREG|0644, st_size=88725, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/subprocess.py", {st_mode=S_IFREG|0644, st_size=88725, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/subprocess.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\225Z\1\0\343\0\0\0\0\0\0\0\0\0\0\0\0\5\0\0\0\0\0\0\0\363\264\3\0\0\227\0d\0Z\0d\1d\2l\1Z\1d\1d\2l\2Z\2d\1d\2l\3Z\3d\1d\2l\4Z\4d\1d\2l\5Z\5d\1d\2l\6Z\6d\1d\2l\7Z\7d\1d\2l\10Z\10d\1d\2l\tZ\td\1d\2l\nZ\nd\1d\2l\vZ\vd\1d\3l\6m\fZ\r\1\0d\1d\2l\16Z\16\t\0d\1d\2l\17Z\17g\0d\4\242\1Z\21\t\0d\1d\2l\22Z\22d\5Z\23e\10j*\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0d\7v\1Z\26e\23r@d\1d\2l\27Z\27d\1d\10l\27m\30Z\30m\31Z\31m\32Z\32m\33Z\33m\34Z\34m\35"..., 79188) = 79187
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/locale.py", {st_mode=S_IFREG|0644, st_size=78562, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/locale.py", {st_mode=S_IFREG|0644, st_size=78562, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/locale.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\3422\1\0\343\0\0\0\0\0\0\0\0\0\0\0\0\f\0\0\0\0\0\0\0\363\250\"\0\0\227\0d\0Z\0d\1d\2l\1Z\1d\1d\2l\2Z\2d\1d\2l\3Z\2d\1d\2l\4Z\4d\1d\2l\5Z\5d\1d\3l\6m\7Z\10\1\0d\1d\2l\tZ\tg\0d\4\242\1Z\nd\5\204\0Z\vd\6\204\0Z\f\t\0d\1d\7l\r\255\2\1\0d\21\2\0e\33\253\0\0\0\0\0\0\0v\1r\2e\fZ\34d\22\2\0e\33\253\0\0\0\0\0\0\0v\1r\2e\vZ\35e\31Z\36i\0Z\37\2\0e\tj@\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0e\36\253\1\0\0\0\0\0\0d\23\204\0\253\0\0\0\0\0\0\0Z\31d\24\204\0Z!\220\5d\256d\25\204\1Z\""..., 59537) = 59536
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/signal.py", {st_mode=S_IFREG|0644, st_size=2495, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/signal.py", {st_mode=S_IFREG|0644, st_size=2495, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/signal.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\277\t\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\5\0\0\0\0\0\0\0\363\f\2\0\0\227\0d\0d\1l\0Z\0d\0d\2l\0\255\2\1\0d\0d\3l\1m\2Z\3\1\0\2\0e\4\253\0\0\0\0\0\0\0Z\5\2\0e\3j\f\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0d\4e\7d\5\204\0\253\3\0\0\0\0\0\0\1\0\2\0e\3j\f\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0d\6e\7d\7\204\0\253\3\0\0\0\0\0\0\1\0d\10e\5v\0r\25\2\0e\3j\f\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0d\te\7d\n\204\0\253\3\0\0\0\0\0\0\1\0d\v\204\0Z\10d\f\204\0Z\td\r\204\0Z\n\2\0e\ne\0j\26\0\0\0\0\0\0\0\0"..., 4449) = 4448
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/threading.py", {st_mode=S_IFREG|0644, st_size=60123, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/threading.py", {st_mode=S_IFREG|0644, st_size=60123, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/threading.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\333\352\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\5\0\0\0\0\0\0\0\363\302\4\0\0\227\0d\0Z\0d\1d\2l\1Z\2d\1d\2l\3Z\4d\1d\2l\5Z\5d\1d\2l\6Z\6d\1d\3l\7m\10Z\t\1\0d\1d\4l\nm\vZ\v\1\0d\1d\5l\fm\rZ\16\1\0\t\0d\1d\6l\17m\20Z\21\1\0g\0d\7\242\1Z\24e\5j*\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Z\26e\5j.\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Z\30e\5j2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Z\32e\5j6\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Z\33e\5j8\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 65347) = 65346
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/_weakrefset.py", {st_mode=S_IFREG|0644, st_size=5893, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/_weakrefset.py", {st_mode=S_IFREG|0644, st_size=5893, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/_weakrefset.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\5\27\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\4\0\0\0\0\0\0\0\363J\0\0\0\227\0d\0d\1l\0m\1Z\1\1\0d\0d\2l\2m\3Z\3\1\0d\3g\1Z\4\2\0G\0d\4\204\0d\5\253\2\0\0\0\0\0\0Z\5\2\0G\0d\6\204\0d\3\253\2\0\0\0\0\0\0Z\6y\7)\10\351\0\0\0\0\251\1\332\3ref)\1\332\fGenericAlias\332\7WeakSetc\0\0\0\0\0\0\0\0\0\0\0\0\1\0\0\0\0\0\0\0\363\36\0\0\0\227\0e\0Z\1d\0Z\2d\1\204\0Z\3d\2\204\0Z\4d\3\204\0Z\5y\4)\5\332\17_IterationGuardc\2\0\0\0\0\0\0\0\0\0\0\0\3\0\0\0\3\0\0\0\363$\0\0\0"..., 11752) = 11751
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/warnings.py", {st_mode=S_IFREG|0644, st_size=21760, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/warnings.py", {st_mode=S_IFREG|0644, st_size=21760, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/warnings.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\0U\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\6\0\0\0\0\0\0\0\3638\2\0\0\227\0d\0Z\0d\1d\2l\1Z\1g\0d\3\242\1Z\2d0d\4\204\1Z\3d1d\5\204\1Z\4d\6\204\0Z\5d\7\204\0Z\6e\3Z\7d\10\204\0Z\10e\4Z\td\t\204\0Z\nd\ne\vd\nd\1d\vf\5d\f\204\1Z\fe\vd\1d\vf\3d\r\204\1Z\rd\16\204\0Z\16d\17\204\0Z\17\2\0G\0d\20\204\0d\21e\20\253\3\0\0\0\0\0\0Z\21d\22\204\0Z\22d\23\204\0Z\23d\24\204\0Z\24d\25\204\0Z\25d\26\204\0Z\26d\27\204\0Z\27d\30\204\0Z\30d\31\204\0Z\31d2d\33d\34\234\1d\35\204\3Z\32\t\0\t\0d3d\36\204\1Z\33\2\0G\0"..., 23793) = 23792
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/contextlib.py", {st_mode=S_IFREG|0644, st_size=27637, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/contextlib.py", {st_mode=S_IFREG|0644, st_size=27637, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/contextlib.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\365k\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\7\0\0\0\0\0\0\0\363\"\2\0\0\227\0d\0Z\0d\1d\2l\1Z\1d\1d\2l\2Z\2d\1d\2l\3Z\3d\1d\2l\4Z\4d\1d\3l\5m\6Z\6\1\0d\1d\4l\7m\10Z\10\1\0d\1d\5l\tm\nZ\nm\vZ\v\1\0g\0d\6\242\1Z\f\2\0G\0d\7\204\0d\10e\1j\32\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\253\3\0\0\0\0\0\0Z\16\2\0G\0d\t\204\0d\ne\1j\32\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\253\3\0\0\0\0\0\0Z\17\2\0G\0d\v\204\0d\fe\20\253\3\0\0\0\0\0\0Z\21\2\0G\0d\r\204\0d\16e\20\253\3\0\0\0\0\0\0Z\22"..., 30377) = 30376
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload", {st_mode=S_IFDIR|0755, st_size=16384, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/local/lib/python3.12/dist-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages", {st_mode=S_IFDIR|0755, st_size=12288, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/selectors.py", {st_mode=S_IFREG|0644, st_size=19671, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/selectors.py", {st_mode=S_IFREG|0644, st_size=19671, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/selectors.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\327L\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\5\0\0\0\0\0\0\0\363t\2\0\0\227\0d\0Z\0d\1d\2l\1m\2Z\2m\3Z\3\1\0d\1d\3l\4m\5Z\5\1\0d\1d\4l\6m\7Z\7\1\0d\1d\5l\10Z\10d\1d\5l\tZ\td\1d\5l\nZ\nd\6Z\vd\7Z\fd\10\204\0Z\r\2\0e\5d\tg\0d\n\242\1\253\2\0\0\0\0\0\0Z\16d\ve\16_\0\0\0\0\0\0\0\0\0d\fe\16j\36\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0_\0\0\0\0\0\0\0\0\0d\re\16j \0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0_\0\0\0\0\0\0\0\0\0d\16e\16j\"\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0_\0"..., 26129) = 26128
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/collections", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/collections", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/collections", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/collections", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/collections/abc.py", {st_mode=S_IFREG|0644, st_size=119, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/collections/abc.py", {st_mode=S_IFREG|0644, st_size=119, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/collections/__pycache__/abc.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225jw\0\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\2\0\0\0\0\0\0\0\363&\0\0\0\227\0d\0d\1l\0\255\2\1\0d\0d\2l\0m\1Z\1\1\0d\0d\3l\0m\2Z\2\1\0y\4)\5\351\0\0\0\0)\1\332\1*)\1\332\7__all__)\1\332\25_CallableGenericAliasN)\3\332\20_collections_abcr\4\0\0\0r\5\0\0\0\251\0\363\0\0\0\0\372&/usr/lib/python3.12/collections/abc.py\372\10<module>r\n\0\0\0\1\0\0\0s\16\0\0\0\360\3\1\1\1\334\0\36\335\0$\336\0002r\10\0\0\0", 250) = 249
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/pathlib.py", {st_mode=S_IFREG|0644, st_size=51153, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/pathlib.py", {st_mode=S_IFREG|0644, st_size=51153, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/pathlib.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\321\307\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\10\0\0\0\0\0\0\0\363\20\4\0\0\227\0d\0Z\0d\1d\2l\1Z\1d\1d\2l\2Z\2d\1d\2l\3Z\3d\1d\2l\4Z\4d\1d\2l\5Z\5d\1d\2l\6Z\6d\1d\2l\7Z\7d\1d\2l\10Z\10d\1d\3l\tm\nZ\n\1\0d\1d\4l\vm\fZ\fm\rZ\rm\16Z\16m\17Z\17\1\0d\1d\5l\20m\21Z\21m\22Z\22m\23Z\23m\24Z\24m\25Z\25m\26Z\26m\27Z\27\1\0d\1d\6l\30m\31Z\32\1\0g\0d\7\242\1Z\33\2\0e\34h\0d\10\243\1d\tD\0\217\0c\2h\0c\2]\7\0\0}\0d\n|\0\233\0\235\2\222\2\214\t\4\0c\2}\0z\7\0\0d\t"..., 62099) = 62098
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/fnmatch.py", {st_mode=S_IFREG|0644, st_size=5999, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/fnmatch.py", {st_mode=S_IFREG|0644, st_size=5999, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/fnmatch.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225jo\27\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\4\0\0\0\0\0\0\0\363|\0\0\0\227\0d\0Z\0d\1d\2l\1Z\1d\1d\2l\2Z\2d\1d\2l\3Z\3d\1d\2l\4Z\4g\0d\3\242\1Z\5d\4\204\0Z\6\2\0e\4j\16\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0d\5d\6\254\7\253\2\0\0\0\0\0\0d\10\204\0\253\0\0\0\0\0\0\0Z\10d\t\204\0Z\td\n\204\0Z\nd\v\204\0Z\vy\2)\fa\243\1\0\0Filename matching with shell patterns.\n\nfnmatch(FILENAME, PATTERN) matches accordin"..., 6496) = 6495
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/urllib/__init__.cpython-312-x86_64-linux-gnu.so", 0x7ffc84546760, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/urllib/__init__.abi3.so", 0x7ffc84546760, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/urllib/__init__.so", 0x7ffc84546760, 0) = -1 ENOENT (No such file or directory)
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/urllib/__init__.py", {st_mode=S_IFREG|0644, st_size=0, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/urllib/__init__.py", {st_mode=S_IFREG|0644, st_size=0, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/urllib/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\0\0\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\363\4\0\0\0\227\0y\0)\1N\251\0r\2\0\0\0\363\0\0\0\0\372&/usr/lib/python3.12/urllib/__init__.py\372\10<module>r\5\0\0\0\1\0\0\0s\5\0\0\0\361\3\1\1\1r\3\0\0\0", 136) = 135
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/urllib", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/urllib", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/urllib", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/urllib", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/urllib/parse.py", {st_mode=S_IFREG|0644, st_size=45591, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/urllib/parse.py", {st_mode=S_IFREG|0644, st_size=45591, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/urllib/__pycache__/parse.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\27\262\0\0\343\0\0\0\0\0\0\0\0\0\0\0\0\6\0\0\0\0\0\0\0\363\330\6\0\0\227\0d\0Z\0d\1d\2l\1m\2Z\2\1\0d\1d\3l\3Z\3d\1d\3l\4Z\4d\1d\3l\5Z\5d\1d\3l\6Z\6d\1d\3l\7Z\7d\1d\3l\10Z\10g\0d\4\242\1Z\tg\0d\5\242\1Z\ng\0d\6\242\1Z\vg\0d\7\242\1Z\fg\0d\10\242\1Z\rg\0d\t\242\1Z\16g\0d\n\242\1Z\17d\vZ\20d\fZ\21g\0d\r\242\1Z\22d\16\204\0Z\23d\17Z\24d\20Z\25d\21\204\0Z\26e\24e\25f\2d\22\204\1Z\27e\24e\25f\2d\23\204\1Z\30d\24\204\0Z\31\2\0G\0d\25\204\0d\26e\32\253\3\0\0\0\0\0\0Z\33\2\0G\0"..., 50620) = 50619
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/ipaddress.py", {st_mode=S_IFREG|0644, st_size=78294, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/ipaddress.py", {st_mode=S_IFREG|0644, st_size=78294, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/python3.12/__pycache__/ipaddress.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\313\r\r\n\0\0\0\0\362T\225j\3261\1\0\343\0\0\0\0\0\0\0\0\0\0\0\0\6\0\0\0\0\0\0\0\363H\2\0\0\227\0d\0Z\0d\1Z\1d\2d\3l\2Z\2d\4Z\3d\5Z\4\2\0G\0d\6\204\0d\7e\5\253\3\0\0\0\0\0\0Z\6\2\0G\0d\10\204\0d\te\5\253\3\0\0\0\0\0\0Z\7d\n\204\0Z\10d2d\v\204\1Z\td\f\204\0Z\nd\r\204\0Z\vd\16\204\0Z\fd\17\204\0Z\rd\20\204\0Z\16d\21\204\0Z\17d\22\204\0Z\20d\23\204\0Z\21d\24\204\0Z\22d\25\204\0Z\23\2\0G\0d\26\204\0d\27\253\2\0\0\0\0\0\0Z\24d\3a\25e\2j,\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\2\0G\0d\30\204\0d\31e\24\253\3\0\0\0\0\0\0\253\0\0\0"..., 90763) = 90762
+44530 read(3, "", 1)                    = 0
+44530 close(3)                          = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload", {st_mode=S_IFDIR|0755, st_size=16384, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/local/lib/python3.12/dist-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages", {st_mode=S_IFDIR|0755, st_size=12288, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload", {st_mode=S_IFDIR|0755, st_size=16384, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/local/lib/python3.12/dist-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages", {st_mode=S_IFDIR|0755, st_size=12288, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload", {st_mode=S_IFDIR|0755, st_size=16384, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/local/lib/python3.12/dist-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages", {st_mode=S_IFDIR|0755, st_size=12288, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload", {st_mode=S_IFDIR|0755, st_size=16384, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/local/lib/python3.12/dist-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages", {st_mode=S_IFDIR|0755, st_size=12288, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload", {st_mode=S_IFDIR|0755, st_size=16384, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/local/lib/python3.12/dist-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages", {st_mode=S_IFDIR|0755, st_size=12288, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload", {st_mode=S_IFDIR|0755, st_size=16384, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/local/lib/python3.12/dist-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages", {st_mode=S_IFDIR|0755, st_size=12288, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/home/spectre/Documents/Codex/2026-10-31/thi/work", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12", {st_mode=S_IFDIR|0755, st_size=20480, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3.12/lib-dynload", {st_mode=S_IFDIR|0755, st_size=16384, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/local/lib/python3.12/dist-packages", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+44530 newfstatat(AT_FDCWD, "/usr/lib/python3/dist-packages", {st_mode=S_IFDIR|0755, st_size=12288, ...}, 0) = 0
+44530 openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\320\374\1\0\0\0\0\0@\0\0\0\0\0\0\0\230\370'\0\0\0\0\0\0\0\0\0@\08\0\t\0@\0\34\0\33\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\10\354\1\0\0\0\0\0\10\354\1\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\360\1\0\0\0\0\0\0\360\1\0\0\0\0\0\0\360\1\0\0\0\0\0002\214\27\0\0\0\0\0002\214\27\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\200\31\0\0\0\0\0\0\200\31\0\0\0\0\0\0\200\31\0\0\0\0\0XR\6\0\0\0\0\0XR\6\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\6\0\0\0\340\331\37\0\0\0\0\0\340\351\37\0\0\0\0\0"..., 832) = 832
+44530 close(3)                          = 0
+44530 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+44530 close(3)                          = 0
+44530 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libpthread.so.0", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H1\0\0\0\0\0\0\0\0\0\0@\08\0\v\0@\0\34\0\33\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\240\v\0\0\0\0\0\0\240\v\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\20\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\20\0\0\0\0\0\0\25\1\0\0\0\0\0\0\25\1\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0 \0\0\0\0\0\0\0 \0\0\0\0\0\0\0 \0\0\0\0\0\0\230\0\0\0\0\0\0\0\230\0\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\6\0\0\0\230-\0\0\0\0\0\0\230=\0\0\0\0\0\0"..., 832) = 832
+44530 close(3)                          = 0
+44530 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libdl.so.2", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H1\0\0\0\0\0\0\0\0\0\0@\08\0\v\0@\0\34\0\33\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\7\0\0\0\0\0\0\0\7\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\20\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\20\0\0\0\0\0\0\25\1\0\0\0\0\0\0\25\1\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0 \0\0\0\0\0\0\0 \0\0\0\0\0\0\0 \0\0\0\0\0\0\230\0\0\0\0\0\0\0\230\0\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\6\0\0\0\230-\0\0\0\0\0\0\230=\0\0\0\0\0\0"..., 832) = 832
+44530 close(3)                          = 0
+44530 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/librt.so.1", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0`1\0\0\0\0\0\0\0\0\0\0@\08\0\v\0@\0\37\0\36\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\320\10\0\0\0\0\0\0\320\10\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\20\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\20\0\0\0\0\0\0\301\2\0\0\0\0\0\0\301\2\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0 \0\0\0\0\0\0\0 \0\0\0\0\0\0\0 \0\0\0\0\0\0\270\1\0\0\0\0\0\0\270\1\0\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\6\0\0\0(-\0\0\0\0\0\0(=\0\0\0\0\0\0"..., 832) = 832
+44530 close(3)                          = 0
+44530 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+44530 close(3)                          = 0
+44530 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libcuda.so.1", O_RDONLY|O_CLOEXEC) = 3
+44530 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0N\26\0\0\0\0\0@\0\0\0\0\0\0\0\310<t\5\0\0\0\0\0\0\0\0@\08\0\t\0@\0\35\0\34\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\3208\26\0\0\0\0\0\3208\26\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0@\26\0\0\0\0\0\0@\26\0\0\0\0\0\0@\26\0\0\0\0\0\362\305\17\1\0\0\0\0\362\305\17\1\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\20&\1\0\0\0\0\0\20&\1\0\0\0\0\0\20&\1\0\0\0\0\250b:\4\0\0\0\0\250b:\4\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\6\0\0\0\360t`\5\0\0\0\0\360\204`\5\0\0\0\0"..., 832) = 832
+44530 close(3)                          = 0
+44530 openat(AT_FDCWD, "/sys/devices/system/cpu/online", O_RDONLY|O_CLOEXEC) = 4
+44530 read(4, "0-7\n", 1024)            = 4
+44530 close(4)                          = 0
+44530 openat(AT_FDCWD, "/sys/devices/system/cpu/online", O_RDONLY|O_CLOEXEC) = 4
+44530 read(4, "0-7\n", 1024)            = 4
+44530 close(4)                          = 0
+44530 openat(AT_FDCWD, "/proc/sys/vm/mmap_min_addr", O_RDONLY) = 4
+44530 read(4, "65536\n", 1024)          = 6
+44530 close(4)                          = 0
+44530 openat(AT_FDCWD, "/proc/cpuinfo", O_RDONLY) = 4
+44530 read(4, "processor\t: 0\nvendor_id\t: GenuineIntel\ncpu family\t: 6\nmodel\t\t: 165\nmodel name\t: Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz\nstepping\t: 2\nmicrocode\t: 0x100\ncpu MHz\t\t: 3500.213\ncache size\t: 8192 KB\nphysical id\t: 0\nsiblings\t: 8\ncore id\t\t: 0\ncpu cores\t: 4\napicid"..., 1024) = 1024
+44530 read(4, "notify hwp_act_window hwp_epp vnmi pku ospke md_clear flush_l1d arch_capabilities\nvmx flags\t: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple pml"..., 1024) = 1024
+44530 close(4)                          = 0
+44530 openat(AT_FDCWD, "/proc/self/maps", O_RDONLY) = 4
+44530 read(4, "00400000-00420000 r--p 00000000 103:06 10516487                          /usr/bin/python3.12\n00420000-00703000 r-xp 00020000 103:06 10516487                          /usr/bin/python3.12\n00703000-00a28000 r--p 00303000 103:06 10516487                       "..., 1024) = 1024
+44530 read(4, "lib/x86_64-linux-gnu/libcuda.so.595.99.02\n748285540000-748285545000 rw-p 0573f000 103:06 10490160                  /usr/lib/x86_64-linux-gnu/libcuda.so.595.99.02\n748285545000-7482855ac000 rw-p 00000000 00:00 0 \n748285600000-74828561f000 r--p 00000000 103:0"..., 1024) = 1024
+44530 read(4, "12/lib-dynload/_ctypes.cpython-312-x86_64-linux-gnu.so\n7482869a2000-7482869b4000 r-xp 00006000 103:06 10514681                  /usr/lib/python3.12/lib-dynload/_ctypes.cpython-312-x86_64-linux-gnu.so\n7482869b4000-7482869ba000 r--p 00018000 103:06 10514681 "..., 1024) = 1024
+44530 read(4, "28717f000 r--p 00002000 103:06 10489968                  /usr/lib/x86_64-linux-gnu/librt.so.1\n74828717f000-748287180000 r--p 00002000 103:06 10489968                  /usr/lib/x86_64-linux-gnu/librt.so.1\n748287180000-748287181000 rw-p 00003000 103:06 10489"..., 1024) = 1024
+44530 read(4, "200000-748287228000 r--p 00000000 103:06 10489954                  /usr/lib/x86_64-linux-gnu/libc.so.6\n748287228000-7482873b1000 r-xp 00028000 103:06 10489954                  /usr/lib/x86_64-linux-gnu/libc.so.6\n7482873b1000-748287400000 r--p 001b1000 103:"..., 1024) = 1024
+44530 read(4, "1f000-748287420000 r--p 0000a000 103:06 10514687                  /usr/lib/python3.12/lib-dynload/_json.cpython-312-x86_64-linux-gnu.so\n748287420000-748287421000 rw-p 0000b000 103:06 10514687                  /usr/lib/python3.12/lib-dynload/_json.cpython-3"..., 1024) = 1024
+44530 read(4, "748287453000-748287465000 r-xp 00002000 103:06 10487258                  /usr/lib/x86_64-linux-gnu/libz.so.1.3\n748287465000-74828746b000 r--p 00014000 103:06 10487258                  /usr/lib/x86_64-linux-gnu/libz.so.1.3\n74828746b000-74828746c000 r--p 000"..., 1024) = 1024
+44530 read(4, "0000 103:06 10489966                  /usr/lib/x86_64-linux-gnu/libpthread.so.0\n748287559000-74828755a000 r-xp 00001000 103:06 10489966                  /usr/lib/x86_64-linux-gnu/libpthread.so.0\n74828755a000-74828755b000 r--p 00002000 103:06 10489966      "..., 1024) = 1024
+44530 read(4, "0 rw-p 0000b000 103:06 10519507                  /usr/lib/x86_64-linux-gnu/libffi.so.8.1.4\n748287569000-74828756d000 rw-p 00000000 00:00 0 \n74828756d000-748287574000 r--s 00000000 103:06 10489944                  /usr/lib/x86_64-linux-gnu/gconv/gconv-modul"..., 1024) = 1024
+44530 read(4, "inux-x86-64.so.2\n7482875b6000-7482875b8000 rw-p 00038000 103:06 10489951                  /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2\n7ffc84529000-7ffc8454a000 rw-p 00000000 00:00 0                          [stack]\nffffffffff600000-ffffffffff601000 --xp"..., 1024) = 302
+44530 close(4)                          = 0
+44530 openat(AT_FDCWD, "/sys/devices/system/cpu/online", O_RDONLY|O_CLOEXEC) = 4
+44530 read(4, "0-7\n", 1024)            = 4
+44530 close(4)                          = 0
+44530 openat(AT_FDCWD, "/sys/devices/system/cpu/online", O_RDONLY|O_CLOEXEC) = 4
+44530 read(4, "0-7\n", 1024)            = 4
+44530 close(4)                          = 0
+44530 openat(AT_FDCWD, "/sys/devices/system/cpu/online", O_RDONLY|O_CLOEXEC) = 4
+44530 read(4, "0-7\n", 1024)            = 4
+44530 close(4)                          = 0
+44530 openat(AT_FDCWD, "/proc/sys/vm/mmap_min_addr", O_RDONLY) = 4
+44530 read(4, "65536\n", 1024)          = 6
+44530 close(4)                          = 0
+44530 openat(AT_FDCWD, "/proc/cpuinfo", O_RDONLY) = 4
+44530 read(4, "processor\t: 0\nvendor_id\t: GenuineIntel\ncpu family\t: 6\nmodel\t\t: 165\nmodel name\t: Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz\nstepping\t: 2\nmicrocode\t: 0x100\ncpu MHz\t\t: 3500.213\ncache size\t: 8192 KB\nphysical id\t: 0\nsiblings\t: 8\ncore id\t\t: 0\ncpu cores\t: 4\napicid"..., 1024) = 1024
+44530 read(4, "notify hwp_act_window hwp_epp vnmi pku ospke md_clear flush_l1d arch_capabilities\nvmx flags\t: vnmi preemption_timer posted_intr invvpid ept_x_only ept_ad ept_1gb flexpriority apicv tsc_offset vtpr mtf vapic ept vpid unrestricted_guest vapic_reg vid ple pml"..., 1024) = 1024
+44530 close(4)                          = 0
+44530 openat(AT_FDCWD, "/proc/self/maps", O_RDONLY) = 4
+44530 read(4, "00400000-00420000 r--p 00000000 103:06 10516487                          /usr/bin/python3.12\n00420000-00703000 r-xp 00020000 103:06 10516487                          /usr/bin/python3.12\n00703000-00a28000 r--p 00303000 103:06 10516487                       "..., 1024) = 1024
+44530 read(4, "lib/x86_64-linux-gnu/libcuda.so.595.99.02\n748285540000-748285545000 rw-p 0573f000 103:06 10490160                  /usr/lib/x86_64-linux-gnu/libcuda.so.595.99.02\n748285545000-7482855ac000 rw-p 00000000 00:00 0 \n748285600000-74828561f000 r--p 00000000 103:0"..., 1024) = 1024
+44530 read(4, "12/lib-dynload/_ctypes.cpython-312-x86_64-linux-gnu.so\n7482869a2000-7482869b4000 r-xp 00006000 103:06 10514681                  /usr/lib/python3.12/lib-dynload/_ctypes.cpython-312-x86_64-linux-gnu.so\n7482869b4000-7482869ba000 r--p 00018000 103:06 10514681 "..., 1024) = 1024
+44530 read(4, "28717f000 r--p 00002000 103:06 10489968                  /usr/lib/x86_64-linux-gnu/librt.so.1\n74828717f000-748287180000 r--p 00002000 103:06 10489968                  /usr/lib/x86_64-linux-gnu/librt.so.1\n748287180000-748287181000 rw-p 00003000 103:06 10489"..., 1024) = 1024
+44530 read(4, "200000-748287228000 r--p 00000000 103:06 10489954                  /usr/lib/x86_64-linux-gnu/libc.so.6\n748287228000-7482873b1000 r-xp 00028000 103:06 10489954                  /usr/lib/x86_64-linux-gnu/libc.so.6\n7482873b1000-748287400000 r--p 001b1000 103:"..., 1024) = 1024
+44530 read(4, "1f000-748287420000 r--p 0000a000 103:06 10514687                  /usr/lib/python3.12/lib-dynload/_json.cpython-312-x86_64-linux-gnu.so\n748287420000-748287421000 rw-p 0000b000 103:06 10514687                  /usr/lib/python3.12/lib-dynload/_json.cpython-3"..., 1024) = 1024
+44530 read(4, "748287453000-748287465000 r-xp 00002000 103:06 10487258                  /usr/lib/x86_64-linux-gnu/libz.so.1.3\n748287465000-74828746b000 r--p 00014000 103:06 10487258                  /usr/lib/x86_64-linux-gnu/libz.so.1.3\n74828746b000-74828746c000 r--p 000"..., 1024) = 1024
+44530 read(4, "0000 103:06 10489966                  /usr/lib/x86_64-linux-gnu/libpthread.so.0\n748287559000-74828755a000 r-xp 00001000 103:06 10489966                  /usr/lib/x86_64-linux-gnu/libpthread.so.0\n74828755a000-74828755b000 r--p 00002000 103:06 10489966      "..., 1024) = 1024
+44530 read(4, "0 rw-p 0000b000 103:06 10519507                  /usr/lib/x86_64-linux-gnu/libffi.so.8.1.4\n748287569000-74828756d000 rw-p 00000000 00:00 0 \n74828756d000-748287574000 r--s 00000000 103:06 10489944                  /usr/lib/x86_64-linux-gnu/gconv/gconv-modul"..., 1024) = 1024
+44530 read(4, "inux-x86-64.so.2\n7482875b6000-7482875b8000 rw-p 00038000 103:06 10489951                  /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2\n7ffc84529000-7ffc8454a000 rw-p 00000000 00:00 0                          [stack]\nffffffffff600000-ffffffffff601000 --xp"..., 1024) = 302
+44530 close(4)                          = 0
+44530 openat(AT_FDCWD, "/proc/self/task/44531/comm", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 9
+44530 close(9)                          = 0
+44531 read(4, "\1\0\0\0\0\0\0\0", 8)    = 8
+44530 openat(AT_FDCWD, "/proc/driver/nvidia/params", O_RDONLY) = 9
+44530 read(9, "ResmanDebugLevel: 4294967295\nRmLogonRC: 1\nModifyDeviceFiles: 1\nDeviceFileUID: 0\nDeviceFileGID: 0\nDeviceFileMode: 438\nInitializeSystemMemoryAllocations: 1\nUsePageAttributeTable: 4294967295\nEnableMSI: 1\nEnablePCIeGen3: 0\nMemoryPoolSize: 0\nKMallocHeapMaxSize:"..., 1024) = 1024
+44530 close(9)                          = 0
+44530 stat("/dev/nvidiactl", {st_mode=S_IFCHR|0666, st_rdev=makedev(0xc3, 0xff), ...}) = 0
+44530 stat("/dev/nvidiactl", {st_mode=S_IFCHR|0666, st_rdev=makedev(0xc3, 0xff), ...}) = 0
+44530 stat("/dev/char/195:255", {st_mode=S_IFCHR|0666, st_rdev=makedev(0xc3, 0xff), ...}) = 0
+44530 openat(AT_FDCWD, "/dev/nvidiactl", O_RDWR) = 9
+44530 openat(AT_FDCWD, "/sys/devices/system/memory/block_size_bytes", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 stat("/proc/driver/nvidia/gpus/0000:01:00.0/numa_status", 0x7ffc84546ac0) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/driver/nvidia/params", O_RDONLY) = 10
+44530 read(10, "ResmanDebugLevel: 4294967295\nRmLogonRC: 1\nModifyDeviceFiles: 1\nDeviceFileUID: 0\nDeviceFileGID: 0\nDeviceFileMode: 438\nInitializeSystemMemoryAllocations: 1\nUsePageAttributeTable: 4294967295\nEnableMSI: 1\nEnablePCIeGen3: 0\nMemoryPoolSize: 0\nKMallocHeapMaxSize:"..., 1024) = 1024
+44530 close(10)                         = 0
+44530 stat("/dev/nvidia0", {st_mode=S_IFCHR|0666, st_rdev=makedev(0xc3, 0), ...}) = 0
+44530 stat("/dev/nvidia0", {st_mode=S_IFCHR|0666, st_rdev=makedev(0xc3, 0), ...}) = 0
+44530 stat("/dev/char/195:0", {st_mode=S_IFCHR|0666, st_rdev=makedev(0xc3, 0), ...}) = 0
+44530 openat(AT_FDCWD, "/dev/nvidia0", O_RDWR|O_NONBLOCK|O_CLOEXEC) = 10
+44530 openat(AT_FDCWD, "/proc/devices", O_RDONLY) = 11
+44530 read(11, "Character devices:\n  1 mem\n  4 /dev/vc/0\n  4 tty\n  5 /dev/tty\n  5 /dev/console\n  5 /dev/ptmx\n  7 vcs\n 10 misc\n 13 input\n 21 sg\n 29 fb\n 81 video4linux\n 89 i2c\n 90 mtd\n116 alsa\n128 ptm\n136 pts\n180 usb\n189 usb_device\n195 nvidia\n195 nvidia-modeset\n195 nvidiact"..., 1024) = 660
+44530 close(11)                         = 0
+44530 openat(AT_FDCWD, "/proc/driver/nvidia/capabilities/mig/config", O_RDONLY) = 11
+44530 read(11, "DeviceFileMinor: 1\nDeviceFileMode: 256\nDeviceFileModify: 1\n", 1024) = 59
+44530 close(11)                         = 0
+44530 stat("/usr/bin/nvidia-modprobe", 0x7ffc845464d0) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/devices", O_RDONLY) = 11
+44530 read(11, "Character devices:\n  1 mem\n  4 /dev/vc/0\n  4 tty\n  5 /dev/tty\n  5 /dev/console\n  5 /dev/ptmx\n  7 vcs\n 10 misc\n 13 input\n 21 sg\n 29 fb\n 81 video4linux\n 89 i2c\n 90 mtd\n116 alsa\n128 ptm\n136 pts\n180 usb\n189 usb_device\n195 nvidia\n195 nvidia-modeset\n195 nvidiact"..., 1024) = 660
+44530 close(11)                         = 0
+44530 openat(AT_FDCWD, "/proc/driver/nvidia/capabilities/mig/config", O_RDONLY) = 11
+44530 read(11, "DeviceFileMinor: 1\nDeviceFileMode: 256\nDeviceFileModify: 1\n", 1024) = 59
+44530 close(11)                         = 0
+44530 openat(AT_FDCWD, "/proc/driver/nvidia/capabilities/mig/config", O_RDONLY) = 11
+44530 read(11, "DeviceFileMinor: 1\nDeviceFileMode: 256\nDeviceFileModify: 1\n", 1024) = 59
+44530 read(11, "", 1024)                = 0
+44530 close(11)                         = 0
+44530 stat("/dev/nvidia-caps/nvidia-cap1", 0x7ffc845463f0) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/devices", O_RDONLY) = 11
+44530 read(11, "Character devices:\n  1 mem\n  4 /dev/vc/0\n  4 tty\n  5 /dev/tty\n  5 /dev/console\n  5 /dev/ptmx\n  7 vcs\n 10 misc\n 13 input\n 21 sg\n 29 fb\n 81 video4linux\n 89 i2c\n 90 mtd\n116 alsa\n128 ptm\n136 pts\n180 usb\n189 usb_device\n195 nvidia\n195 nvidia-modeset\n195 nvidiact"..., 1024) = 660
+44530 close(11)                         = 0
+44530 openat(AT_FDCWD, "/proc/driver/nvidia/capabilities/mig/monitor", O_RDONLY) = 11
+44530 read(11, "DeviceFileMinor: 2\nDeviceFileMode: 292\nDeviceFileModify: 1\n", 1024) = 59
+44530 close(11)                         = 0
+44530 stat("/usr/bin/nvidia-modprobe", 0x7ffc845464d0) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/devices", O_RDONLY) = 11
+44530 read(11, "Character devices:\n  1 mem\n  4 /dev/vc/0\n  4 tty\n  5 /dev/tty\n  5 /dev/console\n  5 /dev/ptmx\n  7 vcs\n 10 misc\n 13 input\n 21 sg\n 29 fb\n 81 video4linux\n 89 i2c\n 90 mtd\n116 alsa\n128 ptm\n136 pts\n180 usb\n189 usb_device\n195 nvidia\n195 nvidia-modeset\n195 nvidiact"..., 1024) = 660
+44530 close(11)                         = 0
+44530 openat(AT_FDCWD, "/proc/driver/nvidia/capabilities/mig/monitor", O_RDONLY) = 11
+44530 read(11, "DeviceFileMinor: 2\nDeviceFileMode: 292\nDeviceFileModify: 1\n", 1024) = 59
+44530 close(11)                         = 0
+44530 openat(AT_FDCWD, "/proc/driver/nvidia/capabilities/mig/monitor", O_RDONLY) = 11
+44530 read(11, "DeviceFileMinor: 2\nDeviceFileMode: 292\nDeviceFileModify: 1\n", 1024) = 59
+44530 read(11, "", 1024)                = 0
+44530 close(11)                         = 0
+44530 stat("/dev/nvidia-caps/nvidia-cap2", 0x7ffc845463f0) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/sys/devices/system/cpu/online", O_RDONLY|O_CLOEXEC) = 11
+44530 read(11, "0-7\n", 1024)           = 4
+44530 close(11)                         = 0
+44530 openat(AT_FDCWD, "/proc/self/status", O_RDONLY) = 11
+44530 read(11, "Name:\tpython3\nUmask:\t0002\nState:\tR (running)\nTgid:\t44530\nNgid:\t0\nPid:\t44530\nPPid:\t44527\nTracerPid:\t44527\nUid:\t1000\t1000\t1000\t1000\nGid:\t1000\t1000\t1000\t1000\nFDSize:\t64\nGroups:\t4 20 24 27 30 44 46 100 105 125 995 1000 \nNStgid:\t44530\nNSpid:\t44530\nNSpgid:\t44526"..., 1024) = 1024
+44530 read(11, "le\nSpeculationIndirectBranch:\tconditional enabled\nCpus_allowed:\tff\nCpus_allowed_list:\t0-7\nMems_allowed:\t1\nMems_allowed_list:\t0\nvoluntary_ctxt_switches:\t2462\nnonvoluntary_ctxt_switches:\t1\nx86_Thread_features:\t\nx86_Thread_features_locked:\t\n", 1024) = 238
+44530 close(11)                         = 0
+44530 openat(AT_FDCWD, "/sys/devices/system/node", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/devices", O_RDONLY) = 11
+44530 read(11, "Character devices:\n  1 mem\n  4 /dev/vc/0\n  4 tty\n  5 /dev/tty\n  5 /dev/console\n  5 /dev/ptmx\n  7 vcs\n 10 misc\n 13 input\n 21 sg\n 29 fb\n 81 video4linux\n 89 i2c\n 90 mtd\n116 alsa\n128 ptm\n136 pts\n180 usb\n189 usb_device\n195 nvidia\n195 nvidia-modeset\n195 nvidiact"..., 1024) = 660
+44530 close(11)                         = 0
+44530 stat("/dev/nvidia-uvm", {st_mode=S_IFCHR|0666, st_rdev=makedev(0xf1, 0), ...}) = 0
+44530 stat("/dev/nvidia-uvm", {st_mode=S_IFCHR|0666, st_rdev=makedev(0xf1, 0), ...}) = 0
+44530 stat("/dev/char/241:0", 0x7ffc84547020) = -1 ENOENT (No such file or directory)
+44530 stat("/usr/bin/nvidia-modprobe", 0x7ffc84547110) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/dev/nvidia-uvm", O_RDWR|O_CLOEXEC) = 11
+44530 openat(AT_FDCWD, "/dev/nvidia-uvm", O_RDWR|O_CLOEXEC) = 12
+44532 close(13)                         = 0
+44530 close(14)                         = 0
+44530 read(13, "", 50000)               = 0
+44530 close(13)                         = 0
+44532 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+44532 close(3)                          = 0
+44532 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+44532 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0@\0\0\0\0\0\0\0\20n \0\0\0\0\0\0\0\0\0@\08\0\16\0@\0@\0?\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\20\3\0\0\0\0\0\0\20\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\340w\35\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\220s\2\0\0\0\0\0\220s\2\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0"..., 832) = 832
+44532 close(3)                          = 0
+44530 openat(AT_FDCWD, "/proc/44530/cmdline", O_RDONLY) = 13
+44530 read(13, "python3\0/home/spectre/Documents/Codex/2026-10-31/thi/work/probe_process_name_live.py\0", 1024) = 85
+44530 close(13)                         = 0
+44532 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3
+44532 close(3)                          = 0
+44532 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = 3
+44532 read(3, "# Locale name alias data base.\n# Copyright (C) 1996-2024 Free Software Foundation, Inc.\n#\n# This program is free software; you can redistribute it and/or modify\n# it under the terms of the GNU General Public License as published by\n# the Free Software Foun"..., 4096) = 2996
+44532 read(3, "", 4096)                 = 0
+44532 close(3)                          = 0
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3
+44532 close(3)                          = 0
+44532 openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3
+44532 close(3 <unfinished ...>
+44530 openat(AT_FDCWD, "/proc/44530/cmdline", O_RDONLY <unfinished ...>
+44532 <... close resumed>)              = 0
+44530 <... openat resumed>)             = 13
+44530 read(13,  <unfinished ...>
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC <unfinished ...>
+44530 <... read resumed>"python3\0/home/spectre/Documents/Codex/2026-10-31/thi/work/probe_process_name_live.py\0", 1024) = 85
+44532 <... openat resumed>)             = -1 ENOENT (No such file or directory)
+44530 close(13 <unfinished ...>
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC <unfinished ...>
+44530 <... close resumed>)              = 0
+44532 <... openat resumed>)             = 3
+44532 close(3)                          = 0
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3
+44532 close(3)                          = 0
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3
+44532 close(3)                          = 0
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3
+44532 close(3)                          = 0
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC <unfinished ...>
+44530 openat(AT_FDCWD, "/proc/44530/cmdline", O_RDONLY <unfinished ...>
+44532 <... openat resumed>)             = -1 ENOENT (No such file or directory)
+44530 <... openat resumed>)             = 13
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3
+44530 read(13, "python3\0/home/spectre/Documents/Codex/2026-10-31/thi/work/probe_process_name_live.py\0", 1024) = 85
+44530 close(13)                         = 0
+44532 close(3)                          = 0
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+44532 close(3)                          = 0
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+44532 close(3)                          = 0
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3
+44532 close(3)                          = 0
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3
+44532 close(3)                          = 0
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/44530/cmdline", O_RDONLY <unfinished ...>
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_TIME", O_RDONLY|O_CLOEXEC <unfinished ...>
+44530 <... openat resumed>)             = 13
+44532 <... openat resumed>)             = 3
+44530 read(13, "python3\0/home/spectre/Documents/Codex/2026-10-31/thi/work/probe_process_name_live.py\0", 1024) = 85
+44530 close(13 <unfinished ...>
+44532 close(3 <unfinished ...>
+44530 <... close resumed>)              = 0
+44532 <... close resumed>)              = 0
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = 3
+44532 close(3)                          = 0
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+44532 openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3
+44532 close(3)                          = 0
+44530 openat(AT_FDCWD, "/proc/44530/cmdline", O_RDONLY) = 13
+44530 read(13, "python3\0/home/spectre/Documents/Codex/2026-10-31/thi/work/probe_process_name_live.py\0", 1024) = 85
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/44530/cmdline", O_RDONLY) = 13
+44530 read(13, "python3\0/home/spectre/Documents/Codex/2026-10-31/thi/work/probe_process_name_live.py\0", 1024) = 85
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/44530/cmdline", O_RDONLY) = 13
+44530 read(13, "python3\0/home/spectre/Documents/Codex/2026-10-31/thi/work/probe_process_name_live.py\0", 1024) = 85
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/44530/cmdline", O_RDONLY) = 13
+44530 read(13, "python3\0/home/spectre/Documents/Codex/2026-10-31/thi/work/probe_process_name_live.py\0", 1024) = 85
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/44530/cmdline", O_RDONLY) = 13
+44530 read(13, "python3\0/home/spectre/Documents/Codex/2026-10-31/thi/work/probe_process_name_live.py\0", 1024) = 85
+44530 read(13, "", 1024)                = 0
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/44530/cmdline", O_RDONLY) = 13
+44530 read(13, "python3\0/home/spectre/Documents/Codex/2026-10-31/thi/work/probe_process_name_live.py\0", 1024) = 85
+44530 read(13, "", 1024)                = 0
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/44532/cmdline", O_RDONLY) = 13
+44530 read(13, "/custom/odd argv0\00060\0", 1024) = 21
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/44532/cmdline", O_RDONLY) = 13
+44530 read(13, "/custom/odd argv0\00060\0", 1024) = 21
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/44532/cmdline", O_RDONLY) = 13
+44530 read(13, "/custom/odd argv0\00060\0", 1024) = 21
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/44532/cmdline", O_RDONLY) = 13
+44530 read(13, "/custom/odd argv0\00060\0", 1024) = 21
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/44532/cmdline", O_RDONLY) = 13
+44530 read(13, "/custom/odd argv0\00060\0", 1024) = 21
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/44532/cmdline", O_RDONLY) = 13
+44530 read(13, "/custom/odd argv0\00060\0", 1024) = 21
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/44532/cmdline", O_RDONLY) = 13
+44530 read(13, "/custom/odd argv0\00060\0", 1024) = 21
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/44532/cmdline", O_RDONLY) = 13
+44530 read(13, "/custom/odd argv0\00060\0", 1024) = 21
+44530 read(13, "", 1024)                = 0
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/44532/cmdline", O_RDONLY) = 13
+44530 read(13, "/custom/odd argv0\00060\0", 1024) = 21
+44530 read(13, "", 1024)                = 0
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/44532/cmdline", O_RDONLY) = 13
+44530 read(13, "/custom/odd argv0\00060\0", 1024) = 21
+44530 read(13, "", 1024)                = 0
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/0/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/0/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/0/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/0/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/0/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/0/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/0/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/0/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/0/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/0/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/4294967295/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/4294967295/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/4294967295/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/4294967295/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/4294967295/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/4294967295/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/4294967295/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/4294967295/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/4294967295/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/4294967295/cmdline", O_RDONLY) = -1 ENOENT (No such file or directory)
+44530 openat(AT_FDCWD, "/proc/1/cmdline", O_RDONLY) = 13
+44530 read(13, "/sbin/init\0splash\0", 1024) = 18
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/1/cmdline", O_RDONLY) = 13
+44530 read(13, "/sbin/init\0splash\0", 1024) = 18
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/1/cmdline", O_RDONLY) = 13
+44530 read(13, "/sbin/init\0splash\0", 1024) = 18
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/1/cmdline", O_RDONLY) = 13
+44530 read(13, "/sbin/init\0splash\0", 1024) = 18
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/1/cmdline", O_RDONLY) = 13
+44530 read(13, "/sbin/init\0splash\0", 1024) = 18
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/1/cmdline", O_RDONLY) = 13
+44530 read(13, "/sbin/init\0splash\0", 1024) = 18
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/1/cmdline", O_RDONLY) = 13
+44530 read(13, "/sbin/init\0splash\0", 1024) = 18
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/1/cmdline", O_RDONLY) = 13
+44530 read(13, "/sbin/init\0splash\0", 1024) = 18
+44530 read(13, "", 1024)                = 0
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/1/cmdline", O_RDONLY) = 13
+44530 read(13, "/sbin/init\0splash\0", 1024) = 18
+44530 read(13, "", 1024)                = 0
+44530 close(13)                         = 0
+44530 openat(AT_FDCWD, "/proc/1/cmdline", O_RDONLY) = 13
+44530 read(13, "/sbin/init\0splash\0", 1024) = 18
+44530 read(13, "", 1024)                = 0
+44530 close(13)                         = 0
+44532 --- SIGTERM {si_signo=SIGTERM, si_code=SI_USER, si_pid=44530, si_uid=1000} ---
+44532 +++ killed by SIGTERM +++
+44530 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_KILLED, si_pid=44532, si_uid=1000, si_status=SIGTERM, si_utime=0, si_stime=0} ---
+44530 close(12)                         = 0
+44530 close(11)                         = 0
+44530 openat(AT_FDCWD, "/proc/driver/nvidia/params", O_RDONLY) = 11
+44530 read(11, "ResmanDebugLevel: 4294967295\nRmLogonRC: 1\nModifyDeviceFiles: 1\nDeviceFileUID: 0\nDeviceFileGID: 0\nDeviceFileMode: 438\nInitializeSystemMemoryAllocations: 1\nUsePageAttributeTable: 4294967295\nEnableMSI: 1\nEnablePCIeGen3: 0\nMemoryPoolSize: 0\nKMallocHeapMaxSize:"..., 1024) = 1024
+44530 close(11)                         = 0
+44530 stat("/dev/nvidia0", {st_mode=S_IFCHR|0666, st_rdev=makedev(0xc3, 0), ...}) = 0
+44530 stat("/dev/nvidia0", {st_mode=S_IFCHR|0666, st_rdev=makedev(0xc3, 0), ...}) = 0
+44530 stat("/dev/char/195:0", {st_mode=S_IFCHR|0666, st_rdev=makedev(0xc3, 0), ...}) = 0
+44530 openat(AT_FDCWD, "/dev/nvidia0", O_RDWR|O_CLOEXEC) = 11
+44530 openat(AT_FDCWD, "/proc/driver/nvidia/params", O_RDONLY) = 12
+44530 read(12, "ResmanDebugLevel: 4294967295\nRmLogonRC: 1\nModifyDeviceFiles: 1\nDeviceFileUID: 0\nDeviceFileGID: 0\nDeviceFileMode: 438\nInitializeSystemMemoryAllocations: 1\nUsePageAttributeTable: 4294967295\nEnableMSI: 1\nEnablePCIeGen3: 0\nMemoryPoolSize: 0\nKMallocHeapMaxSize:"..., 1024) = 1024
+44530 close(12)                         = 0
+44530 stat("/dev/nvidia0", {st_mode=S_IFCHR|0666, st_rdev=makedev(0xc3, 0), ...}) = 0
+44530 stat("/dev/nvidia0", {st_mode=S_IFCHR|0666, st_rdev=makedev(0xc3, 0), ...}) = 0
+44530 stat("/dev/char/195:0", {st_mode=S_IFCHR|0666, st_rdev=makedev(0xc3, 0), ...}) = 0
+44530 openat(AT_FDCWD, "/dev/nvidia0", O_RDWR|O_CLOEXEC) = 12
+44530 close(12)                         = 0
+44530 close(11)                         = 0
+44530 close(10)                         = 0
+44530 close(9)                          = 0
+44531 +++ exited with 0 +++
+44530 +++ exited with 0 +++

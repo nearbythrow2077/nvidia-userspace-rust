@@ -2,3 +2,4 @@
 evidence/**/*.asm -whitespace
 evidence/**/*.s -whitespace
 validation/final/*.stdout.txt -whitespace
+validation/kernel-backed*/*.stdout.txt -whitespace

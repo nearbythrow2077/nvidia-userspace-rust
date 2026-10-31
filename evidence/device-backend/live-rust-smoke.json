@@ -1,0 +1,3 @@
+{"status":0,"version":"595.99.02","input_flags":4294967295,"cards":[
+{"pci_domain":0,"pci_bus":1,"pci_device":0,"pci_function":0,"minor":0,"device_id":529862878,"subsystem_id":339611685,"uuid":"GPU-b75db427-27a3-be68-c44e-fdb9b343a7db","name":"NVIDIA GeForce GTX 1650 Ti","vbios":"90.17.4C.00.1D","bus_id":"00000000:01:00.0"}
+]}

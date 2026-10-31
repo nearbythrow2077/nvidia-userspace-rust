@@ -1,0 +1,514 @@
+[
+  {
+    "flags": 0,
+    "records": [
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "function": "nvmlInitWithFlags",
+        "args": [
+          0
+        ],
+        "status": 0
+      },
+      {
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      }
+    ]
+  },
+  {
+    "flags": 1,
+    "records": [
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "function": "nvmlInitWithFlags",
+        "args": [
+          1
+        ],
+        "status": 0
+      },
+      {
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      }
+    ]
+  },
+  {
+    "flags": 2,
+    "records": [
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "function": "nvmlInitWithFlags",
+        "args": [
+          2
+        ],
+        "status": 0
+      },
+      {
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      }
+    ]
+  },
+  {
+    "flags": 3,
+    "records": [
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "function": "nvmlInitWithFlags",
+        "args": [
+          3
+        ],
+        "status": 0
+      },
+      {
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      }
+    ]
+  },
+  {
+    "flags": 4,
+    "records": [
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4
+        ],
+        "status": 0
+      },
+      {
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      }
+    ]
+  },
+  {
+    "flags": 7,
+    "records": [
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "function": "nvmlInitWithFlags",
+        "args": [
+          7
+        ],
+        "status": 0
+      },
+      {
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      }
+    ]
+  },
+  {
+    "flags": 2147483648,
+    "records": [
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "function": "nvmlInitWithFlags",
+        "args": [
+          2147483648
+        ],
+        "status": 0
+      },
+      {
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      }
+    ]
+  },
+  {
+    "flags": 4294967295,
+    "records": [
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "function": "nvmlInit",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlInit_v2",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlInitWithFlags",
+        "args": [
+          4294967295
+        ],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 0
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      },
+      {
+        "function": "nvmlShutdown",
+        "args": [],
+        "status": 1
+      }
+    ]
+  }
+]

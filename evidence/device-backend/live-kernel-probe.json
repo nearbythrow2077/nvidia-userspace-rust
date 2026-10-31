@@ -1,0 +1,79 @@
+{
+  "source": "direct kernel UAPI; Python ctypes, no NVIDIA userspace library loaded",
+  "open_flags": "O_RDONLY|O_CLOEXEC",
+  "struct_sizes": {
+    "pci": 12,
+    "card": 72,
+    "version": 72
+  },
+  "calls": [
+    {
+      "operation": "query_api_version",
+      "request": "0xc04846d2",
+      "command": 50,
+      "input_version": "",
+      "return": 0,
+      "errno": 0,
+      "reply": 1,
+      "returned_version": "595.99.02"
+    },
+    {
+      "operation": "strict_api_version_check",
+      "request": "0xc04846d2",
+      "command": 0,
+      "input_version": "595.99.02",
+      "return": 0,
+      "errno": 0,
+      "reply": 1,
+      "returned_version": "595.99.02"
+    },
+    {
+      "operation": "NV_ESC_CARD_INFO",
+      "request": "0xc90046c8",
+      "return": 0,
+      "errno": 0,
+      "capacity": 32
+    }
+  ],
+  "cards": [
+    {
+      "pci_domain": 0,
+      "pci_bus": 1,
+      "pci_device": 0,
+      "pci_function": 0,
+      "vendor_id": 4318,
+      "device_id": 8085,
+      "gpu_id": 256,
+      "minor": 0,
+      "proc_information_path": "/proc/driver/nvidia/gpus/0000:01:00.0/information",
+      "proc_information": {
+        "Model": "NVIDIA GeForce GTX 1650 Ti",
+        "IRQ": "156",
+        "GPU UUID": "GPU-b75db427-27a3-be68-c44e-fdb9b343a7db",
+        "Video BIOS": "90.17.4c.00.1d",
+        "Bus Type": "PCIe",
+        "DMA Size": "47 bits",
+        "DMA Mask": "0x7fffffffffff",
+        "Bus Location": "0000:01:00.0",
+        "Device Minor": "0",
+        "GPU Firmware": "595.99.02",
+        "GPU Excluded": "No"
+      },
+      "sysfs_identity": {
+        "vendor": 4318,
+        "device": 8085,
+        "subsystem_vendor": 4133,
+        "subsystem_device": 5182
+      },
+      "proc_bus_matches": true,
+      "proc_minor_matches": true,
+      "sysfs_device_matches": true
+    }
+  ],
+  "status": "passed",
+  "public_sources": {
+    "/usr/src/nvidia-595.99.02/common/inc/nv-ioctl.h": "c2aa6dad513c8dd1ae9bd412b649ccf1928c45dccf32adbbce8a3bed28420f48",
+    "/usr/src/nvidia-595.99.02/common/inc/nv-ioctl-numbers.h": "7a9d2670092496aca00b5109b61e41c90c9f66ace404965a728d692b77191352",
+    "/usr/src/nvidia-595.99.02/common/inc/nvtypes.h": "d1a66ddfa18987eb09f61804586de432dadacbede19315386167536c8b0c0acc"
+  }
+}

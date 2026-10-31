@@ -1,0 +1,674 @@
+[
+  {
+    "flags": 0,
+    "lookup": "nvmlDeviceGetHandleByIndex",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 1
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 1
+      }
+    },
+    "lookup_status": 0,
+    "written": true,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 1
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 1
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 0,
+    "lookup": "nvmlDeviceGetHandleByIndex_v2",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 1
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 1
+      }
+    },
+    "lookup_status": 0,
+    "written": true,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 1
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 1
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 0,
+    "lookup": "nvmlDeviceGetHandleByUUID",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 1
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 1
+      }
+    },
+    "lookup_status": 0,
+    "written": true,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 1
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 1
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 0,
+    "lookup": "nvmlDeviceGetHandleByPciBusId_v2",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 1
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 1
+      }
+    },
+    "lookup_status": 0,
+    "written": true,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 1
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 1
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 1,
+    "lookup": "nvmlDeviceGetHandleByIndex",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 1
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 1
+      }
+    },
+    "lookup_status": 0,
+    "written": true,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 1
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 1
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 1,
+    "lookup": "nvmlDeviceGetHandleByIndex_v2",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 1
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 1
+      }
+    },
+    "lookup_status": 0,
+    "written": true,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 1
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 1
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 1,
+    "lookup": "nvmlDeviceGetHandleByUUID",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 1
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 1
+      }
+    },
+    "lookup_status": 0,
+    "written": true,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 1
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 1
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 1,
+    "lookup": "nvmlDeviceGetHandleByPciBusId_v2",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 1
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 1
+      }
+    },
+    "lookup_status": 0,
+    "written": true,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 1
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 1
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 2,
+    "lookup": "nvmlDeviceGetHandleByIndex",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "lookup_status": 2,
+    "written": false,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 2,
+    "lookup": "nvmlDeviceGetHandleByIndex_v2",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "lookup_status": 2,
+    "written": false,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 2,
+    "lookup": "nvmlDeviceGetHandleByUUID",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "lookup_status": 6,
+    "written": false,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 2,
+    "lookup": "nvmlDeviceGetHandleByPciBusId_v2",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "lookup_status": 6,
+    "written": false,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 3,
+    "lookup": "nvmlDeviceGetHandleByIndex",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "lookup_status": 2,
+    "written": false,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 3,
+    "lookup": "nvmlDeviceGetHandleByIndex_v2",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "lookup_status": 2,
+    "written": false,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 3,
+    "lookup": "nvmlDeviceGetHandleByUUID",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "lookup_status": 6,
+    "written": false,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 3,
+    "lookup": "nvmlDeviceGetHandleByPciBusId_v2",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "lookup_status": 6,
+    "written": false,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 7,
+    "lookup": "nvmlDeviceGetHandleByIndex",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "lookup_status": 2,
+    "written": false,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 7,
+    "lookup": "nvmlDeviceGetHandleByIndex_v2",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "lookup_status": 2,
+    "written": false,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 7,
+    "lookup": "nvmlDeviceGetHandleByUUID",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "lookup_status": 6,
+    "written": false,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 7,
+    "lookup": "nvmlDeviceGetHandleByPciBusId_v2",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "lookup_status": 6,
+    "written": false,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 4294967295,
+    "lookup": "nvmlDeviceGetHandleByIndex",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "lookup_status": 2,
+    "written": false,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 4294967295,
+    "lookup": "nvmlDeviceGetHandleByIndex_v2",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "lookup_status": 2,
+    "written": false,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 4294967295,
+    "lookup": "nvmlDeviceGetHandleByUUID",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "lookup_status": 6,
+    "written": false,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "shutdown": 0
+  },
+  {
+    "flags": 4294967295,
+    "lookup": "nvmlDeviceGetHandleByPciBusId_v2",
+    "init": 0,
+    "before": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "lookup_status": 6,
+    "written": false,
+    "after": {
+      "nvmlDeviceGetCount": {
+        "status": 0,
+        "value": 0
+      },
+      "nvmlDeviceGetCount_v2": {
+        "status": 0,
+        "value": 0
+      }
+    },
+    "shutdown": 0
+  }
+]
