@@ -1,12 +1,10 @@
 //! Read-only NVIDIA Linux kernel backend for the pinned 595.99.02 UAPI.
 //!
-//! This is an original direct-kernel implementation based on NVIDIA's public,
-//! MIT-licensed ioctl declarations and nv.c consumers, not a recovered NVML
-//! Resource Manager implementation. It opens the control node read-only, queries
-//! and strictly checks the API version, then issues NV_ESC_CARD_INFO. Metadata is
-//! accepted only after matching the returned PCI identity and device minor.
-//! No NVIDIA userspace library, GPU allocation, RM control, firmware loading,
-//! settings changes, or GPU initialization ioctl is used here.
+//! Static identity uses the public card-information ioctl and correlated kernel
+//! metadata. Initialization now also owns a real RM client; memory queries lazily
+//! allocate device/subdevice objects through the recovered RM transport.
+//! No NVIDIA userspace library is loaded. Full original lifecycle/recovery and
+//! Resource Manager side effects remain outside the currently proven subset.
 use std::collections::BTreeMap;
 use std::ffi::{c_int, c_ulong, c_void};
 use std::fs::{self, File, OpenOptions};
@@ -14,6 +12,7 @@ use std::io;
 use std::mem::size_of;
 use std::os::fd::AsRawFd;
 use std::path::Path;
+use std::sync::Mutex;
 
 pub const DRIVER_VERSION: &str = "595.99.02";
 const NV_MAX_DEVICES: usize = 32;
@@ -25,6 +24,7 @@ const ERROR_UNKNOWN: i32 = 999;
 /// Physical GPU information joined from an actual driver ioctl and kernel files.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct DeviceInfo {
+    pub gpu_id: u32,
     pub pci_domain: u32,
     pub pci_bus: u32,
     pub pci_device: u32,
@@ -45,7 +45,19 @@ pub struct DeviceInfo {
 #[derive(Debug)]
 pub struct DriverSession {
     pub devices: Vec<DeviceInfo>,
-    _control: File,
+    rm: Mutex<crate::rm_backend::RmClient>,
+}
+
+impl DriverSession {
+    pub(crate) fn memory_info(&self, device: &DeviceInfo) -> Result<[u64; 4], i32> {
+        self.rm
+            .lock()
+            .map_err(|_| ERROR_UNKNOWN)?
+            .memory_info(device)
+    }
+    pub(crate) fn bar1_info(&self, device: &DeviceInfo) -> Result<[u64; 3], i32> {
+        self.rm.lock().map_err(|_| ERROR_UNKNOWN)?.bar1_info(device)
+    }
 }
 
 #[repr(C)]
@@ -237,6 +249,7 @@ fn metadata(card: &CardInfo) -> Result<DeviceInfo, i32> {
     let subsystem_vendor = hex_identity(sys, "subsystem_vendor")?;
     let subsystem_device = hex_identity(sys, "subsystem_device")?;
     Ok(DeviceInfo {
+        gpu_id: card.gpu_id,
         pci_domain: pci.domain,
         pci_bus: u32::from(pci.bus),
         pci_device: u32::from(pci.slot),
@@ -257,8 +270,8 @@ fn metadata(card: &CardInfo) -> Result<DeviceInfo, i32> {
 /// Establish a real driver connection and enumerate with the public read-only UAPI.
 ///
 /// Unknown flag bits are accepted. NO_ATTACH(2) exposes an empty device inventory,
-/// matching initialized count and lookup probes on the recorded host. No actual
-/// GPU attachment/allocation is performed by either path in this backend.
+/// matching initialized count and lookup probes on the recorded host. A real RM
+/// root is owned by initialization; memory queries lazily allocate GPU objects.
 /// A physically empty host and NO_GPUS(1) policy remain unverified. Card ordering
 /// is device-minor order; multi-GPU NVML ordering is unproved.
 pub fn connect(flags: u32) -> Result<DriverSession, i32> {
@@ -267,13 +280,14 @@ pub fn connect(flags: u32) -> Result<DriverSession, i32> {
     }
     let control = OpenOptions::new()
         .read(true)
+        .write(true)
         .open("/dev/nvidiactl")
         .map_err(|error| io_error(&error, true))?;
     check_version(&control)?;
     if flags & 2 != 0 {
         return Ok(DriverSession {
             devices: Vec::new(),
-            _control: control,
+            rm: Mutex::new(crate::rm_backend::RmClient::new(control)?),
         });
     }
     // Zeroing padding as well as fields avoids exposing uninitialized bytes to
@@ -299,7 +313,7 @@ pub fn connect(flags: u32) -> Result<DriverSession, i32> {
     }
     Ok(DriverSession {
         devices,
-        _control: control,
+        rm: Mutex::new(crate::rm_backend::RmClient::new(control)?),
     })
 }
 

@@ -28,6 +28,8 @@ def main():
         for phase in ['live', 'lifecycle']:
             commands.append(('nvml_devices', ['--library', str(library), '--phase', phase, '--out', str(outdir/f'nvml-{phase}.json')]))
         commands.append(('process_name_live', ['--library', str(library), '--out', str(outdir/'process-name.json')]))
+        if (ROOT / 'validation/verify_nvml_memory.py').exists():
+            commands.append(('nvml_memory', ['--library', str(library), '--out', str(outdir/'nvml-memory.json')]))
     results=[]
     for component,arguments in commands:
         command=[sys.executable,str(ROOT/f'validation/verify_{component}.py'),*arguments]

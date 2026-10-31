@@ -42,7 +42,10 @@ fn token(device: &DeviceInfo) -> NvmlDevice {
     (0x4e56_0000usize + device.minor as usize + 1) as NvmlDevice
 }
 
-fn resolve(session: &DriverSession, handle: NvmlDevice) -> Result<(usize, &DeviceInfo), i32> {
+pub(crate) fn resolve(
+    session: &DriverSession,
+    handle: NvmlDevice,
+) -> Result<(usize, &DeviceInfo), i32> {
     session
         .devices
         .iter()

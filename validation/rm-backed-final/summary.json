@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "library": "/home/spectre/Documents/Codex/2026-10-31/thi/outputs/nvidia-userspace-rust/bin/libnvidia_userspace_re.so",
+  "library_sha256": "ef30d48380b4b4b7ac3d12f23856f3029d168b06e263823b80883d69daa6407f",
+  "components": [
+    {
+      "component": "nvml",
+      "exit_code": 0,
+      "report": "nvml.json"
+    },
+    {
+      "component": "cuda",
+      "exit_code": 0,
+      "report": "cuda.json"
+    },
+    {
+      "component": "nvenc",
+      "exit_code": 0,
+      "report": "nvenc.json"
+    },
+    {
+      "component": "opticalflow",
+      "exit_code": 0,
+      "report": "opticalflow.json"
+    },
+    {
+      "component": "tls",
+      "exit_code": 0,
+      "report": "tls.json"
+    },
+    {
+      "component": "nvml_devices",
+      "exit_code": 0,
+      "report": "nvml-preinit.json"
+    },
+    {
+      "component": "nvml_devices",
+      "exit_code": 0,
+      "report": "nvml-live.json"
+    },
+    {
+      "component": "nvml_devices",
+      "exit_code": 0,
+      "report": "nvml-lifecycle.json"
+    },
+    {
+      "component": "process_name_live",
+      "exit_code": 0,
+      "report": "process-name.json"
+    },
+    {
+      "component": "nvml_memory",
+      "exit_code": 0,
+      "report": "nvml-memory.json"
+    }
+  ],
+  "scope": "Only the reconstructed, explicitly scoped userspace paths; this does not validate a complete driver"
+}

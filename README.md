@@ -2,7 +2,9 @@
 
 This project contains a runnable reconstruction of selected host-side NVIDIA driver routines from the installed **595.99.02** release. REA supplied static binary evidence; direct calls to the original libraries supplied the behavioral oracle. The Rust library has its own name, `libnvidia_userspace_re.so`.
 
-The current implementation covers **31 native exports**, including a working read-only NVML subsystem: initialization, shutdown, physical device enumeration, identity queries, device lookup, and process-name queries. Its independent Rust backend talks to the installed kernel driver without loading NVIDIA's userspace libraries. Rendering, GPU compute, video encoding, telemetry, and full device management remain unimplemented. Installing this library under the NVIDIA library names would not provide a working replacement driver.
+The **0.2.0 development tree covers 34 native exports**, including NVML lifecycle, identity, lookup, process-name, framebuffer-memory and BAR1-memory queries. Initialization now allocates a real kernel Resource Manager client. Memory queries create and retain device/subdevice objects and read live kernel data; shutdown releases the owned objects. Its independent Rust backend does not load NVIDIA's userspace libraries. **Full one-to-one parity remains unachieved.** Rendering, GPU compute, video encoding, most telemetry and full device management remain unimplemented. Installing this library under NVIDIA library names would not provide a working replacement driver.
+
+The published **v0.1.0 `.deb` is the earlier 31-export build**. The latest source and `bin/` development artifacts contain the RM/memory work; that work does not turn the existing release into a complete driver. The [parity ledger](evidence/parity/rm-memory-595.99.02/CHECKLIST.md) accounts for the recorded exports and remaining investigations without treating export counts as a parity percentage.
 
 ## Build and run
 
@@ -39,9 +41,11 @@ GPU 0: NVIDIA GeForce GTX 1650 Ti
   UUID: GPU-b75db427-27a3-be68-c44e-fdb9b343a7db
   PCI: 00000000:01:00.0
   VBIOS: 90.17.4C.00.1D
+  Framebuffer bytes: total=4294967296 reserved=398786560 free=3847356416 used=48824320
+  BAR1 bytes: total=268435456 free=263913472 used=4521984
 ```
 
-The library contains the recovered Rust implementation and static dictionaries. Only the differential validators load the original NVIDIA libraries to compare results. Device initialization opens the kernel control node read-only, queries and checks its version, and enumerates cards using the public card-information ioctl. Name, UUID, VBIOS and subsystem metadata are correlated with kernel proc/sysfs records. No Resource Manager allocation or GPU workload is involved. The public UAPI declarations retain their [MIT notice](evidence/device-backend/NVIDIA-UAPI-NOTICE.txt).
+Only the differential validators load the original NVIDIA libraries to compare results. Initialization opens the kernel control node read/write, checks its version, enumerates cards and allocates an RM root client. Name, UUID, VBIOS and subsystem metadata are correlated with kernel records. The first memory query maps the GPU's kernel ID to its RM instances, registers an owned GPU fd, allocates device/subdevice objects, and issues `NV2080_CTRL_CMD_FB_GET_INFO_V2` (`0x20801303`). Objects persist until shutdown. Public UAPI declarations retain their [OS UAPI notice](evidence/device-backend/NVIDIA-UAPI-NOTICE.txt) and [RM UAPI notice](evidence/rm-backend/NVIDIA-RM-UAPI-NOTICE.txt). No GPU workload or setting is changed.
 
 ## Debian package and GitHub release
 
@@ -70,7 +74,7 @@ Build from a clean source checkout without root or network access:
 ```sh
 python3 packaging/build_deb.py
 python3 packaging/verify_deb.py \
-  --package dist/nvidia-userspace-re_0.1.0-1_amd64.deb \
+  --package dist/0.2.0/nvidia-userspace-re_0.2.0-1_amd64.deb \
   --outdir /tmp/nvrs-deb-check-new --with-live --with-regressions
 ```
 
@@ -85,6 +89,10 @@ compiles against the extracted header, and runs the relocated demos. It does
 not install the package or change the host package database. Release assets
 include the validation report. `--allow-dirty` is available for local packaging
 development; published builds use clean committed source.
+
+The development builder writes into `dist/<upstream-version>/`, keeping local
+0.2.0 builds separate from the published v0.1.0 artifacts. That published release
+remains the earlier identity-only implementation; no full-parity release is claimed.
 
 ## Before/after benchmark
 
@@ -160,6 +168,8 @@ python3 -B validation/test_benchmark_comparison.py
 | NVML | `nvmlDeviceGetPciInfo`, `_v2`, `_v3` | Original 32/36/68-byte layout writes, preserved array tails |
 | NVML | `nvmlSystemGetDriverVersion` | Initialized driver version query |
 | NVML | `nvmlSystemGetProcessName` | Raw `/proc/<unsigned pid>/cmdline` reads, truncation and error behavior |
+| NVML | `nvmlDeviceGetMemoryInfo`, `_v2` | Live framebuffer counters, separate v2 reserved memory, legacy reserved+used accounting, version/status/write behavior |
+| NVML | `nvmlDeviceGetBAR1MemoryInfo` | Live BAR1 counters and recovered physical-device output behavior |
 | CUDA | `cuGetErrorName` | All 102 entries in this build's error dictionary; unknown clears the output pointer |
 | CUDA | `cuGetErrorString` | All 102 descriptions, invalid-code and null-output behavior |
 | CUDA | `cuDriverGetVersion` | Observed driver-interface value `13020`, null validation |
@@ -195,7 +205,7 @@ Run the live checks in a process that can access the actual NVIDIA devices. A sa
 
 Or use `--library target/release/libnvidia_userspace_re.so` after rebuilding. Python 3 and the four original amd64 libraries at their recorded paths are required. The NVENC internal-helper test checks the exact original file SHA-256 and mapped instruction bytes before calling a private address. No test invokes an encoder or CUDA compute session.
 
-The current integrated reports in **`validation/kernel-backed-final/`** record **401 NVML pre-initialization cases, 414 live device cases, 168 lifecycle cases, and 144 process-name cases**, all passing. They also rerun the existing **16,822 stateless NVML cases**, **159,484 CUDA comparisons**, **1,981 NVENC version cases plus 35,328 internal-decoder calls**, **1,001 optical-flow cases**, and **2,555 TLS version cases plus flag-state tests** against this build. Twenty-five Rust unit tests, Clippy, and the linked C/Rust examples pass. The 13 additional NVENC instance-creation probes characterize original rejection paths; instance creation is not implemented in Rust.
+The current integrated reports in **`validation/rm-backed-final/`** rerun all existing components: **401 NVML pre-initialization cases, 414 live device cases, 168 lifecycle cases, 144 process-name cases**, **16,822 stateless NVML cases**, **159,484 CUDA comparisons**, **1,981 NVENC version cases plus 35,328 internal-decoder calls**, **1,001 optical-flow cases**, and **2,555 TLS version cases plus flag-state tests**. The new memory validator adds **30 exact guard/ABI/error cases and 15 bracketed live samples**, all passing without failures or inconclusive samples on this run. Thirty Rust unit tests and Clippy pass. Live counters are read sequentially: bracketing and accounting checks are evidence of observed agreement, not proof of simultaneous equality or all workload states. The 13 NVENC instance-creation probes characterize original rejection paths; instance creation is not implemented in Rust.
 
 `validation/final/` is the earlier ten-export build's record. `validation/kernel-backed/` preserves the intermediate lifecycle failure that identified missing NO_ATTACH behavior; the current build corrects it. Each report records its tested library hash, so historical and current results remain distinguishable.
 
@@ -217,7 +227,9 @@ The backend is an independent implementation of the observed API behavior, rathe
 
 Opaque handles belong to this library and must not be passed to NVIDIA's library, or vice versa. The Rust facade rejects unknown handle tokens instead of dereferencing them; the original library can crash on arbitrary non-null invalid handles. That out-of-contract behavior is intentionally not reproduced. Original instrumentation, environment hooks, and full attachment/teardown semantics remain outside coverage. The proc process-name reader uses libc to preserve observed byte behavior; permission-denied and mid-read errors have static evidence but no dynamic fault injection.
 
-Read-only runtime telemetry is the next substantial NVML area to reconstruct. Graphics rendering, CUDA context creation and launch, and encoder sessions each need their own state/ABI reconstruction and hardware-backed tests.
+Framebuffer and BAR1 memory now use recovered RM controls. The original memory method's 103-entry RM-to-NVML status table, unusual bad-v2-version return13, and exact padding/output writes are retained. An invalid null BAR1 handle can crash the original; the Rust facade deliberately rejects it safely, so that out-of-contract behavior differs. Original zero-memory branches have static evidence and unit tests but no hardware fault injection. RM attachment-error translation, protected/MIG memory, concurrent loss/recovery and the original full control/initialization sequence remain unproved.
+
+`evidence/rm-backend/` retains the original and Rust ioctl captures, public-header provenance, independent direct-kernel probe, and cleanup checks. These demonstrate actual allocation/control/free operations, not full trace equivalence. The recovered normal thermal sequence is documented in `evidence/rm-memory/`; sensor discovery fallbacks and retry policy remain incomplete, so no temperature export is claimed. Graphics rendering, CUDA context creation and launch, and encoder sessions still require their own ABI/state reconstruction and real workloads.
 
 REA 6.8.0 was acquired from the official `rea-agents` npm package and used locally through its CLI. GNU objdump supports these x86-64 inputs. The host had Node 22.23.3; REA ran successfully, but its declared minimum is 22.23.4. No Ghidra/Hopper decompilation was performed, and no automatic recovery of original source is claimed.
 

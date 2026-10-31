@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "library_sha256": "ef30d48380b4b4b7ac3d12f23856f3029d168b06e263823b80883d69daa6407f",
+  "native_export_count": 34,
+  "extra_project_exports": 1,
+  "rust_unit_tests": 30,
+  "clippy": "passed with -D warnings",
+  "python_benchmark_comparison_tests": 6,
+  "python_parity_accounting_tests": 8,
+  "c_public_rm_layout": "evidence/rm-backend/c-layout.json",
+  "rm_cleanup": "evidence/rm-backend/cleanup-validation.json",
+  "integrated_regressions": "validation/rm-backed-final/summary.json",
+  "memory_cases": "validation/rm-backed-final/nvml-memory.json",
+  "source_sha256": {
+    "src/cuda.rs": "2a875d7db79f9d52a8594e5b0839845531a34aefa9919cf4892f2064175e2de8",
+    "src/lib.rs": "d031cf07acbf5b036319377ff1150dfda59e7252706590e3efeb7b2315cc526e",
+    "src/linux_backend.rs": "e4255ea0de2780a331b21ce22a2b191502ef2ba37939ba228cb6124110cc5b6d",
+    "src/nvenc.rs": "b60a2e8fbe4b822af154e49bb61bf983cd075d08fc4dc50a774e8548f7bdc7ba",
+    "src/nvml.rs": "47661955b0ec32edceaaa4ea2baec60da91f659a310d39acd2839100020e90be",
+    "src/nvml_device.rs": "9d92806dcb761f85e0d33633f646ff67d6f5247053ed84e38a60eb6b4f877dc2",
+    "src/nvml_memory.rs": "ad7973a14e0673a8cf4645eb8ff4a5f8b83d58f9b19d1c334bcfc0e4912f6d1e",
+    "src/opticalflow.rs": "925c8d1b7372f15ada465062ee2925822ce5789fcae42fa9468f08a231145852",
+    "src/process_name.rs": "8f2306dc664ca891d46964b45a5eb2e98346e6fc02db56862d47669971f88138",
+    "src/rm_backend.rs": "94351911c518450f1c3f8f975bfa27e8c5f7d634b1b1d952ef930ebd05894b71",
+    "src/tls.rs": "499e74b40fa4b39159b1c306f4579c3617210862bb3575517020350b69b0500d"
+  },
+  "limits": "Observed supported paths on one physical GPU; full one-to-one parity unproved"
+}

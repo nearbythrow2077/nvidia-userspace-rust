@@ -1,0 +1,50 @@
+[
+  {
+    "name": "NVOS64_PARAMETERS",
+    "source_url": "https://github.com/NVIDIA/open-gpu-kernel-modules/blob/595.99.02/src/common/sdk/nvidia/inc/nvos.h",
+    "source_sha256": "5786e4c046f08dd627f13760474599624d578325938fe269cb4321c2e3502c02",
+    "declaration": "typedef struct\n{\n    NvHandle hRoot;                               // [IN] client handle\n    NvHandle hObjectParent;                       // [IN] parent handle of new object\n    NvHandle hObjectNew;                          // [INOUT] new object handle, 0 to generate\n    NvV32    hClass;                              // [in] class num of new object\n    NvP64    pAllocParms NV_ALIGN_BYTES(8);       // [IN] class-specific alloc parameters\n    NvP64    pRightsRequested NV_ALIGN_BYTES(8);  // [IN] RS_ACCESS_MASK to request rights, or NULL\n    NvU32    paramsSize;                          // [IN] Size of alloc params\n    NvU32    flags;                               // [IN] flags for FINN serialization\n    NvV32    status;                              // [OUT] status\n} NVOS64_PARAMETERS;"
+  },
+  {
+    "name": "NVOS54_PARAMETERS",
+    "source_url": "https://github.com/NVIDIA/open-gpu-kernel-modules/blob/595.99.02/src/common/sdk/nvidia/inc/nvos.h",
+    "source_sha256": "5786e4c046f08dd627f13760474599624d578325938fe269cb4321c2e3502c02",
+    "declaration": "typedef struct\n{\n    NvHandle hClient;\n    NvHandle hObject;\n    NvV32    cmd;\n    NvU32    flags;\n    NvP64    params NV_ALIGN_BYTES(8);\n    NvU32    paramsSize;\n    NvV32    status;\n} NVOS54_PARAMETERS;"
+  },
+  {
+    "name": "NVOS00_PARAMETERS",
+    "source_url": "https://github.com/NVIDIA/open-gpu-kernel-modules/blob/595.99.02/src/common/sdk/nvidia/inc/nvos.h",
+    "source_sha256": "5786e4c046f08dd627f13760474599624d578325938fe269cb4321c2e3502c02",
+    "declaration": "typedef struct\n{\n  NvHandle  hRoot;\n  NvHandle  hObjectParent;\n  NvHandle  hObjectOld;\n  NvV32     status;\n} NVOS00_PARAMETERS;"
+  },
+  {
+    "name": "NV0080_ALLOC_PARAMETERS",
+    "source_url": "https://github.com/NVIDIA/open-gpu-kernel-modules/blob/595.99.02/src/common/sdk/nvidia/inc/class/cl0080.h",
+    "source_sha256": "8829ae3793aaad80dc8e9b560882d4e900565de7ce7832c0ea0ceffe7fe12b08",
+    "declaration": "typedef struct NV0080_ALLOC_PARAMETERS {\n    NvU32    deviceId;\n    NvHandle hClientShare;\n    NvHandle hTargetClient;\n    NvHandle hTargetDevice;\n    NvV32    flags;\n    NV_DECLARE_ALIGNED(NvU64 vaSpaceSize, 8);\n    NV_DECLARE_ALIGNED(NvU64 vaStartInternal, 8);\n    NV_DECLARE_ALIGNED(NvU64 vaLimitInternal, 8);\n    NvV32    vaMode;\n} NV0080_ALLOC_PARAMETERS;"
+  },
+  {
+    "name": "NV2080_ALLOC_PARAMETERS",
+    "source_url": "https://github.com/NVIDIA/open-gpu-kernel-modules/blob/595.99.02/src/common/sdk/nvidia/inc/class/cl2080.h",
+    "source_sha256": "6f0c32970e6ba7e56dec28c44594b41570237bf74b1ea33ab5e8bcd139805351",
+    "declaration": "typedef struct NV2080_ALLOC_PARAMETERS {\n    NvU32 subDeviceId;\n} NV2080_ALLOC_PARAMETERS;"
+  },
+  {
+    "name": "NV0000_CTRL_GPU_GET_ID_INFO_V2_PARAMS",
+    "source_url": "https://github.com/NVIDIA/open-gpu-kernel-modules/blob/595.99.02/src/common/sdk/nvidia/inc/ctrl/ctrl0000/ctrl0000gpu.h",
+    "source_sha256": "68f4a7e9cc28e1ac97709315c89fc5e76954d7abcb96c14c51e740c9cedb897d",
+    "declaration": "typedef struct NV0000_CTRL_GPU_GET_ID_INFO_V2_PARAMS {\n    NvU32 gpuId;\n    NvU32 gpuFlags;\n    NvU32 deviceInstance;\n    NvU32 subDeviceInstance;\n    NvU32 sliStatus;\n    NvU32 boardId;\n    NvU32 gpuInstance;\n    NvS32 numaId;\n} NV0000_CTRL_GPU_GET_ID_INFO_V2_PARAMS;"
+  },
+  {
+    "name": "NV2080_CTRL_FB_GET_INFO_V2_PARAMS",
+    "source_url": "https://github.com/NVIDIA/open-gpu-kernel-modules/blob/595.99.02/src/common/sdk/nvidia/inc/ctrl/ctrl2080/ctrl2080fb.h",
+    "source_sha256": "16d23044bec586dc6ea157cc6b047f86aa8f8d297c41fe3d3c32a46d7c41d689",
+    "declaration": "typedef struct NV2080_CTRL_FB_GET_INFO_V2_PARAMS {\n    NvU32               fbInfoListSize;\n    NV2080_CTRL_FB_INFO fbInfoList[NV2080_CTRL_FB_INFO_MAX_LIST_SIZE];\n} NV2080_CTRL_FB_GET_INFO_V2_PARAMS;"
+  },
+  {
+    "name": "NVXXXX_CTRL_XXX_INFO",
+    "source_url": "https://github.com/NVIDIA/open-gpu-kernel-modules/blob/595.99.02/src/common/sdk/nvidia/inc/ctrl/ctrlxxxx.h",
+    "source_sha256": "3c34cab9ddee358b3480a96795ec5068eae1c3f2328921a8d0a83d0d3f751db7",
+    "declaration": "typedef struct NVXXXX_CTRL_XXX_INFO {\n    NvU32 index;\n    NvU32 data;\n} NVXXXX_CTRL_XXX_INFO;"
+  }
+]

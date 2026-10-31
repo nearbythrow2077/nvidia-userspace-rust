@@ -1,0 +1,149 @@
+{
+  "source": "/home/spectre/Documents/Codex/2026-10-31/thi/work/rm-capture-2/ioctl.jsonl",
+  "source_sha256": "9bec07aa1780e8fe72f9e1d18747ec1ab33b0d9389cc441b31e071c3fe827a56",
+  "command": "0x20800513",
+  "params_size": 1432,
+  "records": [
+    {
+      "ordinal": 44,
+      "header_before": [
+        1,
+        0,
+        44,
+        3,
+        0,
+        1
+      ],
+      "instruction_before": [
+        0,
+        0,
+        256,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "header_after": [
+        1,
+        0,
+        44,
+        3,
+        1,
+        1
+      ],
+      "instruction_after": [
+        0,
+        1,
+        256,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "params_before_sha256": "513b18610ce5e87338f142bff46e982a6a360881ec78d1ec4ed60f5045eed897",
+      "params_after_sha256": "b5892abf5392eca7b812e0dfb704f0f1b47979e3b49a67a247eae0c03277483c"
+    },
+    {
+      "ordinal": 45,
+      "header_before": [
+        1,
+        0,
+        44,
+        3,
+        0,
+        1
+      ],
+      "instruction_before": [
+        0,
+        0,
+        257,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "header_after": [
+        1,
+        0,
+        44,
+        3,
+        1,
+        1
+      ],
+      "instruction_after": [
+        0,
+        1,
+        257,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "params_before_sha256": "d0d498dd8d3e0b1239e6cbcfaab0cc6ff988d5cc01a9f873a5f05f7f8f47f584",
+      "params_after_sha256": "2dec0e6d9923fd6a95a15659c8a59f037b742b44a896ec1587d30cbfa31fa3d3"
+    },
+    {
+      "ordinal": 46,
+      "header_before": [
+        1,
+        0,
+        44,
+        3,
+        0,
+        1
+      ],
+      "instruction_before": [
+        0,
+        0,
+        5376,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "header_after": [
+        1,
+        0,
+        44,
+        3,
+        1,
+        1
+      ],
+      "instruction_after": [
+        0,
+        1,
+        5376,
+        0,
+        48,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "params_before_sha256": "027e0efc687c6258df104bbdbabbd9bb1f9518aa711f97e8e7c13be2815320e7",
+      "params_after_sha256": "f9055112159ec3d0b0e2ab49a19b52dc135193d78229b9fd61d0b689ef4e2c56"
+    }
+  ]
+}

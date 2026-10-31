@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "original_path": "/usr/lib/x86_64-linux-gnu/libnvidia-tls.so.595.99.02",
+  "original_sha256": "d078f608c3c77471f1bb2dca4aedc567e2dd319e45e07aba40d85ac30aa1d67d",
+  "rebuilt_path": "/home/spectre/Documents/Codex/2026-10-31/thi/outputs/nvidia-userspace-rust/bin/libnvidia_userspace_re.so",
+  "rebuilt_sha256": "ef30d48380b4b4b7ac3d12f23856f3029d168b06e263823b80883d69daa6407f",
+  "observations": {
+    "input_buffers_unchanged": true,
+    "new_thread_observes_flag": 1,
+    "process_flag_states": [
+      0,
+      1,
+      1
+    ],
+    "same_pointer_for_all_nonnull_results": true,
+    "version_case_count": 2555,
+    "version_string": "595.99.02"
+  },
+  "execution": "original and rebuilt loaded in separate short-lived child processes",
+  "limits": [
+    "Only3 independent scalar functions reconstructed",
+    "No vendor ELF STT_TLS data symbols exported",
+    "No full TLS dispatch compatibility claim",
+    "Rust flag uses relaxed atomics; original concurrent data-race behavior not reproduced",
+    "No callback/allocator/registration/destruction APIs invoked"
+  ]
+}
+

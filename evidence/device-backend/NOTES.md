@@ -1,5 +1,11 @@
 # Direct Linux driver backend
 
+This file describes the historical identity-only backend. The0.2.0 development
+transport now opens the control fd read/write and allocates a real RM root;
+memory queries allocate device/subdevice objects. See `../rm-backend/NOTES.md`
+and `../../validation/rm-backed-final/` for current evidence. The retained early
+probe records below do not establish full current lifecycle parity.
+
 This backend is a new, read-only implementation against NVIDIA's public Linux
 UAPI. It does not load or forward to libnvidia-ml, CUDA, the OpenGL libraries, or
 another proprietary NVIDIA userspace library. Its kernel control connection is

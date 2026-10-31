@@ -1,3 +1,5 @@
+Historical **v0.1.0** release notes. The later development tree has additional RM/memory work; these notes describe only the published v0.1.0 assets.
+
 Experimental Debian package of the Rust NVIDIA userspace reconstruction, based on driver **595.99.02**.
 
 - **31 NVIDIA C entry points:** read-only NVML lifecycle, enumeration, device identity, index/UUID/PCI lookup, process-name queries, and the existing CUDA/NVML error and version helpers, NVENC/optical-flow version helpers and TLS scalar helpers.
