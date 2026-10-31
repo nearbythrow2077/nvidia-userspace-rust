@@ -86,6 +86,66 @@ not install the package or change the host package database. Release assets
 include the validation report. `--allow-dirty` is available for local packaging
 development; published builds use clean committed source.
 
+## Before/after benchmark
+
+`tools/benchmark_userspace.py` measures **NVML API latency** using a compiled
+C timing loop. Python does not sit inside the timed calls. It saves raw samples,
+median, median absolute deviation, and p95 of batch means for fourteen API calls
+and a complete initialization/shutdown cycle. These are warm-library timings;
+the first initialization is recorded separately as a single observation.
+
+Before installing the Rust package, save your NVIDIA baseline from this checkout:
+
+```sh
+python3 tools/benchmark_userspace.py run --backend system \
+  --label before --output ~/nvidia-before.json
+```
+
+After installing the `.deb`, explicitly select its Rust library and compare:
+
+```sh
+python3 tools/benchmark_userspace.py run --backend rust \
+  --label after --output ~/nvidia-after.json
+python3 tools/benchmark_userspace.py compare \
+  ~/nvidia-before.json ~/nvidia-after.json --output ~/nvidia-comparison.json
+```
+
+Installing the `.deb` leaves system NVIDIA libraries in place. `--backend system`
+loads `libnvidia-ml.so.1`; `--backend rust` loads only the installed private Rust
+library and fails clearly if it has not been installed. Use `--library PATH` to
+benchmark an explicit local build or an extracted package without installation.
+Each report prints and hashes the actual loaded file. The comparison warns if
+both runs measured identical library bytes.
+
+The first run needs a C compiler (`cc`); the helper is cached under `target/benchmark/`.
+Default settings use 21 samples per case, target 50 ms per sample, and pin the
+benchmark child to the first CPU permitted by its affinity. Both runs should
+use the same CPU; `--cpu N` selects one explicitly. Keep power mode and background
+activity similar. Saved host metadata includes affinity, CPU model, governor,
+observed frequency/load, kernel and AC-power state. The tool changes only its
+own child CPU affinity and creates one owned process with a stable command line
+for the process-name case. It does not change GPU clocks, power settings or drivers.
+
+Queries must succeed during timing, lookup handles are checked by UUID, and
+the comparison withholds ratios for mismatched outputs, hardware, native harness
+or benchmark settings. Negative latency change means faster. JSON results
+preserve raw samples and cannot be overwritten accidentally. Use the default
+settings for your baseline; the shorter validation runs in
+`validation/benchmark-tool/` check that the tool works and are not performance claims.
+
+This measures the common supported API surface. The Rust backend implements
+less of the full driver stack and caches static identity, so lower call latency
+does not establish full-driver equivalence or a GPU throughput improvement.
+Rendering, FPS, CUDA kernels, video encoding and telemetry workloads are outside
+this benchmark and the current reconstructed driver. Batch p95 is not per-call
+tail latency, and no overall score or statistical significance is claimed.
+
+Run the comparison logic tests without GPU access:
+
+```sh
+python3 -B validation/test_benchmark_comparison.py
+```
+
 ## Reconstructed public entry points
 
 | Component | Entry point | Recovered behavior |
