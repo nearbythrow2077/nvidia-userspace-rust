@@ -1,0 +1,369 @@
+{
+  "schema_version": 1,
+  "protocol": "nvrs-nvml-latency-v1",
+  "label": "tool-validation-rust-not-performance-baseline",
+  "created_utc": "2026-10-31T18:55:57.071293+00:00",
+  "backend": "custom",
+  "requested_library": "/home/spectre/Documents/Codex/2026-10-31/thi/work/deb-release-check/root/usr/lib/x86_64-linux-gnu/nvidia-userspace-re/libnvidia_userspace_re.so",
+  "library_path": "/home/spectre/Documents/Codex/2026-10-31/thi/work/deb-release-check/root/usr/lib/x86_64-linux-gnu/nvidia-userspace-re/libnvidia_userspace_re.so",
+  "library_sha256": "1f89451b435af657029fcd217221797e63ef87e058a14d4277a5f9d67b1c5779",
+  "host": {
+    "architecture": "x86_64",
+    "kernel": "7.3.0-nitro-thinlto-native",
+    "cpu_model": "Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz",
+    "cpu_affinity": [
+      0
+    ],
+    "os_release": "NAME=\"Linux Mint\"\nVERSION=\"22.3 (Zena)\"\nID=linuxmint\nID_LIKE=\"ubuntu debian\"\nPRETTY_NAME=\"Linux Mint 22.3\"\nVERSION_ID=\"22.3\"\nHOME_URL=\"https://www.linuxmint.com/\"\nSUPPORT_URL=\"https://forums.linuxmint.com/\"\nBUG_REPORT_URL=\"http://linuxmint-troubleshooting-guide.readthedocs.io/en/latest/\"\nPRIVACY_POLICY_URL=\"https://www.linuxmint.com/\"\nVERSION_CODENAME=zena\nUBUNTU_CODENAME=noble",
+    "cpu_governor": "powersave",
+    "cpu_frequency_khz_observation": "3505420",
+    "load_average_observation": [
+      0.73681640625,
+      0.64208984375,
+      0.55859375
+    ],
+    "on_ac_power_observation": {
+      "/sys/class/power_supply/ACAD/online": "1"
+    }
+  },
+  "harness": {
+    "compiler": "cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "source_sha256": "619107b69eedcb7d29c324bc5c268b69852df905671e323314211d266d9367c5",
+    "header_sha256": "a29548579e1cf723db7f7f7c05c5163b965e8d3abb3b3ae3d33dde7e4e145cb8",
+    "binary_sha256": "eea6373c021d262576444601d97684e5ff2f183726be0916a5dcb2b0a7d7d200"
+  },
+  "config": {
+    "samples": 5,
+    "sample_ms": 5,
+    "warmup_ms": 5,
+    "gpu_index": 0,
+    "fixture_cmdline_hex": "6e7672732d62656e63682d66697874757265003336303000",
+    "timer": "CLOCK_MONOTONIC_RAW"
+  },
+  "identity": {
+    "gpu_index": 0,
+    "gpu_count": 1,
+    "name": "NVIDIA GeForce GTX 1650 Ti",
+    "uuid": "GPU-b75db427-27a3-be68-c44e-fdb9b343a7db",
+    "pci_bus_id": "00000000:01:00.0",
+    "driver_version": "595.99.02"
+  },
+  "initial_init_ns_single_observation": 92732,
+  "benchmarks": [
+    {
+      "name": "nvmlErrorString",
+      "unit": "ns/call",
+      "result": "Invalid Argument",
+      "iterations_per_sample": 1433672,
+      "samples_ns_per_operation": [
+        3.462159,
+        3.468583,
+        3.347695,
+        3.349408,
+        3.355304
+      ],
+      "statistics": {
+        "median": 3.355304,
+        "p95": 3.468583,
+        "min": 3.347695,
+        "max": 3.468583,
+        "mad": 0.007608999999999977
+      }
+    },
+    {
+      "name": "nvmlSystemGetNVMLVersion",
+      "unit": "ns/call",
+      "result": "13.595.99.02",
+      "iterations_per_sample": 1626218,
+      "samples_ns_per_operation": [
+        3.112181,
+        3.074623,
+        3.068585,
+        3.098575,
+        3.107282
+      ],
+      "statistics": {
+        "median": 3.098575,
+        "p95": 3.112181,
+        "min": 3.068585,
+        "max": 3.112181,
+        "mad": 0.013606000000000229
+      }
+    },
+    {
+      "name": "nvmlSystemGetDriverVersion",
+      "unit": "ns/call",
+      "result": "595.99.02",
+      "iterations_per_sample": 332428,
+      "samples_ns_per_operation": [
+        15.110514,
+        15.078417,
+        15.076756,
+        15.094754,
+        15.166767
+      ],
+      "statistics": {
+        "median": 15.094754,
+        "p95": 15.166767,
+        "min": 15.076756,
+        "max": 15.166767,
+        "mad": 0.016337000000000046
+      }
+    },
+    {
+      "name": "nvmlDeviceGetCount_v2",
+      "unit": "ns/call",
+      "result": 1,
+      "iterations_per_sample": 352123,
+      "samples_ns_per_operation": [
+        14.21883,
+        14.274728,
+        14.375076,
+        14.337936,
+        14.340188
+      ],
+      "statistics": {
+        "median": 14.337936,
+        "p95": 14.375076,
+        "min": 14.21883,
+        "max": 14.375076,
+        "mad": 0.03714000000000084
+      }
+    },
+    {
+      "name": "nvmlDeviceGetHandleByIndex_v2",
+      "unit": "ns/call",
+      "result": "GPU-b75db427-27a3-be68-c44e-fdb9b343a7db",
+      "iterations_per_sample": 331840,
+      "samples_ns_per_operation": [
+        15.171914,
+        15.097089,
+        15.176868,
+        15.252052,
+        15.104373
+      ],
+      "statistics": {
+        "median": 15.171914,
+        "p95": 15.252052,
+        "min": 15.097089,
+        "max": 15.252052,
+        "mad": 0.06754099999999852
+      }
+    },
+    {
+      "name": "nvmlDeviceGetHandleByUUID",
+      "unit": "ns/call",
+      "result": "GPU-b75db427-27a3-be68-c44e-fdb9b343a7db",
+      "iterations_per_sample": 221006,
+      "samples_ns_per_operation": [
+        22.573559,
+        22.641435,
+        22.791363,
+        22.678959,
+        22.61311
+      ],
+      "statistics": {
+        "median": 22.641435,
+        "p95": 22.791363,
+        "min": 22.573559,
+        "max": 22.791363,
+        "mad": 0.03752399999999767
+      }
+    },
+    {
+      "name": "nvmlDeviceGetHandleByPciBusId_v2",
+      "unit": "ns/call",
+      "result": "GPU-b75db427-27a3-be68-c44e-fdb9b343a7db",
+      "iterations_per_sample": 22300,
+      "samples_ns_per_operation": [
+        217.327175,
+        221.850179,
+        218.310448,
+        216.159238,
+        219.023184
+      ],
+      "statistics": {
+        "median": 218.310448,
+        "p95": 221.850179,
+        "min": 216.159238,
+        "max": 221.850179,
+        "mad": 0.983272999999997
+      }
+    },
+    {
+      "name": "nvmlDeviceGetName",
+      "unit": "ns/call",
+      "result": "NVIDIA GeForce GTX 1650 Ti",
+      "iterations_per_sample": 280546,
+      "samples_ns_per_operation": [
+        17.983643,
+        18.064799,
+        17.930282,
+        17.876534,
+        17.982245
+      ],
+      "statistics": {
+        "median": 17.982245,
+        "p95": 18.064799,
+        "min": 17.876534,
+        "max": 18.064799,
+        "mad": 0.05196300000000065
+      }
+    },
+    {
+      "name": "nvmlDeviceGetUUID",
+      "unit": "ns/call",
+      "result": "GPU-b75db427-27a3-be68-c44e-fdb9b343a7db",
+      "iterations_per_sample": 280237,
+      "samples_ns_per_operation": [
+        17.941756,
+        18.090106,
+        17.866888,
+        17.915136,
+        18.057444
+      ],
+      "statistics": {
+        "median": 17.941756,
+        "p95": 18.090106,
+        "min": 17.866888,
+        "max": 18.090106,
+        "mad": 0.07486800000000216
+      }
+    },
+    {
+      "name": "nvmlDeviceGetVbiosVersion",
+      "unit": "ns/call",
+      "result": "90.17.4C.00.1D",
+      "iterations_per_sample": 280567,
+      "samples_ns_per_operation": [
+        18.030257,
+        17.933314,
+        17.907142,
+        17.861188,
+        18.354682
+      ],
+      "statistics": {
+        "median": 17.933314,
+        "p95": 18.354682,
+        "min": 17.861188,
+        "max": 18.354682,
+        "mad": 0.0721260000000008
+      }
+    },
+    {
+      "name": "nvmlDeviceGetPciInfo_v3",
+      "unit": "ns/call",
+      "result": {
+        "bus_id": "00000000:01:00.0",
+        "domain": 0,
+        "bus": 1,
+        "device": 0,
+        "device_id": 529862878,
+        "subsystem_id": 339611685
+      },
+      "iterations_per_sample": 31163,
+      "samples_ns_per_operation": [
+        162.781375,
+        160.009563,
+        158.895902,
+        164.078298,
+        160.479479
+      ],
+      "statistics": {
+        "median": 160.479479,
+        "p95": 164.078298,
+        "min": 158.895902,
+        "max": 164.078298,
+        "mad": 1.5835769999999911
+      }
+    },
+    {
+      "name": "nvmlDeviceGetIndex",
+      "unit": "ns/call",
+      "result": 0,
+      "iterations_per_sample": 332307,
+      "samples_ns_per_operation": [
+        15.177793,
+        15.076845,
+        15.133419,
+        15.212806,
+        15.092502
+      ],
+      "statistics": {
+        "median": 15.133419,
+        "p95": 15.212806,
+        "min": 15.076845,
+        "max": 15.212806,
+        "mad": 0.04437399999999947
+      }
+    },
+    {
+      "name": "nvmlDeviceGetMinorNumber",
+      "unit": "ns/call",
+      "result": 0,
+      "iterations_per_sample": 328619,
+      "samples_ns_per_operation": [
+        15.089742,
+        15.11622,
+        15.142603,
+        15.19599,
+        15.090454
+      ],
+      "statistics": {
+        "median": 15.11622,
+        "p95": 15.19599,
+        "min": 15.089742,
+        "max": 15.19599,
+        "mad": 0.026382999999999157
+      }
+    },
+    {
+      "name": "nvmlSystemGetProcessName",
+      "unit": "ns/call",
+      "result": "nvrs-bench-fixture",
+      "iterations_per_sample": 2037,
+      "samples_ns_per_operation": [
+        2487.807069,
+        2702.819833,
+        2555.013255,
+        2424.385371,
+        2419.212568
+      ],
+      "statistics": {
+        "median": 2487.807069,
+        "p95": 2702.819833,
+        "min": 2419.212568,
+        "max": 2702.819833,
+        "mad": 67.20618599999989
+      }
+    },
+    {
+      "name": "init_shutdown_cycle",
+      "unit": "ns/cycle",
+      "result": 0,
+      "iterations_per_sample": 136,
+      "samples_ns_per_operation": [
+        37953.720588,
+        35435.794118,
+        37869.919118,
+        36413.102941,
+        36591.705882
+      ],
+      "statistics": {
+        "median": 36591.705882,
+        "p95": 37953.720588,
+        "min": 35435.794118,
+        "max": 37953.720588,
+        "mad": 1155.911764000004
+      }
+    }
+  ],
+  "method": "Native serial C loops; adaptive iteration count; warm API latency; each sample is a batch mean. Includes identical harness dispatch/status checks. No overhead subtraction.",
+  "limits": [
+    "NVML API latency only; no rendering, CUDA throughput, FPS, encoding or telemetry workload.",
+    "Rust implements a smaller independent backend; lower latency is not proof of full driver equivalence.",
+    "Lifecycle timing is a warm-library init/shutdown pair, starting uninitialized each cycle; initial init is a separate single observation.",
+    "p95 is the percentile of batch means, not per-call tail latency.",
+    "Scheduler load, power policy, frequency and caches influence measurements."
+  ]
+}
