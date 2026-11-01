@@ -1,0 +1,28 @@
+{
+  "package": "nvidia-userspace-re",
+  "version": "0.2.0-1",
+  "architecture": "amd64",
+  "source_commit": "6b26470d876c84a3639264915e34875148c4f74f",
+  "source_dirty": false,
+  "source_date_epoch": 1793474816,
+  "rustc": "rustc 1.98.1 (48a229cea 2026-09-01)",
+  "cc": "13.3.0",
+  "depends": "libc6 (>= 2.34), libgcc-s1 (>= 4.2)",
+  "library_sha256": "fb94a880490aedd13fc9abc96916f2fe90df0f8a2270671b591cacd828c38c97",
+  "unstripped_library_sha256": "ef30d48380b4b4b7ac3d12f23856f3029d168b06e263823b80883d69daa6407f",
+  "files_sha256": {
+    "usr/bin/nvrs-devices": "13e01696494efd219a0c28476e3436aa14243e5cfe7b37bce89b0be21dff1e7e",
+    "usr/bin/nvrs-query": "24c82180bccdd213c86c5e0e574e63e6f4f9b589dd21168968bb29f15e8611af",
+    "usr/include/nvidia-userspace-re/nvidia_userspace_re.h": "d0f349ee6ddd5ed53d4e0c05d632e8049cd3cde643897d7bc5184b90cca568bc",
+    "usr/lib/x86_64-linux-gnu/nvidia-userspace-re/libnvidia_userspace_re.so": "fb94a880490aedd13fc9abc96916f2fe90df0f8a2270671b591cacd828c38c97",
+    "usr/share/doc/nvidia-userspace-re/README.md.gz": "512a95048e5f8cb393f0145f0988a0b0e33cb2f97780e1fe5849dd40323dab19",
+    "usr/share/doc/nvidia-userspace-re/changelog.Debian.gz": "5e29d150e9b6c3882e7e694ad3794d5bc129a6b7e7f2463824a2b81ef3c3093d",
+    "usr/share/doc/nvidia-userspace-re/copyright": "263579d547a15b04debdfdbeccad96736249daae166588deffed8f2858d420c3",
+    "usr/share/doc/nvidia-userspace-re/examples/devices.c": "8217313bdcbb6940c8f48f6e82f1e138791f55f168e32b0b548e2ce2e46582f8",
+    "usr/share/doc/nvidia-userspace-re/examples/query.c": "98a3fa0c31d341dce20904d64733f6429f266c45f259c6ca443ad02d94e5d72c",
+    "usr/share/lintian/overrides/nvidia-userspace-re": "5bf75c4974eda9050e906373b11567ef1ae20ea99ea9820a57adcf74fc9f21eb",
+    "usr/share/man/man1/nvrs-devices.1.gz": "d83370a2d06b0f17d7c2cb5ce1aabd71fc21a7ff11fde906bddd13042a2ddd56",
+    "usr/share/man/man1/nvrs-query.1.gz": "b2ff9c690d80abb4d2f5ac8eced58ee076dbca71b7fb5c7cf07e4c3b28e18d0c"
+  },
+  "deb_sha256": "57b77d9798fb6eda789793ac1b33f8806c110c370a50dd19d9e8a8f439b47305"
+}

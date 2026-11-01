@@ -10,6 +10,7 @@ pub mod nvenc;
 pub mod nvml;
 pub mod nvml_device;
 pub mod nvml_memory;
+pub mod nvml_temperature;
 pub mod opticalflow;
 pub mod process_name;
 mod rm_backend;

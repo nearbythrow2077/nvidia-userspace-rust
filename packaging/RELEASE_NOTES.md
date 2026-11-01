@@ -1,25 +1,13 @@
-Historical **v0.1.0** release notes. The later development tree has additional RM/memory work; these notes describe only the published v0.1.0 assets.
+Published **v0.2.0** release notes. Temperature support in the 0.3.0 development tree is not included in these assets.
 
-Experimental Debian package of the Rust NVIDIA userspace reconstruction, based on driver **595.99.02**.
+Experimental Rust reconstruction of selected NVIDIA 595.99.02 userspace APIs, built from commit `6b26470d876c84a3639264915e34875148c4f74f`.
 
-- **31 NVIDIA C entry points:** read-only NVML lifecycle, enumeration, device identity, index/UUID/PCI lookup, process-name queries, and the existing CUDA/NVML error and version helpers, NVENC/optical-flow version helpers and TLS scalar helpers.
-- Independent Rust backend connects directly to the existing NVIDIA kernel driver. No proprietary NVIDIA userspace binary is bundled or loaded by the reconstructed library.
-- Includes the private shared library, C header, `nvrs-query`, `nvrs-devices`, examples, manuals, licenses and source/build hashes.
-- Intended for Linux Mint/Ubuntu/Debian **amd64** with **glibc >= 2.34** and `libgcc-s1`. GPU queries require NVIDIA kernel driver **595.99.02** and device/proc/sysfs access. Live validation used a GTX 1650 Ti.
+This release adds real kernel Resource Manager client/device/subdevice ownership and live NVML framebuffer/BAR1 memory queries. Shutdown releases the owned RM objects. The independent Rust library does not load or bundle proprietary NVIDIA userspace libraries.
 
-The library is installed under `/usr/lib/x86_64-linux-gnu/nvidia-userspace-re/` with its own name. This is a partial experimental API implementation. Graphics rendering, CUDA execution, encoding and runtime telemetry remain unimplemented; multi-GPU, MIG, hotplug and fork recovery are unverified.
+There are 34 NVIDIA C entry points within documented scope. Full driver parity remains unachieved: rendering, CUDA execution, encoding, most telemetry, i386 and several lifecycle/device configurations remain unimplemented or unverified.
 
-Download from this private repository using an authenticated GitHub CLI:
+The amd64 Debian package installs a separately named library under `/usr/lib/x86_64-linux-gnu/nvidia-userspace-re/`, a header and `nvrs-query`/`nvrs-devices`. It leaves system NVIDIA drivers in place. Requires glibc >=2.34, libgcc-s1 and the existing NVIDIA 595.99.02 kernel driver for GPU queries. Live validation used a GTX 1650 Ti.
 
-```sh
-gh release download v0.1.0 --repo nearbythrow2077/nvidia-userspace-rust \
-  --pattern 'nvidia-userspace-re_0.1.0-1_amd64.deb' --pattern SHA256SUMS
-sha256sum --check --ignore-missing SHA256SUMS
-sudo apt install ./nvidia-userspace-re_0.1.0-1_amd64.deb
-nvrs-query
-nvrs-devices
-```
+Extracted-package ownership/layout/dependency/hash checks, Lintian, exported-symbol checks, C header compilation, relocated demos and all ten API regression components passed against the packaged library, including 45 memory comparisons. The package was not installed on the host. All five downloaded release assets matched the local validated files before publication.
 
-The checksum file detects accidental asset corruption; it is not a cryptographic signature. The supplied `package-validation.json` describes checks on the extracted package and hardware-backed API comparisons. The package was tested without installing it on the host.
-
-Rebuild from the tagged clean checkout with `python3 packaging/build_deb.py`. See the README for tools and verification commands.
+[Private v0.2.0 release](https://github.com/nearbythrow2077/nvidia-userspace-rust/releases/tag/v0.2.0). Assets include the Debian package, SHA256SUMS, build-info.json, package-validation.json and api-validation.tar.xz. SHA256SUMS verifies integrity; it is not a signature.

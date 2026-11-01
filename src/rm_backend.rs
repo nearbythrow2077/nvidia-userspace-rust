@@ -67,6 +67,7 @@ pub(crate) struct RmClient {
     client: u32,
     devices: BTreeMap<u32, Device>,
     next_object: u32,
+    thermal_targets: BTreeMap<u32, Result<u32, i32>>,
 }
 unsafe extern "C" {
     fn ioctl(fd: c_int, request: c_ulong, ...) -> c_int;
@@ -123,6 +124,7 @@ impl RmClient {
             client: root.new,
             devices: BTreeMap::new(),
             next_object: 0x1000,
+            thermal_targets: BTreeMap::new(),
         })
     }
     fn control<T>(&self, object: u32, command: u32, params: &mut T) -> Result<(), i32> {
@@ -226,6 +228,36 @@ impl RmClient {
         }
         status(raw)?;
         Ok(std::array::from_fn(|i| u64::from(params[2 + 2 * i]) << 10))
+    }
+    fn thermal_query(&self, object: u32, opcode: u32, operand: u32) -> Result<u32, i32> {
+        // Six header words followed by32 eleven-word instructions. Send one.
+        let mut params = [0u32; 358];
+        params[0] = 1;
+        params[2] = 44;
+        params[3] = 3;
+        params[5] = 1;
+        params[8] = opcode;
+        params[9] = operand;
+        self.control(object, 0x20800513, &mut params)?;
+        crate::nvml_temperature::instruction_status(params[7], params[6])?;
+        Ok(params[if opcode == 0x100 { 9 } else { 10 }])
+    }
+    pub(crate) fn temperature(&mut self, device: &DeviceInfo) -> Result<u32, i32> {
+        let object = self.attach(device)?;
+        let target = if let Some(cached) = self.thermal_targets.get(&device.minor) {
+            *cached
+        } else {
+            let result = crate::nvml_temperature::discover_gpu(|op, arg| {
+                self.thermal_query(object, op, arg)
+            });
+            self.thermal_targets.insert(device.minor, result);
+            result
+        }?;
+        crate::nvml_temperature::read_temperature(
+            target,
+            |op, arg| self.thermal_query(object, op, arg),
+            || std::thread::sleep(std::time::Duration::from_millis(10)),
+        )
     }
     pub(crate) fn memory_info(&mut self, device: &DeviceInfo) -> Result<[u64; 4], i32> {
         let [free, total, heap] = self.fb_info(device, [0x16, 0x8, 0x9], false)?;

@@ -35,6 +35,9 @@ int main(void) {
                (unsigned long long)memory.free, (unsigned long long)memory.used,
                (unsigned long long)bar1.bar1Total, (unsigned long long)bar1.bar1Free,
                (unsigned long long)bar1.bar1Used);
+        uint32_t temperature = 0;
+        if (check(nvmlDeviceGetTemperature(device, 0, &temperature), "GPU temperature")) goto finish;
+        printf("  GPU temperature: %u C\n", temperature);
     }
     result = 0;
 finish:

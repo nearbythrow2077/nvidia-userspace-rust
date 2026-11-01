@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "package": "nvidia-userspace-re_0.2.0-1_amd64.deb",
+  "package_sha256": "57b77d9798fb6eda789793ac1b33f8806c110c370a50dd19d9e8a8f439b47305",
+  "library_sha256": "fb94a880490aedd13fc9abc96916f2fe90df0f8a2270671b591cacd828c38c97",
+  "source_commit": "6b26470d876c84a3639264915e34875148c4f74f",
+  "source_dirty": false,
+  "native_exports": 34,
+  "checks": [
+    "root ownership",
+    "safe permissions",
+    "payload allowlist",
+    "no maintainer scripts",
+    "all md5sums and build-info SHA256 hashes",
+    "all 32 C ABI exports",
+    "private library loader paths",
+    "extracted header and C example",
+    "scalar calls",
+    "Lintian with errors and warnings treated as failures"
+  ],
+  "live_gpu_demo": true,
+  "api_regressions": true,
+  "observations": {
+    "query": {
+      "loader": "\tlinux-vdso.so.1 (0x000078a589133000)\n\tlibnvidia_userspace_re.so => /home/spectre/Documents/Codex/2026-10-31/thi/work/release-0.2.0-validation/root/usr/bin/../lib/x86_64-linux-gnu/nvidia-userspace-re/libnvidia_userspace_re.so (0x000078a5890c2000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x000078a588e00000)\n\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x000078a589076000)\n\t/lib64/ld-linux-x86-64.so.2 (0x000078a589135000)\n",
+      "output": "NVML: 13.595.99.02; error 2: Invalid Argument\nCUDA driver interface: 13020; error 1: CUDA_ERROR_INVALID_VALUE (invalid argument)\nNVENC packed version: 0xd0; optical flow packed version: 0x50\n"
+    },
+    "devices": {
+      "loader": "\tlinux-vdso.so.1 (0x000071c3407e2000)\n\tlibnvidia_userspace_re.so => /home/spectre/Documents/Codex/2026-10-31/thi/work/release-0.2.0-validation/root/usr/bin/../lib/x86_64-linux-gnu/nvidia-userspace-re/libnvidia_userspace_re.so (0x000071c340771000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x000071c340400000)\n\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x000071c340725000)\n\t/lib64/ld-linux-x86-64.so.2 (0x000071c3407e4000)\n",
+      "output": "GPUs: 1\nGPU 0: NVIDIA GeForce GTX 1650 Ti\n  UUID: GPU-b75db427-27a3-be68-c44e-fdb9b343a7db\n  PCI: 00000000:01:00.0\n  VBIOS: 90.17.4C.00.1D\n  Framebuffer bytes: total=4294967296 reserved=398786560 free=3847356416 used=48824320\n  BAR1 bytes: total=268435456 free=263913472 used=4521984\n"
+    },
+    "api_regressions": "nvml: passed\ncuda: passed\nnvenc: passed\nopticalflow: passed\ntls: passed\nnvml-preinit: passed\nnvml-live: passed\nnvml-lifecycle: passed\nprocess-name: passed\nnvml-memory: passed\n"
+  },
+  "lintian": "",
+  "installation": "Extracted and run without installing or changing the host package database."
+}

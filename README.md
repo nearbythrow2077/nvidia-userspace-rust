@@ -2,9 +2,9 @@
 
 This project contains a runnable reconstruction of selected host-side NVIDIA driver routines from the installed **595.99.02** release. REA supplied static binary evidence; direct calls to the original libraries supplied the behavioral oracle. The Rust library has its own name, `libnvidia_userspace_re.so`.
 
-The **0.2.0 development tree covers 34 native exports**, including NVML lifecycle, identity, lookup, process-name, framebuffer-memory and BAR1-memory queries. Initialization now allocates a real kernel Resource Manager client. Memory queries create and retain device/subdevice objects and read live kernel data; shutdown releases the owned objects. Its independent Rust backend does not load NVIDIA's userspace libraries. **Full one-to-one parity remains unachieved.** Rendering, GPU compute, video encoding, most telemetry and full device management remain unimplemented. Installing this library under NVIDIA library names would not provide a working replacement driver.
+The **0.3.0 development tree covers 35 native exports**, including NVML lifecycle, identity, lookup, process-name, framebuffer-memory, BAR1-memory and GPU-temperature queries. Initialization now allocates a real kernel Resource Manager client. Memory queries create and retain device/subdevice objects and read live kernel data; shutdown releases the owned objects. Its independent Rust backend does not load NVIDIA's userspace libraries. **Full one-to-one parity remains unachieved.** Rendering, GPU compute, video encoding, most telemetry and full device management remain unimplemented. Installing this library under NVIDIA library names would not provide a working replacement driver.
 
-The published **v0.1.0 `.deb` is the earlier 31-export build**. The latest source and `bin/` development artifacts contain the RM/memory work; that work does not turn the existing release into a complete driver. The [parity ledger](evidence/parity/rm-memory-595.99.02/CHECKLIST.md) accounts for the recorded exports and remaining investigations without treating export counts as a parity percentage.
+The published **v0.2.0 `.deb` contains the validated 34-export RM/memory build**. The latest source and `bin/` development artifacts additionally implement the ordinary physical-GPU temperature path. The [parity ledger](evidence/parity/temperature-595.99.02/CHECKLIST.md) accounts for the recorded exports and remaining investigations without treating export counts as a parity percentage.
 
 ## Build and run
 
@@ -56,15 +56,15 @@ The experimental amd64 package installs the library under
 symbols; this release needs `libc6 (>= 2.34)` and `libgcc-s1 (>= 4.2)`.
 GPU queries additionally need the existing 595.99.02 kernel driver.
 
-The [v0.1.0 release](https://github.com/nearbythrow2077/nvidia-userspace-rust/releases/tag/v0.1.0)
+The [v0.2.0 release](https://github.com/nearbythrow2077/nvidia-userspace-rust/releases/tag/v0.2.0)
 is in the same private repository. Download and install with an authenticated
 GitHub CLI:
 
 ```sh
-gh release download v0.1.0 --repo nearbythrow2077/nvidia-userspace-rust \
-  --pattern 'nvidia-userspace-re_0.1.0-1_amd64.deb' --pattern SHA256SUMS
+gh release download v0.2.0 --repo nearbythrow2077/nvidia-userspace-rust \
+  --pattern 'nvidia-userspace-re_0.2.0-1_amd64.deb' --pattern SHA256SUMS
 sha256sum --check --ignore-missing SHA256SUMS
-sudo apt install ./nvidia-userspace-re_0.1.0-1_amd64.deb
+sudo apt install ./nvidia-userspace-re_0.2.0-1_amd64.deb
 nvrs-query
 nvrs-devices
 ```
@@ -74,7 +74,7 @@ Build from a clean source checkout without root or network access:
 ```sh
 python3 packaging/build_deb.py
 python3 packaging/verify_deb.py \
-  --package dist/0.2.0/nvidia-userspace-re_0.2.0-1_amd64.deb \
+  --package dist/0.3.0/nvidia-userspace-re_0.3.0-1_amd64.deb \
   --outdir /tmp/nvrs-deb-check-new --with-live --with-regressions
 ```
 
@@ -91,8 +91,8 @@ include the validation report. `--allow-dirty` is available for local packaging
 development; published builds use clean committed source.
 
 The development builder writes into `dist/<upstream-version>/`, keeping local
-0.2.0 builds separate from the published v0.1.0 artifacts. That published release
-remains the earlier identity-only implementation; no full-parity release is claimed.
+0.3.0 builds separate from the published v0.2.0 artifacts. The published release
+contains RM/memory support; temperature is currently development source. No full-parity release is claimed.
 
 ## Before/after benchmark
 
@@ -145,7 +145,7 @@ This measures the common supported API surface. The Rust backend implements
 less of the full driver stack and caches static identity, so lower call latency
 does not establish full-driver equivalence or a GPU throughput improvement.
 Rendering, FPS, CUDA kernels, video encoding and telemetry workloads are outside
-this benchmark and the current reconstructed driver. Batch p95 is not per-call
+this benchmark. The library now supports selected memory and temperature queries. Batch p95 is not per-call
 tail latency, and no overall score or statistical significance is claimed.
 
 Run the comparison logic tests without GPU access:
@@ -170,6 +170,7 @@ python3 -B validation/test_benchmark_comparison.py
 | NVML | `nvmlSystemGetProcessName` | Raw `/proc/<unsigned pid>/cmdline` reads, truncation and error behavior |
 | NVML | `nvmlDeviceGetMemoryInfo`, `_v2` | Live framebuffer counters, separate v2 reserved memory, legacy reserved+used accounting, version/status/write behavior |
 | NVML | `nvmlDeviceGetBAR1MemoryInfo` | Live BAR1 counters and recovered physical-device output behavior |
+| NVML | `nvmlDeviceGetTemperature` | Discovered GPU sensor, live thermal RM queries, cached discovery/error results, recovered retries and exact output behavior |
 | CUDA | `cuGetErrorName` | All 102 entries in this build's error dictionary; unknown clears the output pointer |
 | CUDA | `cuGetErrorString` | All 102 descriptions, invalid-code and null-output behavior |
 | CUDA | `cuDriverGetVersion` | Observed driver-interface value `13020`, null validation |
@@ -205,7 +206,7 @@ Run the live checks in a process that can access the actual NVIDIA devices. A sa
 
 Or use `--library target/release/libnvidia_userspace_re.so` after rebuilding. Python 3 and the four original amd64 libraries at their recorded paths are required. The NVENC internal-helper test checks the exact original file SHA-256 and mapped instruction bytes before calling a private address. No test invokes an encoder or CUDA compute session.
 
-The current integrated reports in **`validation/rm-backed-final/`** rerun all existing components: **401 NVML pre-initialization cases, 414 live device cases, 168 lifecycle cases, 144 process-name cases**, **16,822 stateless NVML cases**, **159,484 CUDA comparisons**, **1,981 NVENC version cases plus 35,328 internal-decoder calls**, **1,001 optical-flow cases**, and **2,555 TLS version cases plus flag-state tests**. The new memory validator adds **30 exact guard/ABI/error cases and 15 bracketed live samples**, all passing without failures or inconclusive samples on this run. Thirty Rust unit tests and Clippy pass. Live counters are read sequentially: bracketing and accounting checks are evidence of observed agreement, not proof of simultaneous equality or all workload states. The 13 NVENC instance-creation probes characterize original rejection paths; instance creation is not implemented in Rust.
+The current integrated reports in **`validation/temperature-backed/`** rerun all existing components: **401 NVML pre-initialization cases, 414 live device cases, 168 lifecycle cases, 144 process-name cases**, **16,822 stateless NVML cases**, **159,484 CUDA comparisons**, **1,981 NVENC version cases plus 35,328 internal-decoder calls**, **1,001 optical-flow cases**, and **2,555 TLS version cases plus flag-state tests**. The new memory validator adds **30 exact guard/ABI/error cases and 15 bracketed live samples**, all passing without failures or inconclusive samples on this run. Temperature adds **62 exact ABI/guard cases, 10 bracketed live samples and 16 synthetic-response scenarios**, all passing. The synthetic tests compare caller buffers and thermal query/retry traces against the original in owned child processes. **34 Rust unit tests** and Clippy pass. Live counters are read sequentially: bracketing and accounting checks are evidence of observed agreement, not proof of simultaneous equality or all workload states. The 13 NVENC instance-creation probes characterize original rejection paths; instance creation is not implemented in Rust.
 
 `validation/final/` is the earlier ten-export build's record. `validation/kernel-backed/` preserves the intermediate lifecycle failure that identified missing NO_ATTACH behavior; the current build corrects it. Each report records its tested library hash, so historical and current results remain distinguishable.
 
@@ -229,7 +230,7 @@ Opaque handles belong to this library and must not be passed to NVIDIA's library
 
 Framebuffer and BAR1 memory now use recovered RM controls. The original memory method's 103-entry RM-to-NVML status table, unusual bad-v2-version return13, and exact padding/output writes are retained. An invalid null BAR1 handle can crash the original; the Rust facade deliberately rejects it safely, so that out-of-contract behavior differs. Original zero-memory branches have static evidence and unit tests but no hardware fault injection. RM attachment-error translation, protected/MIG memory, concurrent loss/recovery and the original full control/initialization sequence remain unproved.
 
-`evidence/rm-backend/` retains the original and Rust ioctl captures, public-header provenance, independent direct-kernel probe, and cleanup checks. These demonstrate actual allocation/control/free operations, not full trace equivalence. The recovered normal thermal sequence is documented in `evidence/rm-memory/`; sensor discovery fallbacks and retry policy remain incomplete, so no temperature export is claimed. Graphics rendering, CUDA context creation and launch, and encoder sessions still require their own ABI/state reconstruction and real workloads.
+`evidence/rm-backend/` retains the original and Rust ioctl captures, public-header provenance, independent direct-kernel probe, and cleanup checks. These demonstrate actual allocation/control/free operations, not full trace equivalence. The ordinary physical-GPU temperature path is implemented with sensor discovery, cached success/errors and the recovered five-attempt retry policy. [Temperature evidence](evidence/temperature/NOTES.md) links static paths, live comparisons and simulated-response comparisons. Alternate capability-dependent thermal backends remain unimplemented. Malformed discovery counts above seven are safely rejected instead of reproducing the original unchecked cache writes. Graphics rendering, CUDA context creation and launch, and encoder sessions still require their own ABI/state reconstruction and real workloads.
 
 REA 6.8.0 was acquired from the official `rea-agents` npm package and used locally through its CLI. GNU objdump supports these x86-64 inputs. The host had Node 22.23.3; REA ran successfully, but its declared minimum is 22.23.4. No Ghidra/Hopper decompilation was performed, and no automatic recovery of original source is claimed.
 

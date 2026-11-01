@@ -2,8 +2,8 @@
   "schema_version": 1,
   "target_release": "595.99.02",
   "target_abi": "Linux amd64 System V C ABI",
-  "scope": "Selected userspace routines and scoped RM-backed NVML identity/memory subsystem",
-  "native_export_count": 34,
+  "scope": "Selected userspace routines and scoped RM-backed NVML identity/memory/temperature subsystem",
+  "native_export_count": 35,
   "extra_project_specific_exports": [
     "nvrsNvencDecodeApiVersion"
   ],
@@ -409,10 +409,22 @@
       "original_symbol_size": 474,
       "coverage": "Recovered physical framebuffer/BAR1 ABI; real RM query, thirty exact ABI/guard cases and fifteen bracketed live samples on one GPU; full parity unproved",
       "evidence": "evidence/rm-memory/"
+    },
+    {
+      "name": "nvmlDeviceGetTemperature",
+      "source": "src/nvml_temperature.rs",
+      "body_source": "src/rm_backend.rs",
+      "original_path": "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02",
+      "original_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+      "original_build_id": "905d309fa6cea50f6607203c9843f5cea72efa77",
+      "original_elf_virtual_address": "0x434f0",
+      "original_symbol_size": 463,
+      "coverage": "Ordinary physical-GPU thermal path: live sensor discovery/read, cached discovery results, retry/status/output policy; real telemetry plus isolated synthetic-response comparisons; alternate backends unproved",
+      "evidence": "evidence/temperature/"
     }
   ],
-  "library_sha256": "ef30d48380b4b4b7ac3d12f23856f3029d168b06e263823b80883d69daa6407f",
-  "validation": "validation/rm-backed-final/summary.json",
+  "library_sha256": "fbfa8b1eb506d26b77ade332ced2fa5ccf9f62e2df4e69d92aadd301971a91f9",
+  "validation": "validation/temperature-backed/summary.json",
   "remaining": [
     "Remaining NVML telemetry and controls; full initialization/attachment/failure behavior",
     "full Resource Manager attachment/teardown and recovery",

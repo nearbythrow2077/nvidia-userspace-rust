@@ -1,0 +1,1194 @@
+{
+  "status": "passed",
+  "original_path": "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02",
+  "original_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+  "rebuilt_path": "/home/spectre/Documents/Codex/2026-10-31/thi/work/userspace-target/release/libnvidia_userspace_re.so",
+  "rebuilt_sha256": "fbfa8b1eb506d26b77ade332ced2fa5ccf9f62e2df4e69d92aadd301971a91f9",
+  "case_count": 72,
+  "exact_abi_case_count": 62,
+  "dynamic_sample_count": 10,
+  "failure_count": 0,
+  "inconclusive_count": 0,
+  "failures": [],
+  "inconclusive": [],
+  "exact_cases": [
+    {
+      "case": "uninitialized",
+      "sensor": 0,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 0,
+      "null_output": true,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 0,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 0,
+      "null_output": true,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 1,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 1,
+      "null_output": true,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 1,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 1,
+      "null_output": true,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 2,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 2,
+      "null_output": true,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 2,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 2,
+      "null_output": true,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 7,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 7,
+      "null_output": true,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 7,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 7,
+      "null_output": true,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 2147483647,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 2147483647,
+      "null_output": true,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 2147483647,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 2147483647,
+      "null_output": true,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 2147483648,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 2147483648,
+      "null_output": true,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 2147483648,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 2147483648,
+      "null_output": true,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 4294967295,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 4294967295,
+      "null_output": true,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 4294967295,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "uninitialized",
+      "sensor": 4294967295,
+      "null_output": true,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-handle",
+      "sensor": 0,
+      "null_output": false,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-handle-and-output",
+      "sensor": 0,
+      "null_output": true,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-output",
+      "sensor": 0,
+      "null_output": true,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-handle",
+      "sensor": 1,
+      "null_output": false,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-handle-and-output",
+      "sensor": 1,
+      "null_output": true,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-output",
+      "sensor": 1,
+      "null_output": true,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "invalid-sensor",
+      "sensor": 1,
+      "null_output": false,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-handle",
+      "sensor": 2,
+      "null_output": false,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-handle-and-output",
+      "sensor": 2,
+      "null_output": true,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-output",
+      "sensor": 2,
+      "null_output": true,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "invalid-sensor",
+      "sensor": 2,
+      "null_output": false,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-handle",
+      "sensor": 7,
+      "null_output": false,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-handle-and-output",
+      "sensor": 7,
+      "null_output": true,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-output",
+      "sensor": 7,
+      "null_output": true,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "invalid-sensor",
+      "sensor": 7,
+      "null_output": false,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-handle",
+      "sensor": 2147483647,
+      "null_output": false,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-handle-and-output",
+      "sensor": 2147483647,
+      "null_output": true,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-output",
+      "sensor": 2147483647,
+      "null_output": true,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "invalid-sensor",
+      "sensor": 2147483647,
+      "null_output": false,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-handle",
+      "sensor": 2147483648,
+      "null_output": false,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-handle-and-output",
+      "sensor": 2147483648,
+      "null_output": true,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-output",
+      "sensor": 2147483648,
+      "null_output": true,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "invalid-sensor",
+      "sensor": 2147483648,
+      "null_output": false,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-handle",
+      "sensor": 4294967295,
+      "null_output": false,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-handle-and-output",
+      "sensor": 4294967295,
+      "null_output": true,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "null-output",
+      "sensor": 4294967295,
+      "null_output": true,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "invalid-sensor",
+      "sensor": 4294967295,
+      "null_output": false,
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "after-shutdown",
+      "sensor": 0,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "after-shutdown",
+      "sensor": 1,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "after-shutdown",
+      "sensor": 2,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "after-shutdown",
+      "sensor": 7,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "after-shutdown",
+      "sensor": 2147483647,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "after-shutdown",
+      "sensor": 2147483648,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    },
+    {
+      "case": "after-shutdown",
+      "sensor": 4294967295,
+      "null_output": false,
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "celsius": null
+      }
+    }
+  ],
+  "dynamic_samples": [
+    {
+      "sample": 0,
+      "attempts": [
+        {
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "sample": 1,
+      "attempts": [
+        {
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "sample": 2,
+      "attempts": [
+        {
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "sample": 3,
+      "attempts": [
+        {
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "sample": 4,
+      "attempts": [
+        {
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "sample": 5,
+      "attempts": [
+        {
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "sample": 6,
+      "attempts": [
+        {
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "sample": 7,
+      "attempts": [
+        {
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "sample": 8,
+      "attempts": [
+        {
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "sample": 9,
+      "attempts": [
+        {
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a52f000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 47
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "One physical GTX 1650 Ti; read-only queries without GPU workload or setting changes",
+    "Sequential bracketing does not prove simultaneous equivalence or all workload states",
+    "Retry and discovery failure branches use static evidence and injected Rust policy tests, not live kernel faults",
+    "Alternate thermal backends, MIG, hotplug and GPU-loss behavior remain unproved"
+  ]
+}

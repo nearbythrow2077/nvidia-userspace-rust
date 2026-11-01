@@ -1,0 +1,9 @@
+{
+  "library": "/home/spectre/Documents/Codex/2026-10-31/thi/outputs/nvidia-userspace-rust/bin/libnvidia_userspace_re.so",
+  "library_sha256": "fbfa8b1eb506d26b77ade332ced2fa5ccf9f62e2df4e69d92aadd301971a91f9",
+  "shim_source_sha256": "332d532724b0101845bcebfd4bafc95a3a11c0d1ee580481b9023c1d21c04d4a",
+  "exit_code": 0,
+  "temperature_queried": true,
+  "scope": "Single newly launched owned process; selected library initialization/count/handle/memory/BAR1/shutdown and optional temperature; unchanged forwarded ioctls; payload capture capped at4096bytes; no settings or workloads",
+  "record_count": 25
+}
