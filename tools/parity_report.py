@@ -114,6 +114,8 @@ def build_report(inventory, manifest):
                                 ['name', 'source', 'body_source', 'evidence', 'coverage']}
                                for name in memory_names],
         'temperature_api_admitted': 'nvmlDeviceGetTemperature' in admitted,
+        'performance_state_apis': sorted({'nvmlDeviceGetPerformanceState', 'nvmlDeviceGetPowerState'} & admitted.keys()),
+        'rm_retry_source_referenced': 'src/rm_retry.rs' in sources,
         'manifest_remaining': manifest.get('remaining', []),
         'interpretation': 'Manifest-admitted names and source/evidence references describe scoped work. They do not prove complete initialization, telemetry or Resource Manager equivalence.',
     }
@@ -163,6 +165,10 @@ def markdown(report):
                            'Inspect its source/evidence references for any work not yet admitted.')
     thermal_state = ('A temperature API is admitted with its explicit scope; full thermal coverage remains unproved.'
                      if scope['temperature_api_admitted'] else 'No temperature API is admitted by this manifest.')
+    if scope['performance_state_apis']:
+        thermal_state += ' Scoped performance-state queries: ' + ', '.join(scope['performance_state_apis']) + '. These do not measure power consumption.'
+    if scope['rm_retry_source_referenced']:
+        rm_evidence += ' The manifest also references recovered ordinary-control retries in src/rm_retry.rs; syscall failures and other recovery paths remain unproved.'
     lines = ['# Userspace parity investigation ledger', '',
              'Full one-to-one parity is **unproved**. No library in this ledger is classified as a complete replacement.', '',
              f'The pinned installed-library inventory contains {len(report["libraries"])} libraries, '

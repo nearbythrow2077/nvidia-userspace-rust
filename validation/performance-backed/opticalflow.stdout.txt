@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "cases": 1001,
+  "original": "/usr/lib/x86_64-linux-gnu/libnvidia-opticalflow.so.595.99.02",
+  "original_sha256": "f79d816b006338948fd777e82bdabf1524ec590590e3dcbc7ed513fe6cd941c4",
+  "reconstructed_library": "/home/spectre/Documents/Codex/2026-10-31/thi/work/userspace-target/release/libnvidia_userspace_re.so",
+  "reconstructed_sha256": "01a50222c9e8d83f5e9c9535c7b7e92f83f14adad03a9b48b1c706f20ba47848",
+  "evidence": "REA symbol disassembly: 22-byte helper at ELF virtual address 0x5280",
+  "observed_version": 80,
+  "limitations": [
+    "No optical-flow session created; only the version query was tested"
+  ]
+}

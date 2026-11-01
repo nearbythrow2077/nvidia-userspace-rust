@@ -38,6 +38,10 @@ int main(void) {
         uint32_t temperature = 0;
         if (check(nvmlDeviceGetTemperature(device, 0, &temperature), "GPU temperature")) goto finish;
         printf("  GPU temperature: %u C\n", temperature);
+        uint32_t pstate = 32;
+        if (check(nvmlDeviceGetPerformanceState(device, &pstate), "performance state")) goto finish;
+        if (pstate == 32) printf("  Performance state: unknown\n");
+        else printf("  Performance state: P%u\n", pstate);
     }
     result = 0;
 finish:

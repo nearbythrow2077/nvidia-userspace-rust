@@ -1,0 +1,1144 @@
+{
+  "status": "passed",
+  "original_path": "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02",
+  "original_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+  "rebuilt_path": "/home/spectre/Documents/Codex/2026-10-31/thi/work/userspace-target/release/libnvidia_userspace_re.so",
+  "rebuilt_sha256": "01a50222c9e8d83f5e9c9535c7b7e92f83f14adad03a9b48b1c706f20ba47848",
+  "initialization": {
+    "original": 0,
+    "rust": 0
+  },
+  "shutdown": {
+    "original": 0,
+    "rust": 0
+  },
+  "case_count": 144,
+  "all_statuses_and_entire_buffers_equal": true,
+  "fixtures": [
+    {
+      "label": "custom_path_and_spaces",
+      "pid": 30069,
+      "argv0_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f",
+      "cmdline_size": 54,
+      "cmdline_sha256": "a1d95257040140f92d487a6fc0a38ca1853663d5685262bcf0124cdadc9a3831",
+      "comm_hex": "6e7672732d636f6d6d2d6f746865720a",
+      "executable_basename": "actual-executable-name"
+    },
+    {
+      "label": "empty_argv0",
+      "pid": 30070,
+      "argv0_hex": "",
+      "cmdline_size": 22,
+      "cmdline_sha256": "2add2ed444146d7c05897cbef2a5f9506869f3edb6a269c7f46fc77ffdbe96ff",
+      "comm_hex": "6e7672732d636f6d6d2d6f746865720a",
+      "executable_basename": "actual-executable-name"
+    },
+    {
+      "label": "non_utf8_argv0",
+      "pid": 30071,
+      "argv0_hex": "2f70726574656e642fff6e616d65",
+      "cmdline_size": 25,
+      "cmdline_sha256": "a0c88cf8601735ffecabddfb545d3f89c20ea749fa16e920f0b3027323d44f25",
+      "comm_hex": "6e7672732d636f6d6d2d6f746865720a",
+      "executable_basename": "actual-executable-name"
+    },
+    {
+      "label": "long_extra_argument",
+      "pid": 30072,
+      "argv0_hex": "666978747572652d6c6162656c",
+      "cmdline_size": 6020,
+      "cmdline_sha256": "e665ef247f6edb15a9f83263d9f06025a6f28d4c47ae08b6b55bf50fff51943c",
+      "comm_hex": "6e7672732d636f6d6d2d6f746865720a",
+      "executable_basename": "actual-executable-name"
+    }
+  ],
+  "cases": [
+    {
+      "case": "custom_path_and_spaces",
+      "length": 0,
+      "status": 2,
+      "written_byte_count": 0,
+      "entire_buffer_sha256": "fc8b64001c5fdd0f2f40fb67dae4a865a2c5bd17836676d6d5b58b7917e33717",
+      "buffer_prefix_hex": ""
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 1,
+      "status": 0,
+      "written_byte_count": 1,
+      "entire_buffer_sha256": "0088f1f0316bc283ffd20d6499b6c4bae2a5945cb4586731127e0494b1ac68df",
+      "buffer_prefix_hex": "00"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 2,
+      "status": 0,
+      "written_byte_count": 2,
+      "entire_buffer_sha256": "b73d29680e3ee03d81fcb56f53f64bd3e0b1de96aba6cdcb41687e360c573675",
+      "buffer_prefix_hex": "2f00"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 3,
+      "status": 0,
+      "written_byte_count": 3,
+      "entire_buffer_sha256": "a19751fd064eb9c0e2d8978391be75be84c33c3ccfd7f5a369975504135c93bd",
+      "buffer_prefix_hex": "2f7000"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 7,
+      "status": 0,
+      "written_byte_count": 7,
+      "entire_buffer_sha256": "6498a4600accf85149862274ed9599ea1914ece605c1826241a72e31b39ef251",
+      "buffer_prefix_hex": "2f707265746500"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 8,
+      "status": 0,
+      "written_byte_count": 8,
+      "entire_buffer_sha256": "6c6f86d4f8a8de9f7f4b373fb0f895cb1eaa68a0baa7e73cd14ca4ddab4565c2",
+      "buffer_prefix_hex": "2f70726574656e00"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 9,
+      "status": 0,
+      "written_byte_count": 9,
+      "entire_buffer_sha256": "1daf929b1493ed3225e89681f79a28675e70b091680bd3285905aff615c1e2d3",
+      "buffer_prefix_hex": "2f70726574656e6400"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 16,
+      "status": 0,
+      "written_byte_count": 16,
+      "entire_buffer_sha256": "6593bb41fb8b585c4817da621b295a81836cf819180d854e6b54ab1778eceb5d",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f6300"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 31,
+      "status": 0,
+      "written_byte_count": 31,
+      "entire_buffer_sha256": "4a65e95350224c79205e802c12997947f8cd35dd51dfbefbea8a1ed0984dc16c",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f00"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 32,
+      "status": 0,
+      "written_byte_count": 32,
+      "entire_buffer_sha256": "ce52e7bfb0ed33fee05fb86b9206a20ad7c3803d50ca0f227d5a80b7c2478882",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f0000"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 53,
+      "status": 0,
+      "written_byte_count": 53,
+      "entire_buffer_sha256": "55a4cb7d024cf13a69ffbfbef93e9e4089433c4e1c199fa730752fd86e35073d",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f002d2d666c6167007365636f6e6420617267756d656e00"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 54,
+      "status": 0,
+      "written_byte_count": 54,
+      "entire_buffer_sha256": "c1df82f1f887c1cdf59aad3dcad8f6313ad7d72d74269bf1bbbd5345383462a0",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f002d2d666c6167007365636f6e6420617267756d656e7400"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 55,
+      "status": 0,
+      "written_byte_count": 55,
+      "entire_buffer_sha256": "7825bb94a0c1a0f8ceb698fed82c1099c94577bcd477f26881b217d12ba86841",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f002d2d666c6167007365636f6e6420617267756d656e740000"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 56,
+      "status": 0,
+      "written_byte_count": 55,
+      "entire_buffer_sha256": "5c73c9ec6268f8f2761abb50237d91302fff3d35dc27ec39c403fa1b311dd250",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f002d2d666c6167007365636f6e6420617267756d656e740000a5"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 63,
+      "status": 0,
+      "written_byte_count": 55,
+      "entire_buffer_sha256": "dde7e235a128d0c7e924ae32611357a7a507bd45f1ff4ea8141b4496c8bdce7e",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f002d2d666c6167007365636f6e6420617267756d656e740000a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 64,
+      "status": 0,
+      "written_byte_count": 55,
+      "entire_buffer_sha256": "bdce23cd11b84c422d948e43b12ed20d8971bc1fec1403d4723ef2b6896fa626",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f002d2d666c6167007365636f6e6420617267756d656e740000a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 127,
+      "status": 0,
+      "written_byte_count": 55,
+      "entire_buffer_sha256": "f1edfb9edbdcb82bbff7d4d48b31e134fac59ce339cfd81d790428988eed21fb",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f002d2d666c6167007365636f6e6420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 128,
+      "status": 0,
+      "written_byte_count": 55,
+      "entire_buffer_sha256": "06fec18518d21f068d3542990e3b8117b16ae74258c0994f22ad6f47f689cf6e",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f002d2d666c6167007365636f6e6420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 255,
+      "status": 0,
+      "written_byte_count": 55,
+      "entire_buffer_sha256": "4f4d194c1d028c19b93c85ed90dbf4ab16911d4f371890bc9350f71e2a39934a",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f002d2d666c6167007365636f6e6420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 256,
+      "status": 0,
+      "written_byte_count": 55,
+      "entire_buffer_sha256": "964148f35e03649579342b4c868a8e3a414a7e9f41995615fd0fba1e73343256",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f002d2d666c6167007365636f6e6420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 511,
+      "status": 0,
+      "written_byte_count": 55,
+      "entire_buffer_sha256": "8c70645aafd30d7f58a93936c2832778affac48af6298237b2f8d7eab6178960",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f002d2d666c6167007365636f6e6420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 512,
+      "status": 0,
+      "written_byte_count": 55,
+      "entire_buffer_sha256": "e4b53b17dcbbe7b13b04da407b69dbc46dacd910141cc6e57a94c60dfe9b324d",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f002d2d666c6167007365636f6e6420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 1023,
+      "status": 0,
+      "written_byte_count": 55,
+      "entire_buffer_sha256": "493a17d9c96bc6a1a859aa5175e0de40e52107ec704bc716e61766e16f0aa014",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f002d2d666c6167007365636f6e6420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 1024,
+      "status": 0,
+      "written_byte_count": 55,
+      "entire_buffer_sha256": "213826109e73b5a83fcfd3d42da222d5a8c7f3098b403b5f97f01f7d54f216d2",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f002d2d666c6167007365636f6e6420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 4095,
+      "status": 0,
+      "written_byte_count": 55,
+      "entire_buffer_sha256": "45b75b05d2a917dcc33aa73d886477bddafbed68f6691d159f45c3f6cb40e9a6",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f002d2d666c6167007365636f6e6420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 4096,
+      "status": 0,
+      "written_byte_count": 55,
+      "entire_buffer_sha256": "4f93b15ee2e3fec27b5513b0c47b06218be6459c8feb7bf06f8ce41a8afbf9de",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f002d2d666c6167007365636f6e6420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "custom_path_and_spaces",
+      "length": 8192,
+      "status": 0,
+      "written_byte_count": 55,
+      "entire_buffer_sha256": "df9bc2e8edfcc459f64644e175db41ef1f999c351f2f50c17dc7be007a10a05b",
+      "buffer_prefix_hex": "2f70726574656e642f706174682f637573746f6d2061726776207a65726f002d2d666c6167007365636f6e6420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "custom_path_and_spaces_null",
+      "length": 0,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "custom_path_and_spaces_null",
+      "length": 1,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "custom_path_and_spaces_null",
+      "length": 32,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "custom_path_and_spaces_null",
+      "length": 4096,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "empty_argv0",
+      "length": 0,
+      "status": 2,
+      "written_byte_count": 0,
+      "entire_buffer_sha256": "fc8b64001c5fdd0f2f40fb67dae4a865a2c5bd17836676d6d5b58b7917e33717",
+      "buffer_prefix_hex": ""
+    },
+    {
+      "case": "empty_argv0",
+      "length": 1,
+      "status": 0,
+      "written_byte_count": 1,
+      "entire_buffer_sha256": "0088f1f0316bc283ffd20d6499b6c4bae2a5945cb4586731127e0494b1ac68df",
+      "buffer_prefix_hex": "00"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 2,
+      "status": 0,
+      "written_byte_count": 2,
+      "entire_buffer_sha256": "1258705803bb9bddf739f06fb7fa12855b08214d0a2fb9231cbca7b47dfd118b",
+      "buffer_prefix_hex": "0000"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 3,
+      "status": 0,
+      "written_byte_count": 3,
+      "entire_buffer_sha256": "a064d0ea6754f7d92718c7195efd02844f72ca1f8154ff61d489730b92a334b1",
+      "buffer_prefix_hex": "006500"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 7,
+      "status": 0,
+      "written_byte_count": 7,
+      "entire_buffer_sha256": "69de48c24fa7633a228bf47ec3461ed1730fea907446be9a93fb79c725dbf18b",
+      "buffer_prefix_hex": "00656d70747900"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 8,
+      "status": 0,
+      "written_byte_count": 8,
+      "entire_buffer_sha256": "e75df6742cfe51c3671302374fdc16bbdcc189461c2ed549db171cb4d998ba38",
+      "buffer_prefix_hex": "00656d7074792000"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 9,
+      "status": 0,
+      "written_byte_count": 9,
+      "entire_buffer_sha256": "3066b8f13082a2efb753e8d072f9ccd6d6472b524710762381088ddd7dd9fd0b",
+      "buffer_prefix_hex": "00656d707479206600"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 16,
+      "status": 0,
+      "written_byte_count": 16,
+      "entire_buffer_sha256": "b9b644445ef2106409f2a39c2b413968caba1557dc1f76132d7683e534f62cca",
+      "buffer_prefix_hex": "00656d70747920666972737420617200"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 21,
+      "status": 0,
+      "written_byte_count": 21,
+      "entire_buffer_sha256": "91d1a8abff1e82e21f3830d82724320a5c310639f048875456e9a2296400eb72",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e00"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 22,
+      "status": 0,
+      "written_byte_count": 22,
+      "entire_buffer_sha256": "9c4cf7837b2ef6163cd66537eacb6847518236603978c8f9cc2f019fa5bc2528",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e7400"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 23,
+      "status": 0,
+      "written_byte_count": 23,
+      "entire_buffer_sha256": "6b7d7fe81438576dbb3b4a9cbcbf0da3cb32e73c014d6fc37900934af289871c",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e740000"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 24,
+      "status": 0,
+      "written_byte_count": 23,
+      "entire_buffer_sha256": "ca712c3fd691dced64595363c422cfa912269c1d425785ec6420ce1cf789566d",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e740000a5"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 31,
+      "status": 0,
+      "written_byte_count": 23,
+      "entire_buffer_sha256": "46b2388fb8a40a8c431a9c07e3b083e20206319d4b35b654c3a265e4c5a199d9",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e740000a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 32,
+      "status": 0,
+      "written_byte_count": 23,
+      "entire_buffer_sha256": "7e90e674e17650d77d23b4d874bbd2a0411f92cd6de3f2d7d3f2b007aa781898",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e740000a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 63,
+      "status": 0,
+      "written_byte_count": 23,
+      "entire_buffer_sha256": "a312bc371efe21fa8b38b93925dedb96327a07ccf4781eb04336e09614ca47b1",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 64,
+      "status": 0,
+      "written_byte_count": 23,
+      "entire_buffer_sha256": "9ac6b86552dc5888306ccc4a3fb6e2a78f303eb28f6d9f8012895beafca23201",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 127,
+      "status": 0,
+      "written_byte_count": 23,
+      "entire_buffer_sha256": "6ec7bc6a9b1e7c30e5d24785c9cb92a503de5fc980554395e34f71b403a87880",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 128,
+      "status": 0,
+      "written_byte_count": 23,
+      "entire_buffer_sha256": "7f68a26130b3331e7021f4d291e773e6bc54d5b3c5602bfbecd94950bdf464a7",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 255,
+      "status": 0,
+      "written_byte_count": 23,
+      "entire_buffer_sha256": "7d35e656da932aeb62a32073312614bd496de6d42e62ff136a965bb6a2ab3198",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 256,
+      "status": 0,
+      "written_byte_count": 23,
+      "entire_buffer_sha256": "a31bd48f306f160c4e9c9df57281726b98516f14fd82b717b74d0c9f4a930cb9",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 511,
+      "status": 0,
+      "written_byte_count": 23,
+      "entire_buffer_sha256": "8ca1b952631246ad2a6a606a337c5fd4f46d768a33049a96c5cef1b245bbf6c5",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 512,
+      "status": 0,
+      "written_byte_count": 23,
+      "entire_buffer_sha256": "21f4dddaaf6a615082ac43e04a81cac39d663025c2e2f37fb5eaa89af4f8b89d",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 1023,
+      "status": 0,
+      "written_byte_count": 23,
+      "entire_buffer_sha256": "ce622c8a8a0559deda2457962fe7819aaac4cb694b49d15980042e8ff5688957",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 1024,
+      "status": 0,
+      "written_byte_count": 23,
+      "entire_buffer_sha256": "ea523c796bebaf720c1a5c76b47511d66dba6b4da2c80596797341c9c3717406",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 4095,
+      "status": 0,
+      "written_byte_count": 23,
+      "entire_buffer_sha256": "a78259f9f0b03fdd2a098097f15e022fc019390c7172dfa683b058e3d2a4f4c9",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 4096,
+      "status": 0,
+      "written_byte_count": 23,
+      "entire_buffer_sha256": "a20fec7b408fe7b597d0d5c05cd69e197749d266cc6aa5ac95b97a2a981ebf9e",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "empty_argv0",
+      "length": 8192,
+      "status": 0,
+      "written_byte_count": 23,
+      "entire_buffer_sha256": "852f5af1304c5f8eb2216c80ada0aa41a49dd769a12e674f20f8b9dd07a07ee0",
+      "buffer_prefix_hex": "00656d70747920666972737420617267756d656e740000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "empty_argv0_null",
+      "length": 0,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "empty_argv0_null",
+      "length": 1,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "empty_argv0_null",
+      "length": 32,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "empty_argv0_null",
+      "length": 4096,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 0,
+      "status": 2,
+      "written_byte_count": 0,
+      "entire_buffer_sha256": "fc8b64001c5fdd0f2f40fb67dae4a865a2c5bd17836676d6d5b58b7917e33717",
+      "buffer_prefix_hex": ""
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 1,
+      "status": 0,
+      "written_byte_count": 1,
+      "entire_buffer_sha256": "0088f1f0316bc283ffd20d6499b6c4bae2a5945cb4586731127e0494b1ac68df",
+      "buffer_prefix_hex": "00"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 2,
+      "status": 0,
+      "written_byte_count": 2,
+      "entire_buffer_sha256": "b73d29680e3ee03d81fcb56f53f64bd3e0b1de96aba6cdcb41687e360c573675",
+      "buffer_prefix_hex": "2f00"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 3,
+      "status": 0,
+      "written_byte_count": 3,
+      "entire_buffer_sha256": "a19751fd064eb9c0e2d8978391be75be84c33c3ccfd7f5a369975504135c93bd",
+      "buffer_prefix_hex": "2f7000"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 7,
+      "status": 0,
+      "written_byte_count": 7,
+      "entire_buffer_sha256": "6498a4600accf85149862274ed9599ea1914ece605c1826241a72e31b39ef251",
+      "buffer_prefix_hex": "2f707265746500"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 8,
+      "status": 0,
+      "written_byte_count": 8,
+      "entire_buffer_sha256": "6c6f86d4f8a8de9f7f4b373fb0f895cb1eaa68a0baa7e73cd14ca4ddab4565c2",
+      "buffer_prefix_hex": "2f70726574656e00"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 9,
+      "status": 0,
+      "written_byte_count": 9,
+      "entire_buffer_sha256": "1daf929b1493ed3225e89681f79a28675e70b091680bd3285905aff615c1e2d3",
+      "buffer_prefix_hex": "2f70726574656e6400"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 16,
+      "status": 0,
+      "written_byte_count": 16,
+      "entire_buffer_sha256": "b38fb9c12623cdcd91b79a00a2793ccb8d300350d635c0d8030b6b69424189ab",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d650000"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 24,
+      "status": 0,
+      "written_byte_count": 24,
+      "entire_buffer_sha256": "c62718bca3209543212d3b3a19fffb65b8d8cb98650167a33042eba44dcc9e84",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c7500"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 25,
+      "status": 0,
+      "written_byte_count": 25,
+      "entire_buffer_sha256": "9d9914e698b9fb4ba7c6724da241cc94408760bd0eacf69cdd74405a60512454",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c756500"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 26,
+      "status": 0,
+      "written_byte_count": 26,
+      "entire_buffer_sha256": "06b9a6c9fcde3c474da6b27217fb938d094021b28164c198a67530cf896e141b",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c75650000"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 27,
+      "status": 0,
+      "written_byte_count": 26,
+      "entire_buffer_sha256": "6d544231175b2d054fe546d2981c60b95775932d4d151d973e07bf0126a69aec",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c75650000a5"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 31,
+      "status": 0,
+      "written_byte_count": 26,
+      "entire_buffer_sha256": "3b8692a90ce79e914d03c06d568fa82b3a121b08ac6d7a494c8c1d1682dbe359",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c75650000a5a5a5a5a5"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 32,
+      "status": 0,
+      "written_byte_count": 26,
+      "entire_buffer_sha256": "b7ab7d9c1351851551b10290d1ac082995b2692f00c811cdaebc40959885230a",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c75650000a5a5a5a5a5a5"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 63,
+      "status": 0,
+      "written_byte_count": 26,
+      "entire_buffer_sha256": "5ff5a0fbabe6d852345a13ffc34cf91f3890920ce1a9259af58cf5c281be103a",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c75650000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 64,
+      "status": 0,
+      "written_byte_count": 26,
+      "entire_buffer_sha256": "98bab483ce27c4c4eef2c32ce918b058ace32f31d5789ff22326790445a55b1e",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c75650000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 127,
+      "status": 0,
+      "written_byte_count": 26,
+      "entire_buffer_sha256": "4e217c29b18e0c7f4df1b1a89d4171020e18040d04b719bd06839c1e8460e156",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c75650000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 128,
+      "status": 0,
+      "written_byte_count": 26,
+      "entire_buffer_sha256": "d14430576d8ddf0b59e1da41ee6aa06835f2d8644fa75554a6f4644547624f8e",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c75650000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 255,
+      "status": 0,
+      "written_byte_count": 26,
+      "entire_buffer_sha256": "53ef03b5eeeedc44901ad5ebd0b4ab08988febe5e49a7513f6e448fd58ba078b",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c75650000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 256,
+      "status": 0,
+      "written_byte_count": 26,
+      "entire_buffer_sha256": "9030ea50a7306f76fb516adea91aceab22c2757a4a6c1e4c0603a943f7a9e978",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c75650000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 511,
+      "status": 0,
+      "written_byte_count": 26,
+      "entire_buffer_sha256": "fea6931d6650f2844de9ba0d44803d48121b4339dd233deb11c4acc5311b79a7",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c75650000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 512,
+      "status": 0,
+      "written_byte_count": 26,
+      "entire_buffer_sha256": "295ea482ca93df39c4669835c37733381b306b3736b8d12bb3fd8f0475bdb2b6",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c75650000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 1023,
+      "status": 0,
+      "written_byte_count": 26,
+      "entire_buffer_sha256": "282d5a2cbb1be0808ea3e2e2bee97e50a063f0e4356e1da393343bd75f78835e",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c75650000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 1024,
+      "status": 0,
+      "written_byte_count": 26,
+      "entire_buffer_sha256": "0fbbace573164090e945b97f789c0e2c02c88724da47f5f9d5fb8b3bff95e339",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c75650000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 4095,
+      "status": 0,
+      "written_byte_count": 26,
+      "entire_buffer_sha256": "570ad1744af16d4ffd1b9a6abb45a2ef96a6d3fe65a16d16dda0f246f6ee7c7d",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c75650000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 4096,
+      "status": 0,
+      "written_byte_count": 26,
+      "entire_buffer_sha256": "4d23549c03b83fa2543263355902a3131a5606d0d674f8d56391c51f0e82df97",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c75650000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "non_utf8_argv0",
+      "length": 8192,
+      "status": 0,
+      "written_byte_count": 26,
+      "entire_buffer_sha256": "967f5e99eb104e500ef8f98d174eaa4f5971ae59216a7ae3749f11b5244ba113",
+      "buffer_prefix_hex": "2f70726574656e642fff6e616d6500617267fe76616c75650000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    },
+    {
+      "case": "non_utf8_argv0_null",
+      "length": 0,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "non_utf8_argv0_null",
+      "length": 1,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "non_utf8_argv0_null",
+      "length": 32,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "non_utf8_argv0_null",
+      "length": 4096,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 0,
+      "status": 2,
+      "written_byte_count": 0,
+      "entire_buffer_sha256": "fc8b64001c5fdd0f2f40fb67dae4a865a2c5bd17836676d6d5b58b7917e33717",
+      "buffer_prefix_hex": ""
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 1,
+      "status": 0,
+      "written_byte_count": 1,
+      "entire_buffer_sha256": "0088f1f0316bc283ffd20d6499b6c4bae2a5945cb4586731127e0494b1ac68df",
+      "buffer_prefix_hex": "00"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 2,
+      "status": 0,
+      "written_byte_count": 2,
+      "entire_buffer_sha256": "387787d2f3686feca3e9081064b4f268204e01fa909582c595333eee6f855f1f",
+      "buffer_prefix_hex": "6600"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 3,
+      "status": 0,
+      "written_byte_count": 3,
+      "entire_buffer_sha256": "6ea2c66bfa97c60fdcf515e8aa0bf387bc2e70420ad0c61c9c2ea9b540816684",
+      "buffer_prefix_hex": "666900"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 7,
+      "status": 0,
+      "written_byte_count": 7,
+      "entire_buffer_sha256": "54ef239d12cbb54e395649ab98944a52ac6efaa074c7e6fec2c208edfe0bed23",
+      "buffer_prefix_hex": "66697874757200"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 8,
+      "status": 0,
+      "written_byte_count": 8,
+      "entire_buffer_sha256": "2d8c1d2120ec315d7282157dfe4996a1d71a818f28b19c09ac0565bec4297433",
+      "buffer_prefix_hex": "6669787475726500"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 9,
+      "status": 0,
+      "written_byte_count": 9,
+      "entire_buffer_sha256": "0744e3e8740894d7903cc012d16705276e024a16983915eb16ec086b879fb1d6",
+      "buffer_prefix_hex": "666978747572652d00"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 16,
+      "status": 0,
+      "written_byte_count": 16,
+      "entire_buffer_sha256": "ad53eb38737806e43a9d79371299f74f4dcef30b55a0f47a899d17da2c81528b",
+      "buffer_prefix_hex": "666978747572652d6c6162656c005800"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 31,
+      "status": 0,
+      "written_byte_count": 31,
+      "entire_buffer_sha256": "808d5e26361e5ce91a87e024d201c7f069838fdb2c81e193d8081067064ec3cc",
+      "buffer_prefix_hex": "666978747572652d6c6162656c005858585858585858585858585858585800"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 32,
+      "status": 0,
+      "written_byte_count": 32,
+      "entire_buffer_sha256": "52f2ae988a68c675eed7a992e10c7dcc912a0453f0d8544ce06314b25e1b9c44",
+      "buffer_prefix_hex": "666978747572652d6c6162656c00585858585858585858585858585858585800"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 63,
+      "status": 0,
+      "written_byte_count": 63,
+      "entire_buffer_sha256": "db5c52d67dd95ca110efc2b5e0456e06b996484500e5d230f58b9cc67b953675",
+      "buffer_prefix_hex": "666978747572652d6c6162656c0058585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585800"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 64,
+      "status": 0,
+      "written_byte_count": 64,
+      "entire_buffer_sha256": "6d3678f3d197c0ccfefddc55b8df1282f61fdea637cf833b755103e3fa480d6d",
+      "buffer_prefix_hex": "666978747572652d6c6162656c005858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585800"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 127,
+      "status": 0,
+      "written_byte_count": 127,
+      "entire_buffer_sha256": "c8ed3962985eb801406ca5ed0d0520dd14968facb1c9bd199adb0ab0495f72c5",
+      "buffer_prefix_hex": "666978747572652d6c6162656c00585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 128,
+      "status": 0,
+      "written_byte_count": 128,
+      "entire_buffer_sha256": "42e002cf091a621a55fd09241403f2593e6988050649f58b05962fcf610a83f3",
+      "buffer_prefix_hex": "666978747572652d6c6162656c00585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 255,
+      "status": 0,
+      "written_byte_count": 255,
+      "entire_buffer_sha256": "8e9df73bdf8da2f098d40341d052e23e47bcb5411c98d085b93ae5a3cb8dd07f",
+      "buffer_prefix_hex": "666978747572652d6c6162656c00585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 256,
+      "status": 0,
+      "written_byte_count": 256,
+      "entire_buffer_sha256": "9073f889ed660f181aa0cdf93767b599a4b727d2f57d752285c940f1872ca20c",
+      "buffer_prefix_hex": "666978747572652d6c6162656c00585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 511,
+      "status": 0,
+      "written_byte_count": 511,
+      "entire_buffer_sha256": "e8f00a2bebc3809e8137c751d0f0432a42c3412ca0bab9f2ff9c2e0cb48ef116",
+      "buffer_prefix_hex": "666978747572652d6c6162656c00585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 512,
+      "status": 0,
+      "written_byte_count": 512,
+      "entire_buffer_sha256": "1713845aada7d359ca5fb5e587800242aa3c4df3d5a7cc8bb031141a00bdfb6a",
+      "buffer_prefix_hex": "666978747572652d6c6162656c00585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 1023,
+      "status": 0,
+      "written_byte_count": 1023,
+      "entire_buffer_sha256": "f9e7611d0da67cdfbd1aac21468d050a292ce54dfeaa49c1cc2020d6e8ea4481",
+      "buffer_prefix_hex": "666978747572652d6c6162656c00585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 1024,
+      "status": 0,
+      "written_byte_count": 1024,
+      "entire_buffer_sha256": "414e26bf29f7fed4a4b0f7fc7e7f668e3c657dd31a0e4b38fd7ab7863e51a17a",
+      "buffer_prefix_hex": "666978747572652d6c6162656c00585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 4095,
+      "status": 0,
+      "written_byte_count": 4095,
+      "entire_buffer_sha256": "32cbb70ba254654b93fc63176d0a48e4b883bccfca95c92e298283bd7f114450",
+      "buffer_prefix_hex": "666978747572652d6c6162656c00585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 4096,
+      "status": 0,
+      "written_byte_count": 4096,
+      "entire_buffer_sha256": "2b9a37c652d79b333dbccf47703c6f9ec4f1890c71e11a271e53b01039fb7a68",
+      "buffer_prefix_hex": "666978747572652d6c6162656c00585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 6019,
+      "status": 0,
+      "written_byte_count": 6019,
+      "entire_buffer_sha256": "5f32d78036ceee93f84f5a988ab41739bff06c1eb755b8b0492d4121233432c1",
+      "buffer_prefix_hex": "666978747572652d6c6162656c00585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 6020,
+      "status": 0,
+      "written_byte_count": 6020,
+      "entire_buffer_sha256": "9215f92b6e35a432d7b8a364db68075a85e4bd2cc16154d3e2e2528bba604798",
+      "buffer_prefix_hex": "666978747572652d6c6162656c00585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 6021,
+      "status": 0,
+      "written_byte_count": 6021,
+      "entire_buffer_sha256": "a0083caede35be7fb6df9da399578fc83283742c86f93f469ef773b17819031d",
+      "buffer_prefix_hex": "666978747572652d6c6162656c00585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 6022,
+      "status": 0,
+      "written_byte_count": 6021,
+      "entire_buffer_sha256": "532d5554a71fe115ba2756278d38258853393e6ae002681df5629dd4bcb00917",
+      "buffer_prefix_hex": "666978747572652d6c6162656c00585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858"
+    },
+    {
+      "case": "long_extra_argument",
+      "length": 8192,
+      "status": 0,
+      "written_byte_count": 6021,
+      "entire_buffer_sha256": "787928affe3e19857a85a1d9b060a1cc7a667447d56183d1a37fb6991e82b68c",
+      "buffer_prefix_hex": "666978747572652d6c6162656c00585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858585858"
+    },
+    {
+      "case": "long_extra_argument_null",
+      "length": 0,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "long_extra_argument_null",
+      "length": 1,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "long_extra_argument_null",
+      "length": 32,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "long_extra_argument_null",
+      "length": 4096,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "zombie_empty_cmdline",
+      "length": 0,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "zombie_empty_cmdline",
+      "length": 1,
+      "status": 21,
+      "written_byte_count": 0
+    },
+    {
+      "case": "zombie_empty_cmdline",
+      "length": 2,
+      "status": 21,
+      "written_byte_count": 0
+    },
+    {
+      "case": "zombie_empty_cmdline",
+      "length": 32,
+      "status": 21,
+      "written_byte_count": 0
+    },
+    {
+      "case": "zombie_empty_cmdline",
+      "length": 4096,
+      "status": 21,
+      "written_byte_count": 0
+    },
+    {
+      "case": "zero_pid",
+      "length": 0,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "zero_pid",
+      "length": 1,
+      "status": 6,
+      "written_byte_count": 0
+    },
+    {
+      "case": "zero_pid",
+      "length": 2,
+      "status": 6,
+      "written_byte_count": 0
+    },
+    {
+      "case": "zero_pid",
+      "length": 32,
+      "status": 6,
+      "written_byte_count": 0
+    },
+    {
+      "case": "zero_pid",
+      "length": 4096,
+      "status": 6,
+      "written_byte_count": 0
+    },
+    {
+      "case": "maximum_unsigned_pid",
+      "length": 0,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "maximum_unsigned_pid",
+      "length": 1,
+      "status": 6,
+      "written_byte_count": 0
+    },
+    {
+      "case": "maximum_unsigned_pid",
+      "length": 2,
+      "status": 6,
+      "written_byte_count": 0
+    },
+    {
+      "case": "maximum_unsigned_pid",
+      "length": 32,
+      "status": 6,
+      "written_byte_count": 0
+    },
+    {
+      "case": "maximum_unsigned_pid",
+      "length": 4096,
+      "status": 6,
+      "written_byte_count": 0
+    },
+    {
+      "case": "reaped_fixture_pid",
+      "length": 0,
+      "status": 2,
+      "written_byte_count": 0
+    },
+    {
+      "case": "reaped_fixture_pid",
+      "length": 1,
+      "status": 6,
+      "written_byte_count": 0
+    },
+    {
+      "case": "reaped_fixture_pid",
+      "length": 2,
+      "status": 6,
+      "written_byte_count": 0
+    },
+    {
+      "case": "reaped_fixture_pid",
+      "length": 32,
+      "status": 6,
+      "written_byte_count": 0
+    },
+    {
+      "case": "reaped_fixture_pid",
+      "length": 4096,
+      "status": 6,
+      "written_byte_count": 0
+    }
+  ],
+  "limits": [
+    "Original initialized against the actual NVIDIA driver",
+    "No process outside owned fixtures was modified",
+    "Entire output extents and both sentinels compared, including bytes after argv0 NUL",
+    "Permission-denied fopen and mid-read errors are supported by static code but not dynamically fault-injected",
+    "No concurrent process exit/race equivalence claim"
+  ]
+}

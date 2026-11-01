@@ -1,0 +1,9 @@
+{
+  "original_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+  "base": "0x7206eb000000",
+  "handle": "0x7206eb280898",
+  "context": "0x4600d10",
+  "table": "0x7206eb27fb20",
+  "pstate_method": "0x1108a0",
+  "clock_method": "0x10e930"
+}

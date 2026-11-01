@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "case_count": 45,
+  "exact_abi_case_count": 30,
+  "dynamic_sample_count": 15,
+  "failure_count": 0,
+  "inconclusive_count": 0
+}

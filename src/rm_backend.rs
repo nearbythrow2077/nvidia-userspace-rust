@@ -24,6 +24,7 @@ struct Alloc {
     reserved: u32,
 }
 #[repr(C)]
+#[derive(Clone, Copy)]
 struct Control {
     client: u32,
     object: u32,
@@ -140,8 +141,18 @@ impl RmClient {
             size: size_of::<T>() as u32,
             status: 0,
         };
-        invoke(&self.control, 42, &mut block)?;
-        Ok(block.status)
+        let initial = block;
+        crate::rm_retry::control(
+            |reset| {
+                if reset {
+                    block = initial;
+                }
+                invoke(&self.control, 42, &mut block)?;
+                Ok(block.status)
+            },
+            crate::rm_retry::now,
+            crate::rm_retry::delay,
+        )
     }
     fn alloc<T>(&mut self, parent: u32, class: u32, params: &mut T) -> Result<u32, i32> {
         let object = self.next_object;
@@ -258,6 +269,14 @@ impl RmClient {
             |op, arg| self.thermal_query(object, op, arg),
             || std::thread::sleep(std::time::Duration::from_millis(10)),
         )
+    }
+    pub(crate) fn performance_state(&mut self, device: &DeviceInfo) -> Result<u32, i32> {
+        let object = self.attach(device)?;
+        let mut mask = 0u32;
+        // Observed four-byte request, with the same 103-entry status mapping
+        // as the memory path (jump table at original ELF VA 0x1cf124).
+        self.control(object, 0x20802068, &mut mask)?;
+        Ok(crate::nvml_performance::decode_pstate(mask))
     }
     pub(crate) fn memory_info(&mut self, device: &DeviceInfo) -> Result<[u64; 4], i32> {
         let [free, total, heap] = self.fb_info(device, [0x16, 0x8, 0x9], false)?;

@@ -1,0 +1,991 @@
+{
+  "status": "passed",
+  "original_path": "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.595.99.02",
+  "original_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+  "rebuilt_path": "/home/spectre/Documents/Codex/2026-10-31/thi/work/userspace-target/release/libnvidia_userspace_re.so",
+  "rebuilt_sha256": "01a50222c9e8d83f5e9c9535c7b7e92f83f14adad03a9b48b1c706f20ba47848",
+  "exact_abi_case_count": 30,
+  "dynamic_sample_count": 15,
+  "case_count": 45,
+  "failure_count": 0,
+  "inconclusive_count": 0,
+  "failures": [],
+  "inconclusive": [],
+  "exact_abi_cases": [
+    {
+      "function": "nvmlDeviceGetMemoryInfo",
+      "case": "preinit/handle=False/null=False",
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo",
+      "case": "preinit/handle=False/null=True",
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo",
+      "case": "preinit/handle=True/null=False",
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo",
+      "case": "preinit/handle=True/null=True",
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "case": "preinit/handle=False/null=False",
+      "original": {
+        "status": 1,
+        "output_hex": "28000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "28000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "case": "preinit/handle=False/null=True",
+      "original": {
+        "status": 1,
+        "output_hex": "28000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "28000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "case": "preinit/handle=True/null=False",
+      "original": {
+        "status": 1,
+        "output_hex": "28000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "28000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "case": "preinit/handle=True/null=True",
+      "original": {
+        "status": 1,
+        "output_hex": "28000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "28000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetBAR1MemoryInfo",
+      "case": "preinit/handle=False/null=False",
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetBAR1MemoryInfo",
+      "case": "preinit/handle=False/null=True",
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetBAR1MemoryInfo",
+      "case": "preinit/handle=True/null=False",
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetBAR1MemoryInfo",
+      "case": "preinit/handle=True/null=True",
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo",
+      "case": "initialized/null-output",
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo",
+      "case": "initialized/null-handle",
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo",
+      "case": "initialized/null-both",
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "case": "initialized/null-output",
+      "original": {
+        "status": 2,
+        "output_hex": "28000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "28000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "case": "initialized/null-handle",
+      "original": {
+        "status": 2,
+        "output_hex": "28000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "28000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "case": "initialized/null-both",
+      "original": {
+        "status": 2,
+        "output_hex": "28000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "28000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetBAR1MemoryInfo",
+      "case": "initialized/null-output",
+      "original": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 2,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "case": "version=0x0",
+      "original": {
+        "status": 13,
+        "output_hex": "00000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 13,
+        "output_hex": "00000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "case": "version=0x28",
+      "original": {
+        "status": 13,
+        "output_hex": "28000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 13,
+        "output_hex": "28000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "case": "version=0x1000028",
+      "original": {
+        "status": 13,
+        "output_hex": "28000001a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 13,
+        "output_hex": "28000001a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "case": "version=0x2000018",
+      "original": {
+        "status": 13,
+        "output_hex": "18000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 13,
+        "output_hex": "18000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "case": "version=0x2000020",
+      "original": {
+        "status": 13,
+        "output_hex": "20000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 13,
+        "output_hex": "20000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "case": "version=0x2000030",
+      "original": {
+        "status": 13,
+        "output_hex": "30000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 13,
+        "output_hex": "30000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "case": "version=0x3000028",
+      "original": {
+        "status": 13,
+        "output_hex": "28000003a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 13,
+        "output_hex": "28000003a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "case": "version=0xffffffff",
+      "original": {
+        "status": 13,
+        "output_hex": "ffffffffa5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 13,
+        "output_hex": "ffffffffa5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo",
+      "case": "after-final-shutdown",
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "case": "after-final-shutdown",
+      "original": {
+        "status": 1,
+        "output_hex": "28000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "28000002a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    },
+    {
+      "function": "nvmlDeviceGetBAR1MemoryInfo",
+      "case": "after-final-shutdown",
+      "original": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      },
+      "rust": {
+        "status": 1,
+        "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+      }
+    }
+  ],
+  "dynamic_samples": [
+    {
+      "function": "nvmlDeviceGetMemoryInfo",
+      "sample": 0,
+      "attempts": [
+        {
+          "function": "nvmlDeviceGetMemoryInfo",
+          "sample": 0,
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "0000000001000000000052e5000000000000ae1a00000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "free": 3847356416,
+              "used": 447610880
+            }
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "0000000001000000000052e5000000000000ae1a00000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "free": 3847356416,
+              "used": 447610880
+            }
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "0000000001000000000052e5000000000000ae1a00000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "free": 3847356416,
+              "used": 447610880
+            }
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo",
+      "sample": 1,
+      "attempts": [
+        {
+          "function": "nvmlDeviceGetMemoryInfo",
+          "sample": 1,
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "0000000001000000000052e5000000000000ae1a00000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "free": 3847356416,
+              "used": 447610880
+            }
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "0000000001000000000052e5000000000000ae1a00000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "free": 3847356416,
+              "used": 447610880
+            }
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "0000000001000000000052e5000000000000ae1a00000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "free": 3847356416,
+              "used": 447610880
+            }
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo",
+      "sample": 2,
+      "attempts": [
+        {
+          "function": "nvmlDeviceGetMemoryInfo",
+          "sample": 2,
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "0000000001000000000052e5000000000000ae1a00000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "free": 3847356416,
+              "used": 447610880
+            }
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "0000000001000000000052e5000000000000ae1a00000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "free": 3847356416,
+              "used": 447610880
+            }
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "0000000001000000000052e5000000000000ae1a00000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "free": 3847356416,
+              "used": 447610880
+            }
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo",
+      "sample": 3,
+      "attempts": [
+        {
+          "function": "nvmlDeviceGetMemoryInfo",
+          "sample": 3,
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "0000000001000000000052e5000000000000ae1a00000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "free": 3847356416,
+              "used": 447610880
+            }
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "0000000001000000000052e5000000000000ae1a00000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "free": 3847356416,
+              "used": 447610880
+            }
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "0000000001000000000052e5000000000000ae1a00000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "free": 3847356416,
+              "used": 447610880
+            }
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo",
+      "sample": 4,
+      "attempts": [
+        {
+          "function": "nvmlDeviceGetMemoryInfo",
+          "sample": 4,
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "0000000001000000000052e5000000000000ae1a00000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "free": 3847356416,
+              "used": 447610880
+            }
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "0000000001000000000052e5000000000000ae1a00000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "free": 3847356416,
+              "used": 447610880
+            }
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "0000000001000000000052e5000000000000ae1a00000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "free": 3847356416,
+              "used": 447610880
+            }
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "sample": 0,
+      "attempts": [
+        {
+          "function": "nvmlDeviceGetMemoryInfo_v2",
+          "sample": 0,
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "28000002a5a5a5a500000000010000000000c51700000000000052e5000000000000e90200000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "reserved": 398786560,
+              "free": 3847356416,
+              "used": 48824320
+            }
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "28000002a5a5a5a500000000010000000000c51700000000000052e5000000000000e90200000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "reserved": 398786560,
+              "free": 3847356416,
+              "used": 48824320
+            }
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "28000002a5a5a5a500000000010000000000c51700000000000052e5000000000000e90200000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "reserved": 398786560,
+              "free": 3847356416,
+              "used": 48824320
+            }
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "sample": 1,
+      "attempts": [
+        {
+          "function": "nvmlDeviceGetMemoryInfo_v2",
+          "sample": 1,
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "28000002a5a5a5a500000000010000000000c51700000000000052e5000000000000e90200000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "reserved": 398786560,
+              "free": 3847356416,
+              "used": 48824320
+            }
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "28000002a5a5a5a500000000010000000000c51700000000000052e5000000000000e90200000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "reserved": 398786560,
+              "free": 3847356416,
+              "used": 48824320
+            }
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "28000002a5a5a5a500000000010000000000c51700000000000052e5000000000000e90200000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "reserved": 398786560,
+              "free": 3847356416,
+              "used": 48824320
+            }
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "sample": 2,
+      "attempts": [
+        {
+          "function": "nvmlDeviceGetMemoryInfo_v2",
+          "sample": 2,
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "28000002a5a5a5a500000000010000000000c51700000000000052e5000000000000e90200000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "reserved": 398786560,
+              "free": 3847356416,
+              "used": 48824320
+            }
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "28000002a5a5a5a500000000010000000000c51700000000000052e5000000000000e90200000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "reserved": 398786560,
+              "free": 3847356416,
+              "used": 48824320
+            }
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "28000002a5a5a5a500000000010000000000c51700000000000052e5000000000000e90200000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "reserved": 398786560,
+              "free": 3847356416,
+              "used": 48824320
+            }
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "sample": 3,
+      "attempts": [
+        {
+          "function": "nvmlDeviceGetMemoryInfo_v2",
+          "sample": 3,
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "28000002a5a5a5a500000000010000000000c51700000000000052e5000000000000e90200000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "reserved": 398786560,
+              "free": 3847356416,
+              "used": 48824320
+            }
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "28000002a5a5a5a500000000010000000000c51700000000000052e5000000000000e90200000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "reserved": 398786560,
+              "free": 3847356416,
+              "used": 48824320
+            }
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "28000002a5a5a5a500000000010000000000c51700000000000052e5000000000000e90200000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "reserved": 398786560,
+              "free": 3847356416,
+              "used": 48824320
+            }
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "function": "nvmlDeviceGetMemoryInfo_v2",
+      "sample": 4,
+      "attempts": [
+        {
+          "function": "nvmlDeviceGetMemoryInfo_v2",
+          "sample": 4,
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "28000002a5a5a5a500000000010000000000c51700000000000052e5000000000000e90200000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "reserved": 398786560,
+              "free": 3847356416,
+              "used": 48824320
+            }
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "28000002a5a5a5a500000000010000000000c51700000000000052e5000000000000e90200000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "reserved": 398786560,
+              "free": 3847356416,
+              "used": 48824320
+            }
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "28000002a5a5a5a500000000010000000000c51700000000000052e5000000000000e90200000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 4294967296,
+              "reserved": 398786560,
+              "free": 3847356416,
+              "used": 48824320
+            }
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "function": "nvmlDeviceGetBAR1MemoryInfo",
+      "sample": 0,
+      "attempts": [
+        {
+          "function": "nvmlDeviceGetBAR1MemoryInfo",
+          "sample": 0,
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "00000010000000000000bb0f000000000000450000000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 268435456,
+              "free": 263913472,
+              "used": 4521984
+            }
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "00000010000000000000bb0f000000000000450000000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 268435456,
+              "free": 263913472,
+              "used": 4521984
+            }
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "00000010000000000000bb0f000000000000450000000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 268435456,
+              "free": 263913472,
+              "used": 4521984
+            }
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "function": "nvmlDeviceGetBAR1MemoryInfo",
+      "sample": 1,
+      "attempts": [
+        {
+          "function": "nvmlDeviceGetBAR1MemoryInfo",
+          "sample": 1,
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "00000010000000000000bb0f000000000000450000000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 268435456,
+              "free": 263913472,
+              "used": 4521984
+            }
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "00000010000000000000bb0f000000000000450000000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 268435456,
+              "free": 263913472,
+              "used": 4521984
+            }
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "00000010000000000000bb0f000000000000450000000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 268435456,
+              "free": 263913472,
+              "used": 4521984
+            }
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "function": "nvmlDeviceGetBAR1MemoryInfo",
+      "sample": 2,
+      "attempts": [
+        {
+          "function": "nvmlDeviceGetBAR1MemoryInfo",
+          "sample": 2,
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "00000010000000000000bb0f000000000000450000000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 268435456,
+              "free": 263913472,
+              "used": 4521984
+            }
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "00000010000000000000bb0f000000000000450000000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 268435456,
+              "free": 263913472,
+              "used": 4521984
+            }
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "00000010000000000000bb0f000000000000450000000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 268435456,
+              "free": 263913472,
+              "used": 4521984
+            }
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "function": "nvmlDeviceGetBAR1MemoryInfo",
+      "sample": 3,
+      "attempts": [
+        {
+          "function": "nvmlDeviceGetBAR1MemoryInfo",
+          "sample": 3,
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "00000010000000000000bb0f000000000000450000000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 268435456,
+              "free": 263913472,
+              "used": 4521984
+            }
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "00000010000000000000bb0f000000000000450000000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 268435456,
+              "free": 263913472,
+              "used": 4521984
+            }
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "00000010000000000000bb0f000000000000450000000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 268435456,
+              "free": 263913472,
+              "used": 4521984
+            }
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    },
+    {
+      "function": "nvmlDeviceGetBAR1MemoryInfo",
+      "sample": 4,
+      "attempts": [
+        {
+          "function": "nvmlDeviceGetBAR1MemoryInfo",
+          "sample": 4,
+          "attempt": 0,
+          "original_before": {
+            "status": 0,
+            "output_hex": "00000010000000000000bb0f000000000000450000000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 268435456,
+              "free": 263913472,
+              "used": 4521984
+            }
+          },
+          "rust": {
+            "status": 0,
+            "output_hex": "00000010000000000000bb0f000000000000450000000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 268435456,
+              "free": 263913472,
+              "used": 4521984
+            }
+          },
+          "original_after": {
+            "status": 0,
+            "output_hex": "00000010000000000000bb0f000000000000450000000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "values": {
+              "total": 268435456,
+              "free": 263913472,
+              "used": 4521984
+            }
+          },
+          "classification": "within sequential original bracket"
+        }
+      ]
+    }
+  ],
+  "safe_invalid_handle_divergence": {
+    "original": "initialized null BAR1 SIGSEGV recorded separately",
+    "rust": {
+      "status": 2,
+      "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5"
+    }
+  },
+  "limits": [
+    "Actual RM driver queries, no telemetry constants or forwarding to original library",
+    "Sequential bracketing and arithmetic invariants do not prove simultaneity or all workload states",
+    "One physical GTX1650Ti; no MIG, protected-memory, GPU-loss or fault injection",
+    "Zero-total partial-write branches have static evidence and Rust unit tests, not live hardware fault injection"
+  ]
+}

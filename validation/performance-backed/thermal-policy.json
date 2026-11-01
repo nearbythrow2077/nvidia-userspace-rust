@@ -1,0 +1,866 @@
+{
+  "status": "passed",
+  "case_count": 16,
+  "failure_count": 0,
+  "failures": [],
+  "cases": [
+    {
+      "mode": "normal",
+      "original": {
+        "calls": [
+          {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a532000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 50,
+            "duration_ns": 106389
+          },
+          {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a532000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 50,
+            "duration_ns": 16053
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2"
+        ]
+      },
+      "rust": {
+        "calls": [
+          {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a532000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 50,
+            "duration_ns": 2246384
+          },
+          {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a532000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 50,
+            "duration_ns": 16310
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "mode": "empty",
+      "original": {
+        "calls": [
+          {
+            "status": 3,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 118371
+          },
+          {
+            "status": 3,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 14027
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0"
+        ]
+      },
+      "rust": {
+        "calls": [
+          {
+            "status": 3,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 6889254
+          },
+          {
+            "status": 3,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 14311
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "mode": "gpu_second",
+      "original": {
+        "calls": [
+          {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a532000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 50,
+            "duration_ns": 109628
+          },
+          {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a532000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 50,
+            "duration_ns": 15892
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=1 d=1 t=2 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=1 d=1 t=2 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=1 d=1 t=2 r=2"
+        ]
+      },
+      "rust": {
+        "calls": [
+          {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a532000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 50,
+            "duration_ns": 2112477
+          },
+          {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a532000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 50,
+            "duration_ns": 26726
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=1 d=1 t=2 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=1 d=1 t=2 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=1 d=1 t=2 r=2"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "mode": "no_gpu",
+      "original": {
+        "calls": [
+          {
+            "status": 3,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 91883
+          },
+          {
+            "status": 3,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 13084
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0"
+        ]
+      },
+      "rust": {
+        "calls": [
+          {
+            "status": 3,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 4839075
+          },
+          {
+            "status": 3,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 26201
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "mode": "unknown_type",
+      "original": {
+        "calls": [
+          {
+            "status": 2,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 101418
+          },
+          {
+            "status": 2,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 12800
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0"
+        ]
+      },
+      "rust": {
+        "calls": [
+          {
+            "status": 2,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 5487383
+          },
+          {
+            "status": 2,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 14861
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "mode": "discovery_error",
+      "original": {
+        "calls": [
+          {
+            "status": 3,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 88932
+          },
+          {
+            "status": 3,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 13242
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0"
+        ]
+      },
+      "rust": {
+        "calls": [
+          {
+            "status": 3,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 2206148
+          },
+          {
+            "status": 3,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 14174
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "mode": "zero",
+      "original": {
+        "calls": [
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 50808367
+          },
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 50933373
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=5",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=6",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=7",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=8",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=9",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=10"
+        ]
+      },
+      "rust": {
+        "calls": [
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 53420792
+          },
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 50721853
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=5",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=6",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=7",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=8",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=9",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=10"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "mode": "negative",
+      "original": {
+        "calls": [
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 50950748
+          },
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 50786602
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=5",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=6",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=7",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=8",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=9",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=10"
+        ]
+      },
+      "rust": {
+        "calls": [
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 57300020
+          },
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 50729132
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=5",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=6",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=7",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=8",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=9",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=10"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "mode": "high",
+      "original": {
+        "calls": [
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 117247
+          },
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 15883
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2"
+        ]
+      },
+      "rust": {
+        "calls": [
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 4048369
+          },
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 26213
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "mode": "max",
+      "original": {
+        "calls": [
+          {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5fa000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 250,
+            "duration_ns": 100909
+          },
+          {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5fa000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 250,
+            "duration_ns": 15817
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2"
+        ]
+      },
+      "rust": {
+        "calls": [
+          {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5fa000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 250,
+            "duration_ns": 3030518
+          },
+          {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5fa000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 250,
+            "duration_ns": 15285
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "mode": "retry_then_ok",
+      "original": {
+        "calls": [
+          {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a532000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 50,
+            "duration_ns": 20350103
+          },
+          {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a532000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 50,
+            "duration_ns": 71267
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4"
+        ]
+      },
+      "rust": {
+        "calls": [
+          {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a532000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 50,
+            "duration_ns": 23597013
+          },
+          {
+            "status": 0,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a532000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": 50,
+            "duration_ns": 27089
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "mode": "raw15",
+      "original": {
+        "calls": [
+          {
+            "status": 15,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 94793
+          },
+          {
+            "status": 15,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 14882
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2"
+        ]
+      },
+      "rust": {
+        "calls": [
+          {
+            "status": 15,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 2543231
+          },
+          {
+            "status": 15,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 15483
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "mode": "raw86",
+      "original": {
+        "calls": [
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 50883235
+          },
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 50850069
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=5",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=6",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=7",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=8",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=9",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=10"
+        ]
+      },
+      "rust": {
+        "calls": [
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 55241427
+          },
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 50782532
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=5",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=6",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=7",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=8",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=9",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=10"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "mode": "unexecuted",
+      "original": {
+        "calls": [
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 50756083
+          },
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 50890459
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=5",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=6",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=7",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=8",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=9",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=10"
+        ]
+      },
+      "rust": {
+        "calls": [
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 52950394
+          },
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 50734531
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=5",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=6",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=7",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=8",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=9",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=10"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "mode": "instruction86",
+      "original": {
+        "calls": [
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 50857652
+          },
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 50945342
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=5",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=6",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=7",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=8",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=9",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=10"
+        ]
+      },
+      "rust": {
+        "calls": [
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 57202332
+          },
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 50878660
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=5",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=6",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=7",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=8",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=9",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=10"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "mode": "instruction15",
+      "original": {
+        "calls": [
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 50860063
+          },
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 50936245
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=5",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=6",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=7",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=8",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=9",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=10"
+        ]
+      },
+      "rust": {
+        "calls": [
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 56285133
+          },
+          {
+            "status": 999,
+            "output_hex": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+            "celsius": null,
+            "duration_ns": 50797440
+          }
+        ],
+        "trace": [
+          "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+          "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=5",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=6",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=7",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=8",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=9",
+          "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=10"
+        ]
+      },
+      "matched": true
+    }
+  ],
+  "original_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+  "library_sha256": "01a50222c9e8d83f5e9c9535c7b7e92f83f14adad03a9b48b1c706f20ba47848",
+  "fixture_sha256": "20bcd32e0a5d675038d88eb0957dc1458432fa1a783b04ae5fd050b5150e124b",
+  "scope": "Two calls per mode in fresh owned processes; compare exact output buffers/status and thermal opcode/index/retry trace; elapsed times are recorded but not compared",
+  "limits": [
+    "Synthetic responses test userspace branches, not actual kernel faults or recovery",
+    "Only ordinary physical-GPU thermal dispatch; alternate backends remain unproved"
+  ]
+}

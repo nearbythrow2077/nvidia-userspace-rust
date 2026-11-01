@@ -1,0 +1,65 @@
+{
+  "original_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+  "rea_records": [
+    {
+      "path": "evidence/performance/rea-nvmlDeviceGetPerformanceState.json",
+      "evidence_id": "ev_78ebe68a5afa8ac633c86a7156e75ae17557024c088acabd6668a63a96ca97cd"
+    },
+    {
+      "path": "evidence/performance/rea-nvmlDeviceGetPowerState.json",
+      "evidence_id": "ev_b3319be98ce2d791c4ed698dccf7139bad64c1191a03061defe04fe11400c79a"
+    },
+    {
+      "path": "evidence/performance/rea-nvmlDeviceGetUtilizationRates.json",
+      "evidence_id": "ev_a96826b86c426b271272a4063f1e8ef84e251af000ccdbd080c2d4c8a69ca7da"
+    },
+    {
+      "path": "evidence/performance/rea-nvmlDeviceGetClockInfo.json",
+      "evidence_id": "ev_24ef8ea23b968f57dc72c3462103779ba759f8b158237197a397e2936d159cd8"
+    }
+  ],
+  "files_sha256": {
+    "evidence/performance/NOTES.md": "c25d636420256d78cb40740a9f4f912f614244db77a57d3db33d783b4a77372e",
+    "evidence/performance/clock-method.asm": "b2be7a6f07a50ed1279e182695c67b42f8b2f82ee030bcde8bd6513c00ca6c02",
+    "evidence/performance/clock-normal.asm": "19f60b7b39a3811c4c6ef1d4bf426735fb1640349cf3755f453fc34766120718",
+    "evidence/performance/clock-type-map.asm": "19d04eb8ce0faba6b938b96c38f0c493a420eddfd1bc7d35cba4a811e2823394",
+    "evidence/performance/clock-validator.asm": "febc0364fbe4659bc77796ed2c1678179bccde4c2c89cd6a5bfafb47a9fe5b7e",
+    "evidence/performance/discovery-probe.py": "c26e05979166be51aa8c55e61455106ba52ae65293c11d687a975aaa41785160",
+    "evidence/performance/dispatch.json": "65541591fca779275292894f2e394182c64b0fb8c496bfb4826e4464a0a4e707",
+    "evidence/performance/nvmlDeviceGetClockInfo.asm": "999d1cfdca26ac38d3bf5bcdb180a9987f117bfb1e06f275be254d911fde0369",
+    "evidence/performance/nvmlDeviceGetPerformanceState.asm": "c498b3c5e36809a1d9f6df645d79d189b080367ffd656d4546fc759fafe324d3",
+    "evidence/performance/nvmlDeviceGetPowerState.asm": "031541ceac87cefec9a6af1cd2eccd899cc73c03d25e74c26b897470205ddc0c",
+    "evidence/performance/nvmlDeviceGetUtilizationRates.asm": "950f2fc88b4ca5d409068e1cae282aa3852958446597a33798965ff527f07f1a",
+    "evidence/performance/original-discovery-ioctl.jsonl": "46989532e8ef76a6f027173f528a77b53337017df2eb5f3c54e11dbf03479bd2",
+    "evidence/performance/original-discovery-stdout.json": "d735f2aab48940c070da53a49c56690cc8d6180d43ffd0c2f6b17ff2c9021fa7",
+    "evidence/performance/pstate-decode.asm": "2d29f3e223b127a309738811646ea20c3fecbae2c74b86bcaf59c601237b87f2",
+    "evidence/performance/pstate-method.asm": "202bde89eac58f8e29386fb3d44f834b09b5023b9142e8be616d39da8345a3d6",
+    "evidence/performance/pstate-quirk.asm": "0fe5aac2eeb0781b6eb8c66bf564b1fcb206ae4f56e724230fb1449a72b05c21",
+    "evidence/performance/pstate-tables.json": "97a9f8ab1176feed3fbfdfee5f9770d4ce8fd467064e88b6dbb0828694e6f84c",
+    "evidence/performance/pstate-wrapper.asm": "ae06ad5ccb31f175ca88f3b7d1e7293c2e60b6bb1c5d2d3fe22a09c47f66378e",
+    "evidence/performance/rea-nvmlDeviceGetClockInfo.json": "b51f7d5e621a2071a28399b34fa72c9fff0b8ff4b97f0e0fc99fcdd26eabbe7b",
+    "evidence/performance/rea-nvmlDeviceGetPerformanceState.json": "4dc83f7d258a59d6436d03d7eaa750326452878f0b912d7c74af4618e3766036",
+    "evidence/performance/rea-nvmlDeviceGetPowerState.json": "9049dea2430a21ccde281a887c78a8c81d8329fa4fa1ed0f46c803bee517e2fb",
+    "evidence/performance/rea-nvmlDeviceGetUtilizationRates.json": "8b6ee1a89478713dfae2c3b85f7f2d7210609f003c112a61905a51d738ce26db",
+    "evidence/performance/rm-dispatch.json": "316e14d315aae0206f0441e48b4609f2025e96642c89c5d327ce41c077776951",
+    "evidence/performance/rm-inner-retry.asm": "5a839e91ba0fb8e86190d7fc0f0b7d15f01b04ef18ddeebd2eeb369df87178ca",
+    "evidence/performance/rm-outer-retry.asm": "8432c1215c481d921ed5e812c6447dc41bc813266c62c1bb734f9b00fc2811f5",
+    "evidence/performance/rm-outer-sleep.asm": "f2925714286dae97973d4580a886855ab48a76b1800477175f63ca39f1384693",
+    "evidence/performance/rust-capture.json": "9414e29c0de0f7f73e76d92b0061d71550e1271edc90a97ceaa4042ddb70627d",
+    "evidence/performance/rust-ioctl.jsonl": "731ca02d7d115964cf5730da62678fd81805da19ddc3bb7e53c970be51a9f53a",
+    "evidence/performance/rust-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/performance/rust-stdout.json": "2be949c8be888bb98466a6dff66bac47a9b113a92e30d2772a1d6ce656879960"
+  },
+  "limits": [
+    "Only performance-state APIs are implemented; clock and utilization exploration remains partial",
+    "Owned initialized process dispatch addresses are observations, not reusable pointers"
+  ],
+  "implementation_sha256": {
+    "src/nvml_performance.rs": "4df4dd9b7ab7809e0a69bf6a35748444cbd0806eee693d3aa75b75bf41431fbb",
+    "src/rm_retry.rs": "5ca9573e49a749b4a898378a3662ab0d15ec223dd933c254445388654ce3254a",
+    "src/rm_backend.rs": "a3792bc89a7ab549ae7cdb0086ca49df6baafc54ca82a3b89a376ac39dab5224",
+    "validation/pstate_reply_fixture.c": "f4e1aab3bb7bc4420d611ed0e6b56548e7a0f34d67096380c780114a8706d770",
+    "validation/verify_nvml_performance.py": "aa8c25b3da4ac43686ff9cf694209a2cc2772ef93bf101aad3642bd07d0a7ccc"
+  },
+  "validation": "validation/performance-backed/summary.json"
+}

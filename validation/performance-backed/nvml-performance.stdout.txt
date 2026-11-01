@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "exact_case_count": 16,
+  "live_sample_count": 20,
+  "synthetic_case_count": 530,
+  "failure_count": 0,
+  "inconclusive_count": 0
+}
