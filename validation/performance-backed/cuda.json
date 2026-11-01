@@ -1,0 +1,18 @@
+{
+  "original": "/usr/lib/x86_64-linux-gnu/libcuda.so.595.99.02",
+  "original_sha256": "192d4eedb1b39f0568f2b5423d35227d13b32b9025599e1968a9081982da207d",
+  "rust_library": "/home/spectre/Documents/Codex/2026-10-31/thi/work/userspace-target/release/libnvidia_userspace_re.so",
+  "rust_sha256": "01a50222c9e8d83f5e9c9535c7b7e92f83f14adad03a9b48b1c706f20ba47848",
+  "distinct_error_codes_tested": 79634,
+  "known_codes": 102,
+  "api_comparisons": 159484,
+  "failure_count": 0,
+  "failures": [],
+  "driver_interface_version": 13020,
+  "scope": "Unhooked process state; return codes, output string bytes, cleared unknown outputs and null arguments.",
+  "limitations": [
+    "No cuInit, teardown or instrumentation/interposition hooks exercised.",
+    "No GPU operation, device enumeration, context creation or firmware operation performed.",
+    "Arbitrary invalid non-null pointers are outside the ABI contract and were not tested."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "rust_unit_tests": 37,
+  "clippy": "all targets passed with -D warnings",
+  "integrated_components": 13,
+  "manifest_export_set_matches": true,
+  "native_exports": 37,
+  "extra_project_exports": 1,
+  "library_sha256": "01a50222c9e8d83f5e9c9535c7b7e92f83f14adad03a9b48b1c706f20ba47848",
+  "live_demo": "passed: identity, memory, temperature, performance state",
+  "scope": "Documented ordinary paths only; full parity unproved"
+}

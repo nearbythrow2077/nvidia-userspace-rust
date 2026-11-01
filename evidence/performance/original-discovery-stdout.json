@@ -1,0 +1,87 @@
+[
+  {
+    "name": "nvmlDeviceGetPerformanceState",
+    "args": [],
+    "status": 0,
+    "output": [
+      8,
+      2779096485,
+      2779096485,
+      2779096485
+    ]
+  },
+  {
+    "name": "nvmlDeviceGetPowerState",
+    "args": [],
+    "status": 0,
+    "output": [
+      8,
+      2779096485,
+      2779096485,
+      2779096485
+    ]
+  },
+  {
+    "name": "nvmlDeviceGetUtilizationRates",
+    "args": [],
+    "status": 0,
+    "output": [
+      35,
+      20,
+      2779096485,
+      2779096485
+    ]
+  },
+  {
+    "name": "nvmlDeviceGetClockInfo",
+    "args": [
+      0
+    ],
+    "status": 0,
+    "output": [
+      300,
+      2779096485,
+      2779096485,
+      2779096485
+    ]
+  },
+  {
+    "name": "nvmlDeviceGetClockInfo",
+    "args": [
+      1
+    ],
+    "status": 0,
+    "output": [
+      300,
+      2779096485,
+      2779096485,
+      2779096485
+    ]
+  },
+  {
+    "name": "nvmlDeviceGetClockInfo",
+    "args": [
+      2
+    ],
+    "status": 0,
+    "output": [
+      405,
+      2779096485,
+      2779096485,
+      2779096485
+    ]
+  },
+  {
+    "name": "nvmlDeviceGetClockInfo",
+    "args": [
+      3
+    ],
+    "status": 0,
+    "output": [
+      540,
+      2779096485,
+      2779096485,
+      2779096485
+    ]
+  }
+]
