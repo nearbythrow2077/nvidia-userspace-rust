@@ -53,6 +53,9 @@ int32_t nvmlDeviceGetMemoryInfo(nvmlDevice_t device, nvmlMemory_t *output);
 int32_t nvmlDeviceGetMemoryInfo_v2(nvmlDevice_t device, nvmlMemory_v2_t *output);
 int32_t nvmlDeviceGetBAR1MemoryInfo(nvmlDevice_t device, nvmlBAR1Memory_t *output);
 
+/* sensor0 is the GPU; failed queries leave output unchanged. */
+int32_t nvmlDeviceGetTemperature(nvmlDevice_t device, uint32_t sensor, uint32_t *output);
+
 int32_t cuGetErrorName(int32_t code, const char **output);
 int32_t cuGetErrorString(int32_t code, const char **output);
 int32_t cuDriverGetVersion(int32_t *output);

@@ -1,0 +1,24 @@
+{
+  "original_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+  "rea_evidence": "ev_5733290fd6f70b60c37b6f1028849e3af15454cdd0d0951b936875fc704ee797",
+  "static_sources": {
+    "evidence/rm-memory/temperature-validation.asm": "93aa416e63dc9ec441b612f72964fe7282ccf99c10557fe16c27dc37da702dc1",
+    "evidence/rm-memory/temperature-discovery.asm": "638ecb378e64d59c62f59bba96a5ab5ff76f554432eb9655f2752044631f6266",
+    "evidence/rm-memory/temperature-core-rm.asm": "aa8ced48c7c76425cd7ae1fd52456a36019c60da75bfb37160051309fe887572",
+    "evidence/rm-memory/temperature-device-method.asm": "c65a7afd5075e70644de04c33085b0c0ebdd3a6132aaa28ae608b030b71ed4c4"
+  },
+  "runtime_sources": [
+    "validation/temperature-backed/nvml-temperature.json",
+    "validation/temperature-backed/thermal-policy.json",
+    "evidence/temperature/rust-capture.json",
+    "evidence/temperature/rust-ioctl.jsonl",
+    "evidence/temperature/rust-stdout.json"
+  ],
+  "implementation_sha256": {
+    "src/nvml_temperature.rs": "61ca2a43f39a16c164b7ac32aeb4e4cb14d7387f9718841eae6a4571707928fc",
+    "src/rm_backend.rs": "c913b18898b80803a026edde6ea5fa73378e527adb4dda16c10ffa4c3041bc1b",
+    "src/linux_backend.rs": "4688e14ae3e58250d6c5589f351799f1f7fac3dba2bca73c2ac5bd5d39fb55dc",
+    "validation/thermal_reply_fixture.c": "20bcd32e0a5d675038d88eb0957dc1458432fa1a783b04ae5fd050b5150e124b",
+    "validation/verify_thermal_policy.py": "c3ea7351bf7e03d11c3c15aabb684150fa6dd1fb885adf6da759dddace95d6c4"
+  }
+}

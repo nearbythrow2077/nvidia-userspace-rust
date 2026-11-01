@@ -1,0 +1,479 @@
+{
+  "binary_sha256": "770e9de75c14b07cce9718b214700b10e6d6866f7383101d6fe530352543b1de",
+  "scope": "Synthetic thermal ioctl replies in owned child only; other real ioctls forwarded unchanged; no kernel thermal query sent for fixture",
+  "cases": [
+    {
+      "mode": "normal",
+      "exit": 0,
+      "result": {
+        "init": 0,
+        "handle": 0,
+        "rows": [
+          {
+            "status": 0,
+            "value": 50,
+            "duration_ns": 50754
+          },
+          {
+            "status": 0,
+            "value": 50,
+            "duration_ns": 4303
+          }
+        ],
+        "shutdown": 0
+      },
+      "trace": [
+        "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+        "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2"
+      ]
+    },
+    {
+      "mode": "empty",
+      "exit": 0,
+      "result": {
+        "init": 0,
+        "handle": 0,
+        "rows": [
+          {
+            "status": 3,
+            "value": 2779096485,
+            "duration_ns": 58296
+          },
+          {
+            "status": 3,
+            "value": 2779096485,
+            "duration_ns": 5372
+          }
+        ],
+        "shutdown": 0
+      },
+      "trace": [
+        "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0"
+      ]
+    },
+    {
+      "mode": "gpu_second",
+      "exit": 0,
+      "result": {
+        "init": 0,
+        "handle": 0,
+        "rows": [
+          {
+            "status": 0,
+            "value": 50,
+            "duration_ns": 50380
+          },
+          {
+            "status": 0,
+            "value": 50,
+            "duration_ns": 4679
+          }
+        ],
+        "shutdown": 0
+      },
+      "trace": [
+        "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+        "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+        "THERMAL_FIXTURE opcode=101 input_index=1 d=1 t=2 r=0",
+        "THERMAL_FIXTURE opcode=1500 input_index=1 d=1 t=2 r=1",
+        "THERMAL_FIXTURE opcode=1500 input_index=1 d=1 t=2 r=2"
+      ]
+    },
+    {
+      "mode": "no_gpu",
+      "exit": 0,
+      "result": {
+        "init": 0,
+        "handle": 0,
+        "rows": [
+          {
+            "status": 3,
+            "value": 2779096485,
+            "duration_ns": 36987
+          },
+          {
+            "status": 3,
+            "value": 2779096485,
+            "duration_ns": 3447
+          }
+        ],
+        "shutdown": 0
+      },
+      "trace": [
+        "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+        "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0"
+      ]
+    },
+    {
+      "mode": "unknown_type",
+      "exit": 0,
+      "result": {
+        "init": 0,
+        "handle": 0,
+        "rows": [
+          {
+            "status": 2,
+            "value": 2779096485,
+            "duration_ns": 50552
+          },
+          {
+            "status": 2,
+            "value": 2779096485,
+            "duration_ns": 3445
+          }
+        ],
+        "shutdown": 0
+      },
+      "trace": [
+        "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+        "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0"
+      ]
+    },
+    {
+      "mode": "discovery_error",
+      "exit": 0,
+      "result": {
+        "init": 0,
+        "handle": 0,
+        "rows": [
+          {
+            "status": 3,
+            "value": 2779096485,
+            "duration_ns": 63306
+          },
+          {
+            "status": 3,
+            "value": 2779096485,
+            "duration_ns": 3952
+          }
+        ],
+        "shutdown": 0
+      },
+      "trace": [
+        "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0"
+      ]
+    },
+    {
+      "mode": "zero",
+      "exit": 0,
+      "result": {
+        "init": 0,
+        "handle": 0,
+        "rows": [
+          {
+            "status": 999,
+            "value": 2779096485,
+            "duration_ns": 50893897
+          },
+          {
+            "status": 999,
+            "value": 2779096485,
+            "duration_ns": 50816604
+          }
+        ],
+        "shutdown": 0
+      },
+      "trace": [
+        "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+        "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=5",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=6",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=7",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=8",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=9",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=10"
+      ]
+    },
+    {
+      "mode": "negative",
+      "exit": 0,
+      "result": {
+        "init": 0,
+        "handle": 0,
+        "rows": [
+          {
+            "status": 999,
+            "value": 2779096485,
+            "duration_ns": 50841034
+          },
+          {
+            "status": 999,
+            "value": 2779096485,
+            "duration_ns": 50791129
+          }
+        ],
+        "shutdown": 0
+      },
+      "trace": [
+        "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+        "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=5",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=6",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=7",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=8",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=9",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=10"
+      ]
+    },
+    {
+      "mode": "high",
+      "exit": 0,
+      "result": {
+        "init": 0,
+        "handle": 0,
+        "rows": [
+          {
+            "status": 999,
+            "value": 2779096485,
+            "duration_ns": 55828
+          },
+          {
+            "status": 999,
+            "value": 2779096485,
+            "duration_ns": 4649
+          }
+        ],
+        "shutdown": 0
+      },
+      "trace": [
+        "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+        "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2"
+      ]
+    },
+    {
+      "mode": "max",
+      "exit": 0,
+      "result": {
+        "init": 0,
+        "handle": 0,
+        "rows": [
+          {
+            "status": 0,
+            "value": 250,
+            "duration_ns": 50066
+          },
+          {
+            "status": 0,
+            "value": 250,
+            "duration_ns": 4368
+          }
+        ],
+        "shutdown": 0
+      },
+      "trace": [
+        "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+        "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2"
+      ]
+    },
+    {
+      "mode": "retry_then_ok",
+      "exit": 0,
+      "result": {
+        "init": 0,
+        "handle": 0,
+        "rows": [
+          {
+            "status": 0,
+            "value": 50,
+            "duration_ns": 20332319
+          },
+          {
+            "status": 0,
+            "value": 50,
+            "duration_ns": 12382
+          }
+        ],
+        "shutdown": 0
+      },
+      "trace": [
+        "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+        "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4"
+      ]
+    },
+    {
+      "mode": "raw15",
+      "exit": 0,
+      "result": {
+        "init": 0,
+        "handle": 0,
+        "rows": [
+          {
+            "status": 15,
+            "value": 2779096485,
+            "duration_ns": 50791
+          },
+          {
+            "status": 15,
+            "value": 2779096485,
+            "duration_ns": 4512
+          }
+        ],
+        "shutdown": 0
+      },
+      "trace": [
+        "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+        "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2"
+      ]
+    },
+    {
+      "mode": "raw86",
+      "exit": 0,
+      "result": {
+        "init": 0,
+        "handle": 0,
+        "rows": [
+          {
+            "status": 999,
+            "value": 2779096485,
+            "duration_ns": 50906354
+          },
+          {
+            "status": 999,
+            "value": 2779096485,
+            "duration_ns": 50723248
+          }
+        ],
+        "shutdown": 0
+      },
+      "trace": [
+        "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+        "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=5",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=6",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=7",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=8",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=9",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=10"
+      ]
+    },
+    {
+      "mode": "unexecuted",
+      "exit": 0,
+      "result": {
+        "init": 0,
+        "handle": 0,
+        "rows": [
+          {
+            "status": 999,
+            "value": 2779096485,
+            "duration_ns": 50882979
+          },
+          {
+            "status": 999,
+            "value": 2779096485,
+            "duration_ns": 50777015
+          }
+        ],
+        "shutdown": 0
+      },
+      "trace": [
+        "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+        "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=5",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=6",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=7",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=8",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=9",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=10"
+      ]
+    },
+    {
+      "mode": "instruction86",
+      "exit": 0,
+      "result": {
+        "init": 0,
+        "handle": 0,
+        "rows": [
+          {
+            "status": 999,
+            "value": 2779096485,
+            "duration_ns": 50696578
+          },
+          {
+            "status": 999,
+            "value": 2779096485,
+            "duration_ns": 50708589
+          }
+        ],
+        "shutdown": 0
+      },
+      "trace": [
+        "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+        "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=5",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=6",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=7",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=8",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=9",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=10"
+      ]
+    },
+    {
+      "mode": "instruction15",
+      "exit": 0,
+      "result": {
+        "init": 0,
+        "handle": 0,
+        "rows": [
+          {
+            "status": 999,
+            "value": 2779096485,
+            "duration_ns": 50853265
+          },
+          {
+            "status": 999,
+            "value": 2779096485,
+            "duration_ns": 50765389
+          }
+        ],
+        "shutdown": 0
+      },
+      "trace": [
+        "THERMAL_FIXTURE opcode=100 input_index=0 d=1 t=0 r=0",
+        "THERMAL_FIXTURE opcode=101 input_index=0 d=1 t=1 r=0",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=1",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=2",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=3",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=4",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=5",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=6",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=7",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=8",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=9",
+        "THERMAL_FIXTURE opcode=1500 input_index=0 d=1 t=1 r=10"
+      ]
+    }
+  ]
+}

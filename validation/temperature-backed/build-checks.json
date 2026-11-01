@@ -1,0 +1,11 @@
+{
+  "rust_unit_tests": 34,
+  "clippy": "passed all targets with -D warnings",
+  "manifest_export_set_matches": true,
+  "native_exports": 35,
+  "extra_exports": 1,
+  "library_sha256": "fbfa8b1eb506d26b77ade332ced2fa5ccf9f62e2df4e69d92aadd301971a91f9",
+  "integrated_components": 12,
+  "live_c_demo": "passed: identity, framebuffer, BAR1 and GPU temperature",
+  "tests_scope": "Only documented reconstructed paths, not full driver parity"
+}

@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "library": "/home/spectre/Documents/Codex/2026-10-31/thi/work/userspace-target/release/libnvidia_userspace_re.so",
+  "library_sha256": "fbfa8b1eb506d26b77ade332ced2fa5ccf9f62e2df4e69d92aadd301971a91f9",
+  "components": [
+    {
+      "component": "nvml",
+      "exit_code": 0,
+      "report": "nvml.json"
+    },
+    {
+      "component": "cuda",
+      "exit_code": 0,
+      "report": "cuda.json"
+    },
+    {
+      "component": "nvenc",
+      "exit_code": 0,
+      "report": "nvenc.json"
+    },
+    {
+      "component": "opticalflow",
+      "exit_code": 0,
+      "report": "opticalflow.json"
+    },
+    {
+      "component": "tls",
+      "exit_code": 0,
+      "report": "tls.json"
+    },
+    {
+      "component": "nvml_devices",
+      "exit_code": 0,
+      "report": "nvml-preinit.json"
+    },
+    {
+      "component": "nvml_devices",
+      "exit_code": 0,
+      "report": "nvml-live.json"
+    },
+    {
+      "component": "nvml_devices",
+      "exit_code": 0,
+      "report": "nvml-lifecycle.json"
+    },
+    {
+      "component": "process_name_live",
+      "exit_code": 0,
+      "report": "process-name.json"
+    },
+    {
+      "component": "nvml_memory",
+      "exit_code": 0,
+      "report": "nvml-memory.json"
+    },
+    {
+      "component": "nvml_temperature",
+      "exit_code": 0,
+      "report": "nvml-temperature.json"
+    },
+    {
+      "component": "thermal_policy",
+      "exit_code": 0,
+      "report": "thermal-policy.json"
+    }
+  ],
+  "scope": "Only the reconstructed, explicitly scoped userspace paths; this does not validate a complete driver"
+}

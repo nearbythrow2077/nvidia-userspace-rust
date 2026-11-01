@@ -49,6 +49,9 @@ pub struct DriverSession {
 }
 
 impl DriverSession {
+    pub(crate) fn temperature(&self, device: &DeviceInfo) -> Result<u32, i32> {
+        self.rm.lock().map_err(|_| 999)?.temperature(device)
+    }
     pub(crate) fn memory_info(&self, device: &DeviceInfo) -> Result<[u64; 4], i32> {
         self.rm
             .lock()

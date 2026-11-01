@@ -5,7 +5,8 @@ nvrs-devices \- query GPU identity through the reconstructed Rust NVML backend
 .B nvrs-devices
 .SH DESCRIPTION
 Initializes the independent read-only backend and prints physical GPU count,
-name, UUID, PCI address, VBIOS version, framebuffer and BAR1 memory counts.
+name, UUID, PCI address, VBIOS version, framebuffer and BAR1 memory counts,
+and GPU temperature in degrees Celsius.
 Releases the session before exit.
 .PP
 Requires the existing NVIDIA 595.99.02 kernel driver and access to
