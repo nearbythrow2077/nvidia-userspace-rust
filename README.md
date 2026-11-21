@@ -56,18 +56,9 @@ The experimental amd64 package installs the library under
 symbols; this release needs `libc6 (>= 2.34)` and `libgcc-s1 (>= 4.2)`.
 GPU queries additionally need the existing 595.99.02 kernel driver.
 
-The [v0.2.0 release](https://github.com/nearbythrow2077/nvidia-userspace-rust/releases/tag/v0.2.0)
-is in the same private repository. Download and install with an authenticated
-GitHub CLI:
-
-```sh
-gh release download v0.2.0 --repo nearbythrow2077/nvidia-userspace-rust \
-  --pattern 'nvidia-userspace-re_0.2.0-1_amd64.deb' --pattern SHA256SUMS
-sha256sum --check --ignore-missing SHA256SUMS
-sudo apt install ./nvidia-userspace-re_0.2.0-1_amd64.deb
-nvrs-query
-nvrs-devices
-```
+The historical [v0.2.0 source tag](https://github.com/nearbythrow2077/nvidia-userspace-rust/tree/v0.2.0) remains available.
+The original v0.1.0 and v0.2.0 package files and validation attachments are
+archived offline.
 
 Build from a clean source checkout without root or network access:
 
@@ -86,12 +77,11 @@ archive ownership, permissions, timestamps and gzip headers, strips binaries,
 and writes `SHA256SUMS` and `build-info.json`. Verification extracts into a new
 directory, checks all file hashes, paths, dependencies, ownership and C exports,
 compiles against the extracted header, and runs the relocated demos. It does
-not install the package or change the host package database. Release assets
-include the validation report. `--allow-dirty` is available for local packaging
-development; published builds use clean committed source.
+not install the package or change the host package database. The package verifier
+writes a validation report. Use `--allow-dirty` for local packaging development.
 
 The development builder writes into `dist/<upstream-version>/`, keeping local
-0.3.0 builds separate from the published v0.2.0 artifacts. The published release
+0.3.0 builds separate from builds made from the v0.2.0 source tag. That tag
 contains RM/memory support; temperature/performance queries and recovered retries are currently development source. No full-parity release is claimed.
 
 ## Before/after benchmark
