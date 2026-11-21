@@ -9,16 +9,7 @@ Experimental Debian package of the Rust NVIDIA userspace reconstruction, based o
 
 The library is installed under `/usr/lib/x86_64-linux-gnu/nvidia-userspace-re/` with its own name. This is a partial experimental API implementation. Graphics rendering, CUDA execution, encoding and runtime telemetry remain unimplemented; multi-GPU, MIG, hotplug and fork recovery are unverified.
 
-Download from this private repository using an authenticated GitHub CLI:
-
-```sh
-gh release download v0.1.0 --repo nearbythrow2077/nvidia-userspace-rust \
-  --pattern 'nvidia-userspace-re_0.1.0-1_amd64.deb' --pattern SHA256SUMS
-sha256sum --check --ignore-missing SHA256SUMS
-sudo apt install ./nvidia-userspace-re_0.1.0-1_amd64.deb
-nvrs-query
-nvrs-devices
-```
+The [v0.1.0 source tag](https://github.com/nearbythrow2077/nvidia-userspace-rust/tree/v0.1.0) remains available. The original release files and checksums are archived offline.
 
 The checksum file detects accidental asset corruption; it is not a cryptographic signature. The supplied `package-validation.json` describes checks on the extracted package and hardware-backed API comparisons. The package was tested without installing it on the host.
 

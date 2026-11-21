@@ -10,4 +10,4 @@ The amd64 Debian package installs a separately named library under `/usr/lib/x86
 
 Extracted-package ownership/layout/dependency/hash checks, Lintian, exported-symbol checks, C header compilation, relocated demos and all ten API regression components passed against the packaged library, including 45 memory comparisons. The package was not installed on the host. All five downloaded release assets matched the local validated files before publication.
 
-[Private v0.2.0 release](https://github.com/nearbythrow2077/nvidia-userspace-rust/releases/tag/v0.2.0). Assets include the Debian package, SHA256SUMS, build-info.json, package-validation.json and api-validation.tar.xz. SHA256SUMS verifies integrity; it is not a signature.
+The [v0.2.0 source tag](https://github.com/nearbythrow2077/nvidia-userspace-rust/tree/v0.2.0) remains available. The original release files and checksums are archived offline.
